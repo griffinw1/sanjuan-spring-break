@@ -1358,7 +1358,41 @@
   "apart_m": null,
   "score": 46.5,
   "rank": 21,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7
+  },
+  "bed_people": 14
  },
  {
   "page": "main",
@@ -1392,7 +1426,33 @@
   "apart_m": null,
   "score": 46.3,
   "rank": 22,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "3 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7
+  },
+  "bed_people": 14
  },
  {
   "page": "main",
@@ -1430,7 +1490,39 @@
   "apart_m": null,
   "score": 46.3,
   "rank": 23,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "king": 1,
+   "sofa bed": 1
+  },
+  "bed_people": 14
  },
  {
   "page": "main",
@@ -1464,7 +1556,63 @@
   "apart_m": null,
   "score": 45.2,
   "rank": 24,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 3",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7,
+   "king": 2,
+   "sofa bed": 3
+  },
+  "bed_people": 24
  },
  {
   "page": "main",
@@ -1498,7 +1646,55 @@
   "apart_m": null,
   "score": 44.4,
   "rank": 25,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 3",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 4",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 7,
+   "sofa bed": 4
+  },
+  "bed_people": 24
  },
  {
   "page": "far",
