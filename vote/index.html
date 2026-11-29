@@ -41,6 +41,7 @@ select{padding:8px 10px;border-radius:10px;border:1px solid var(--line);backgrou
 .bar>i{display:block;height:100%;background:var(--accent)}
 .tname{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pts{font-variant-numeric:tabular-nums;font-weight:600}
+.vby{font-size:13px;color:var(--muted);margin-top:4px}
 .voters{font-size:13px;color:var(--muted)}
 .list{display:grid;gap:10px}
 .opt{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;text-align:left;color:inherit;width:100%}
@@ -67,7 +68,7 @@ select{padding:8px 10px;border-radius:10px;border:1px solid var(--line);backgrou
 <div class="wrap">
   <header>
     <h1>San Juan, March 2027: which house?</h1>
-    <p class="lede">Ranked Airbnb and VRBO options for 13 people. Pick your name, tap your top 3 (first tap = 1st choice), then save. 1st = 3 pts, 2nd = 2, 3rd = 1.</p>
+    <p class="lede">Ranked Airbnb and VRBO options for 13 people. Pick your name, tap your top 3 (first tap = 1st choice), then save. 1st = 3 pts, 2nd = 2, 3rd = 1. Votes are public: everyone sees who picked what, and you can change yours anytime.</p>
     <div class="facts">
       <span class="chip">Mar 6–12 (backup Mar 5–11)</span>
       <span class="chip">13 people · per person = total ÷ 13</span>
@@ -80,6 +81,12 @@ select{padding:8px 10px;border-radius:10px;border:1px solid var(--line);backgrou
     <h2 id="tally-h">Live tally</h2>
     <div id="tally" class="tally"><p class="status">No votes yet. Be the first: pick your name below.</p></div>
     <div id="voters" class="voters"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="ballots-h">
+    <h2 id="ballots-h">Who voted for what</h2>
+    <div id="ballots" class="tally"><p class="status">Nobody has voted yet.</p></div>
+    <div id="notyet" class="voters"></div>
   </section>
 
   <section class="panel" aria-labelledby="you-h">
@@ -117,6 +124,19 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const safeUrl = u => (typeof u === 'string' && u.startsWith('https://')) ? u : null;
 const money = n => '$' + Math.round(n).toLocaleString('en-US');
 let picks = [], votes = {}, db = null, uid = null, canWrite = true;
+const ORD = ['1st','2nd','3rd'];
+const personName = slug => { const p = PEOPLE.find(p => p.slug === slug); return p ? p.name : 'Someone'; };
+// key -> ["Maddie (1st)", ...]
+function votersByKey(){
+  const m = {};
+  for (const v of Object.values(votes)){
+    if (!v || !Array.isArray(v.picks)) continue;
+    v.picks.slice(0,3).forEach((k,i) => { (m[k] = m[k] || []).push({n: personName(v.name), i}); });
+  }
+  for (const k in m) m[k].sort((a,b) => a.i-b.i);
+  return m;
+}
+const vbyText = arr => arr.map(x => x.n + ' (' + ORD[x.i] + ')').join(', ');
 
 function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
 function lsSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
@@ -158,7 +178,10 @@ function renderList(){
     const links = el('div','meta');
     const urls = o.kind === 'pair' ? (o.units||[]).map(u => u.url) : [o.url];
     urls.forEach((u,i) => { const s = safeUrl(u); if (!s) return; const a = el('a', null, o.kind==='pair' ? 'Listing ' + (i+1) + ' ↗' : 'Open listing ↗'); a.href = s; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', e => e.stopPropagation()); links.append(a, document.createTextNode('  ')); });
-    body.append(top, meta, chips, why, links);
+    body.append(top, meta, chips, why);
+    const vk = votersByKey()[o.key];
+    if (vk) body.append(el('div','vby','Votes: ' + vbyText(vk)));
+    body.append(links);
     b.append(img, body);
     const toggle = () => { const i = picks.indexOf(o.key); if (i >= 0) picks.splice(i,1); else { if (picks.length >= 3) picks.shift(); picks.push(o.key); } renderList(); renderBallot(); };
     b.addEventListener('click', toggle);
@@ -179,6 +202,7 @@ function renderTally(){
     const p = PEOPLE.find(p => p.slug === v.name); names.push(p ? p.name : 'Someone');
     v.picks.slice(0,3).forEach((k,i) => { if (byKey[k]) pts[k] = (pts[k]||0) + (3-i); });
   }
+  const vbk = votersByKey();
   const rows = Object.entries(pts).sort((a,b) => b[1]-a[1]).slice(0,8);
   const t = $('#tally'); t.replaceChildren();
   if (!rows.length){ t.append(el('p','status','No votes yet. Be the first: pick your name below.')); }
@@ -188,9 +212,23 @@ function renderTally(){
     r.append(el('span','rank', String(i+1)));
     const mid = el('div'); mid.style.minWidth='0'; mid.append(el('div','tname','#' + o.rank + ' ' + o.name));
     const bar = el('div','bar'); const fill = el('i'); fill.style.width = (100*p/max) + '%'; bar.append(fill); mid.append(bar);
+    mid.append(el('div','vby', vbyText(vbk[k] || [])));
     r.append(mid, el('span','pts', p + ' pts')); t.append(r);
   });
-  $('#voters').textContent = names.length ? 'Voted (' + names.length + '/13): ' + names.join(', ') : '';
+  $('#voters').textContent = names.length ? 'Voted (' + names.length + '/' + PEOPLE.length + '): ' + names.join(', ') : '';
+  // per-person ballots, everyone can see
+  const bl = $('#ballots'); bl.replaceChildren();
+  const ballots = Object.values(votes).filter(v => v && Array.isArray(v.picks) && v.picks.length).sort((a,b) => personName(a.name).localeCompare(personName(b.name)));
+  if (!ballots.length) bl.append(el('p','status','Nobody has voted yet.'));
+  for (const v of ballots){
+    const r = el('div'); r.append(el('div','tname', personName(v.name)));
+    const ul = el('div','vby'); ul.textContent = v.picks.slice(0,3).map((k,i) => ORD[i] + ': ' + (byKey[k] ? '#' + byKey[k].rank + ' ' + byKey[k].name : '(option no longer listed)')).join('  ·  ');
+    r.append(ul); bl.append(r);
+  }
+  const voted = new Set(ballots.map(v => v.name));
+  const missing = PEOPLE.filter(p => !voted.has(p.slug)).map(p => p.name);
+  $('#notyet').textContent = missing.length ? 'Still to vote: ' + missing.join(', ') : 'Everyone has voted.';
+  renderList();
 }
 $('#f-pool').addEventListener('change', renderList);
 $('#f-single').addEventListener('change', renderList);
