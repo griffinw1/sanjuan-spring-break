@@ -1,6 +1,6 @@
 # Emma
 
-**Notes from the chat:** Not 100% confirmed yet (group is 12 if she can't make it).
+**Notes from the chat:** Maybe: counted out of the price split for now. Not 100% confirmed yet (group is 12 if she can't make it).
 
 | | |
 |---|---|

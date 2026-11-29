@@ -1,11 +1,11 @@
 # San Juan Spring Break 2027
 
-Planning hub for our group trip to **San Juan, Puerto Rico**: 13 people, **Mar 6–12, 2027**
+Planning hub for our group trip to **San Juan, Puerto Rico**: 12 people (Emma counted out for now), **Mar 6–12, 2027**
 (backup **Mar 5–11**).
 
 The site ranks rental options from Airbnb and VRBO (single houses that fit everyone, ranked first when it's our own house with its own pool, plus pairs of
-nearby listings that fit 13 together). It also shows everyone's profile and has voting built in: pick your name, tap Vote on up to 3 options, save. Everyone sees who picked what.
-**Price per person = total ÷ 13.**
+nearby listings that fit 12 together). It also shows everyone's profile and has voting built in: pick your name, tap Vote on up to 3 options, save. Everyone sees who picked what.
+**Price per person = total ÷ 12.**
 
 ## View the site
 
@@ -48,7 +48,7 @@ python3 -m http.server 8000
   - `pool`: `"private"`, `"shared"`, `"yes"` or `"none"`.
   - `dates`: `"Mar 6-12"` or `"Mar 5-11"`. The optional `alt: {"dates", "total"}` holds the same place's price for the other window.
   - `km`: distance to the nightlife area.
-  - `per_person` is shown as `total ÷ 13`. The site recomputes it from `total`.
+  - `per_person` is shown as `total ÷ 12`. The site recomputes it from `total`.
 
 ## Edit your profile
 

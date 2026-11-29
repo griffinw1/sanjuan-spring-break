@@ -6,7 +6,7 @@ const REPO_URL = "https://github.com/griffinw1/sanjuan-spring-break";
 const KV_BASE = "https://keyvalue.immanuel.co/api/KeyVal";
 const KV_APP = "va3p6x28";
 
-const GROUP_SIZE = 13;
+const GROUP_SIZE = 12;
 const BRANCH = "main";
 
 (function () {

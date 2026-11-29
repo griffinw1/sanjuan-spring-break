@@ -1,7 +1,7 @@
-"""Rank Airbnb (+VRBO if present) options for 13 people. Writes data/ranked_all.json."""
+"""Rank Airbnb (+VRBO if present) options for the group. Writes data/ranked_all.json."""
 import json, math, re, os, itertools
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
-N = 13
+N = 12
 CENTER = (18.452, -66.066)  # Condado / Santurce nightlife
 def km(a, b, c, d): return 111 * math.hypot(a - c, (b - d) * math.cos(math.radians(18.4)))
 def area(lat, lng, fallback):
