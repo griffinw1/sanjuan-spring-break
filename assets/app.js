@@ -111,9 +111,9 @@ const BRANCH = "main";
     if (!window.L || !$("#map")) return;
     if (!map) {
       map = L.map("map", { scrollWheelZoom: false, tap: true });
-      L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-        maxZoom: 19, subdomains: "abcd",
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
       L.marker(NIGHTLIFE, { icon: L.divIcon({ className: "", html: '<div class="star">★</div>', iconSize: [26, 26], iconAnchor: [13, 13] }), zIndexOffset: 1000 })
         .bindPopup("<b>Condado / Santurce nightlife</b><br>La Placita, Calle Loíza and Condado are all within ~2 km of here.").addTo(map);
