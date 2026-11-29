@@ -1,5 +1,7 @@
 [
  {
+  "page": "main",
+  "pinned": true,
   "lat": 18.44986,
   "lng": -66.04771,
   "also_on": null,
@@ -66,6 +68,142 @@
   "bed_people": 18
  },
  {
+  "page": "main",
+  "pinned": true,
+  "lat": 18.4486,
+  "lng": -66.0581,
+  "also_on": {
+   "source": "vrbo",
+   "url": "https://www.vrbo.com/5552769",
+   "total": 5318
+  },
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Calle Loiza Getaway",
+  "url": "https://www.airbnb.com/rooms/1672154538594538157",
+  "area": "Ocean Park",
+  "dates": "Mar 6-12",
+  "total": 4081,
+  "per_person": 313.92,
+  "bedrooms": 7,
+  "beds": 10,
+  "baths": 3.0,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "beach access",
+  "rating": 4.44,
+  "reviews": 9,
+  "km": 0.9,
+  "why": "own house + own pool; pool; beach access; 0.9 km to Condado/Santurce nightlife; 4.44\u2605 (9)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1672154538594538157/original/a94882ec-dfd9-40b8-9496-71c1a7dea7ed.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 4171
+  },
+  "apart_m": null,
+  "score": 65.7,
+  "rank": 2,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "double": 2,
+   "queen": 8
+  },
+  "bed_people": 20
+ },
+ {
+  "page": "main",
+  "pinned": true,
+  "lat": 18.4502,
+  "lng": -66.0444,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "The Keys Beach House",
+  "url": "https://www.airbnb.com/rooms/1630555715070866653",
+  "area": "Ocean Park",
+  "dates": "Mar 5-11",
+  "total": 7844,
+  "per_person": 603.38,
+  "bedrooms": 6,
+  "beds": null,
+  "baths": 5.0,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "beach access",
+  "rating": null,
+  "reviews": 0,
+  "km": 2.3,
+  "why": "own house + own pool; pool; beach access; 2.3 km to Condado/Santurce nightlife; only open Mar 5-11; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1630555715070866653/original/95282f10-3b55-4831-aaf8-7745f3e543b4.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 48.4,
+  "rank": 3,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "queen": 8
+  },
+  "bed_people": 16
+ },
+ {
+  "page": "main",
+  "pinned": null,
   "lat": 18.4187,
   "lng": -66.0508,
   "also_on": {
@@ -98,7 +236,7 @@
   },
   "apart_m": null,
   "score": 67.3,
-  "rank": 2,
+  "rank": 4,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -140,6 +278,8 @@
   "bed_people": 16
  },
  {
+  "page": "main",
+  "pinned": null,
   "lat": 18.4436,
   "lng": -66.0706,
   "also_on": null,
@@ -168,398 +308,15 @@
   },
   "apart_m": null,
   "score": 66.7,
-  "rank": 3,
+  "rank": 5,
   "shared_in_chat": false,
   "bed_rooms": [],
   "bed_counts": {},
   "bed_people": 0
  },
  {
-  "lat": 18.4064,
-  "lng": -66.0889,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Home Evol 3 In Puerto Rico",
-  "url": "https://www.airbnb.com/rooms/1694390842259478637",
-  "area": "San Juan",
-  "dates": "Mar 6-12",
-  "total": 2619,
-  "per_person": 201.46,
-  "bedrooms": 7,
-  "beds": 12,
-  "baths": 2.0,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "",
-  "rating": 5.0,
-  "reviews": 3,
-  "km": 5.6,
-  "why": "own house + own pool; pool; 5.6 km to Condado/Santurce nightlife; 5.0\u2605 (3)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694390842259478637/original/28575cf9-6ec0-4f8c-9166-ed579e0b089b.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 66.3,
-  "rank": 4,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 bunk bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "1 bunk bed"
-   },
-   {
-    "room": "Bedroom 7",
-    "beds": "2 bunk beds"
-   }
-  ],
-  "bed_counts": {
-   "king": 4,
-   "bunk": 4
-  },
-  "bed_people": 16
- },
- {
-  "lat": 18.4486,
-  "lng": -66.0581,
-  "also_on": {
-   "source": "vrbo",
-   "url": "https://www.vrbo.com/5552769",
-   "total": 5318
-  },
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Calle Loiza Getaway",
-  "url": "https://www.airbnb.com/rooms/1672154538594538157",
-  "area": "Ocean Park",
-  "dates": "Mar 6-12",
-  "total": 4081,
-  "per_person": 313.92,
-  "bedrooms": 7,
-  "beds": 10,
-  "baths": 3.0,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "beach access",
-  "rating": 4.44,
-  "reviews": 9,
-  "km": 0.9,
-  "why": "own house + own pool; pool; beach access; 0.9 km to Condado/Santurce nightlife; 4.44\u2605 (9)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1672154538594538157/original/a94882ec-dfd9-40b8-9496-71c1a7dea7ed.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 4171
-  },
-  "apart_m": null,
-  "score": 65.7,
-  "rank": 5,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 queen beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 7",
-    "beds": "2 queen beds"
-   }
-  ],
-  "bed_counts": {
-   "double": 2,
-   "queen": 8
-  },
-  "bed_people": 20
- },
- {
-  "lat": 18.43201,
-  "lng": -65.99957,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "XL- Hidden Gem Oasis Private Pool 4 min to SJU",
-  "url": "https://www.airbnb.com/rooms/941159538582578976",
-  "area": "Isla Verde/Carolina beach",
-  "dates": "Mar 6-12",
-  "total": 4432,
-  "per_person": 340.92,
-  "bedrooms": 6,
-  "beds": 10,
-  "baths": 3.0,
-  "sleeps": 15,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.95,
-  "reviews": 78,
-  "km": 7.3,
-  "why": "own house + own pool; pool; 7.3 km to Condado/Santurce nightlife; 4.95\u2605 (78)",
-  "photo": "https://a0.muscache.com/im/pictures/d1de5a68-de01-46d6-964c-06885292379d.jpg",
-  "alt": null,
-  "apart_m": null,
-  "score": 63.0,
-  "rank": 6,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed, 1 sofa bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "1 bunk bed"
-   },
-   {
-    "room": "Living room 1",
-    "beds": "1 sofa bed"
-   },
-   {
-    "room": "Living room 2",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 2,
-   "double": 3,
-   "sofa bed": 3,
-   "bunk": 1
-  },
-  "bed_people": 18
- },
- {
-  "lat": 18.3958,
-  "lng": -65.9631,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Luxury Villa Duplex",
-  "url": "https://www.airbnb.com/rooms/1135620942703635188",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 4948,
-  "per_person": 380.62,
-  "bedrooms": 5,
-  "beds": 7,
-  "baths": 3.5,
-  "sleeps": 14,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.97,
-  "reviews": 87,
-  "km": 12.5,
-  "why": "own house + own pool; pool; 12.5 km to Condado/Santurce nightlife; 4.97\u2605 (87)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1135620942703635188/original/a76f6540-646e-4214-bab5-9383622641d4.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 5141
-  },
-  "apart_m": null,
-  "score": 59.2,
-  "rank": 7,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "king": 2,
-   "queen": 2,
-   "double": 2,
-   "sofa bed": 1
-  },
-  "bed_people": 14
- },
- {
-  "lat": 18.429276,
-  "lng": -66.003033,
-  "also_on": null,
-  "kind": "single",
-  "source": "vrbo",
-  "name": "PrivatePool/ 5 Min Airport & Isla Verde Beach/ 5 Bed /3 Bath",
-  "url": "https://www.vrbo.com/2386040",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 2688,
-  "per_person": 206.77,
-  "bedrooms": 5,
-  "beds": 11,
-  "baths": 3.0,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 4.7,
-  "reviews": 25,
-  "km": 7.1,
-  "why": "own house + own pool; private pool; 7.1 km to Condado/Santurce nightlife; 4.7\u2605 (25)",
-  "photo": "https://media.vrbo.com/lodging/70000000/69670000/69666000/69665924/51f32b2f.jpg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 2785
-  },
-  "apart_m": null,
-  "score": 59.2,
-  "rank": 8,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "3 Twin Beds"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "2 Twin Beds and 1 Queen Bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 4,
-   "single": 5
-  },
-  "bed_people": 13
- },
- {
-  "lat": 18.42877,
-  "lng": -66.005134,
-  "also_on": null,
-  "kind": "single",
-  "source": "vrbo",
-  "name": "Sleep13-Water Tank-Solar Panels & Pool Jacuzzi & Bbq- 5 Min to Airport & Beach",
-  "url": "https://www.vrbo.com/4386569",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 3147,
-  "per_person": 242.08,
-  "bedrooms": 4,
-  "beds": 8,
-  "baths": null,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 4.7,
-  "reviews": 6,
-  "km": 6.9,
-  "why": "own house + own pool; private pool; 6.9 km to Condado/Santurce nightlife; 4.7\u2605 (6)",
-  "photo": "https://media.vrbo.com/lodging/113000000/112260000/112256600/112256502/13d6c213.jpg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 3147
-  },
-  "apart_m": null,
-  "score": 59.0,
-  "rank": 9,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "2 Queen Beds"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 King Bed and 1 Double Futon"
-   }
-  ],
-  "bed_counts": {
-   "queen": 4,
-   "king": 1,
-   "sofa bed": 1
-  },
-  "bed_people": 12
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.44167,
   "lng": -66.02615,
   "also_on": null,
@@ -588,7 +345,7 @@
   },
   "apart_m": null,
   "score": 58.8,
-  "rank": 10,
+  "rank": 6,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -629,130 +386,8 @@
   "bed_people": 18
  },
  {
-  "lat": 18.40032131028029,
-  "lng": -65.99590412850331,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Los Ramos Village Private POOL gem SPOT",
-  "url": "https://www.airbnb.com/rooms/1332591212349511799",
-  "area": "San Juan",
-  "dates": "Mar 6-12",
-  "total": 3100,
-  "per_person": 238.46,
-  "bedrooms": 5,
-  "beds": 10,
-  "baths": 4.0,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "",
-  "rating": 5.0,
-  "reviews": 16,
-  "km": 9.3,
-  "why": "own house + own pool; pool; 9.3 km to Condado/Santurce nightlife; 5.0\u2605 (16)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1332591212349511799/original/09b506f7-aa48-4141-996f-0a7938241e6c.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 58.6,
-  "rank": 11,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed, 1 sofa bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed, 1 single bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 bunk bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 queen bed, 1 sofa bed"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "king": 1,
-   "sofa bed": 3,
-   "queen": 2,
-   "double": 1,
-   "single": 1,
-   "bunk": 1
-  },
-  "bed_people": 17
- },
- {
-  "lat": 18.4447,
-  "lng": -66.1847,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "CASA ESPECIAL@10min from Dorado, 20 min from SJ.",
-  "url": "https://www.airbnb.com/rooms/50549295",
-  "area": "Levittown",
-  "dates": "Mar 6-12",
-  "total": 2338,
-  "per_person": 179.85,
-  "bedrooms": 5,
-  "beds": 8,
-  "baths": 3.0,
-  "sleeps": 15,
-  "pool": "yes",
-  "beach": "beachfront",
-  "rating": 4.78,
-  "reviews": 168,
-  "km": 12.5,
-  "why": "own house + own pool; pool; beachfront; 12.5 km to Condado/Santurce nightlife; 4.78\u2605 (168)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-50549295/original/143cc8fb-227e-4f62-a3fc-72e9c33106cd.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 2401
-  },
-  "apart_m": null,
-  "score": 58.5,
-  "rank": 12,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "2 bunk beds"
-   }
-  ],
-  "bed_counts": {
-   "king": 1,
-   "queen": 3,
-   "bunk": 2
-  },
-  "bed_people": 12
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.451311,
   "lng": -66.054045,
   "also_on": null,
@@ -781,7 +416,7 @@
   },
   "apart_m": null,
   "score": 58.4,
-  "rank": 13,
+  "rank": 7,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -824,6 +459,8 @@
   "bed_people": 16
  },
  {
+  "page": "main",
+  "pinned": null,
   "lat": 18.4429,
   "lng": -66.0289,
   "also_on": null,
@@ -852,7 +489,7 @@
   },
   "apart_m": null,
   "score": 57.9,
-  "rank": 14,
+  "rank": 8,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -890,6 +527,8 @@
   "bed_people": 16
  },
  {
+  "page": "main",
+  "pinned": null,
   "lat": 18.4196,
   "lng": -66.0447,
   "also_on": null,
@@ -918,7 +557,7 @@
   },
   "apart_m": null,
   "score": 57.4,
-  "rank": 15,
+  "rank": 9,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -960,6 +599,8 @@
   "bed_people": 18
  },
  {
+  "page": "main",
+  "pinned": null,
   "lat": 18.44403,
   "lng": -66.06973,
   "also_on": null,
@@ -988,187 +629,15 @@
   },
   "apart_m": null,
   "score": 57.3,
-  "rank": 16,
+  "rank": 10,
   "shared_in_chat": false,
   "bed_rooms": [],
   "bed_counts": {},
   "bed_people": 0
  },
  {
-  "lat": 18.4049,
-  "lng": -66.0403,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Casa Dos Pinos- New House with Solar Panel",
-  "url": "https://www.airbnb.com/rooms/759282512702853490",
-  "area": "San Juan",
-  "dates": "Mar 6-12",
-  "total": 5516,
-  "per_person": 424.31,
-  "bedrooms": 5,
-  "beds": 8,
-  "baths": 3.0,
-  "sleeps": 13,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.67,
-  "reviews": 107,
-  "km": 5.9,
-  "why": "own house + own pool; pool; 5.9 km to Condado/Santurce nightlife; 4.67\u2605 (107)",
-  "photo": "https://a0.muscache.com/im/pictures/miso/Hosting-759282512702853490/original/a7f5a104-cce5-4d8d-9e52-69896ed4d43a.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 5556
-  },
-  "apart_m": null,
-  "score": 57.3,
-  "rank": 17,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 double bed, 1 single bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "2 single beds"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "2 queen beds"
-   }
-  ],
-  "bed_counts": {
-   "double": 1,
-   "single": 3,
-   "queen": 3,
-   "king": 1
-  },
-  "bed_people": 13
- },
- {
-  "lat": 18.4292,
-  "lng": -66.0061,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": " Pool |Jacuzzi| 5M SJU Airport & ISLA VERDE BEACH ",
-  "url": "https://www.airbnb.com/rooms/1224025676694774633",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 3327,
-  "per_person": 255.92,
-  "bedrooms": 4,
-  "beds": 8,
-  "baths": 2.0,
-  "sleeps": 13,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.68,
-  "reviews": 57,
-  "km": 6.8,
-  "why": "own house + own pool; pool; 6.8 km to Condado/Santurce nightlife; 4.68\u2605 (57)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1224025676694774633/original/d4a479ff-7557-4e55-98dd-f57662cfc72c.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 56.9,
-  "rank": 18,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 queen beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 king bed, 1 sofa bed, 1 air mattress"
-   },
-   {
-    "room": "Living room",
-    "beds": "2 sofa beds, 1 air mattress"
-   }
-  ],
-  "bed_counts": {
-   "queen": 4,
-   "king": 1,
-   "sofa bed": 3,
-   "air mattress": 2
-  },
-  "bed_people": 20
- },
- {
-  "lat": 18.393373,
-  "lng": -66.117372,
-  "also_on": null,
-  "kind": "single",
-  "source": "vrbo",
-  "name": "Luxury house with a pool with + no chores!",
-  "url": "https://www.vrbo.com/2726121",
-  "area": "Guaynabo",
-  "dates": "Mar 6-12",
-  "total": 4583,
-  "per_person": 352.54,
-  "bedrooms": 5,
-  "beds": 10,
-  "baths": null,
-  "sleeps": 16,
-  "pool": "private",
-  "beach": "",
-  "rating": 4.7,
-  "reviews": 23,
-  "km": 8.5,
-  "why": "own house + own pool; private pool; 8.5 km to Condado/Santurce nightlife; 4.7\u2605 (23)",
-  "photo": "https://media.vrbo.com/lodging/77000000/76640000/76633000/76632976/8d61a023.jpg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 4583
-  },
-  "apart_m": null,
-  "score": 55.3,
-  "rank": 19,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 2",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 Double Beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 Queen Murphy Bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 3,
-   "double": 2
-  },
-  "bed_people": 10
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.445707233755385,
   "lng": -66.03499647410831,
   "also_on": null,
@@ -1194,7 +663,7 @@
   "alt": null,
   "apart_m": null,
   "score": 55.3,
-  "rank": 20,
+  "rank": 11,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -1229,57 +698,8 @@
   "bed_people": 14
  },
  {
-  "lat": 18.4604,
-  "lng": -66.1455,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Beach House Getaway - Cabras Island",
-  "url": "https://www.airbnb.com/rooms/1585194309401284452",
-  "area": "Old San Juan",
-  "dates": "Mar 6-12",
-  "total": 3071,
-  "per_person": 236.23,
-  "bedrooms": 4,
-  "beds": null,
-  "baths": 3.0,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "beachfront",
-  "rating": 4.89,
-  "reviews": 28,
-  "km": 8.4,
-  "why": "own house + own pool; pool; beachfront; 8.4 km to Condado/Santurce nightlife; 4.89\u2605 (28)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1585194309401284452/original/a8399541-9491-4cfa-83ba-37fef5dfc2db.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 54.4,
-  "rank": 21,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "3 queen beds"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "3 queen beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 8
-  },
-  "bed_people": 16
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.45018683609019,
   "lng": -66.0424479066984,
   "also_on": null,
@@ -1308,71 +728,15 @@
   },
   "apart_m": null,
   "score": 54.2,
-  "rank": 22,
+  "rank": 12,
   "shared_in_chat": false,
   "bed_rooms": [],
   "bed_counts": {},
   "bed_people": 0
  },
  {
-  "lat": 18.42223,
-  "lng": -65.98586,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Vip House 3",
-  "url": "https://www.airbnb.com/rooms/943771055134462016",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 1366,
-  "per_person": 105.08,
-  "bedrooms": 4,
-  "beds": 8,
-  "baths": 1.0,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 4.6,
-  "reviews": 52,
-  "km": 9.1,
-  "why": "own house + own pool; private pool; 9.1 km to Condado/Santurce nightlife; 4.6\u2605 (52)",
-  "photo": "https://a0.muscache.com/im/pictures/796a49c6-ee1b-4d0a-9d82-c5953b39de41.jpg",
-  "alt": null,
-  "apart_m": null,
-  "score": 54.1,
-  "rank": 23,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 bunk bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 1,
-   "bunk": 1,
-   "double": 4,
-   "sofa bed": 1
-  },
-  "bed_people": 14
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.440968,
   "lng": -66.029398,
   "also_on": null,
@@ -1401,7 +765,7 @@
   },
   "apart_m": null,
   "score": 54.0,
-  "rank": 24,
+  "rank": 13,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -1440,6 +804,8 @@
   "bed_people": 18
  },
  {
+  "page": "main",
+  "pinned": null,
   "lat": 18.4196,
   "lng": -66.0447,
   "also_on": null,
@@ -1468,7 +834,7 @@
   },
   "apart_m": null,
   "score": 53.8,
-  "rank": 25,
+  "rank": 14,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -1510,6 +876,8 @@
   "bed_people": 18
  },
  {
+  "page": "main",
+  "pinned": null,
   "lat": 18.4486,
   "lng": -66.0581,
   "also_on": {
@@ -1542,7 +910,7 @@
   },
   "apart_m": null,
   "score": 53.7,
-  "rank": 26,
+  "rank": 15,
   "shared_in_chat": true,
   "bed_rooms": [
    {
@@ -1597,506 +965,8 @@
   "bed_people": 34
  },
  {
-  "lat": 18.41165,
-  "lng": -66.03933,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "The house of rest, Luxury Pool, 5 min the AirPort",
-  "url": "https://www.airbnb.com/rooms/1460534199107317559",
-  "area": "San Juan",
-  "dates": "Mar 6-12",
-  "total": 7064,
-  "per_person": 543.38,
-  "bedrooms": 5,
-  "beds": 11,
-  "baths": 3.0,
-  "sleeps": 14,
-  "pool": "yes",
-  "beach": "",
-  "rating": 5.0,
-  "reviews": 38,
-  "km": 5.3,
-  "why": "own house + own pool; pool; 5.3 km to Condado/Santurce nightlife; 5.0\u2605 (38)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1460534199107317559/original/c1f2e219-81c1-4d55-bc43-13f75158bc7b.png",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 7064
-  },
-  "apart_m": null,
-  "score": 53.0,
-  "rank": 27,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "2 bunk beds"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "2 bunk beds"
-   }
-  ],
-  "bed_counts": {
-   "king": 1,
-   "queen": 1,
-   "double": 1,
-   "bunk": 4
-  },
-  "bed_people": 14
- },
- {
-  "lat": 18.42122,
-  "lng": -65.95089,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Las Casitas @ Hacienda Campo Rico (Hacienda Campo Rico)",
-  "url": "https://www.airbnb.com/rooms/20469512",
-  "area": "Carolina",
-  "dates": "Mar 5-11",
-  "total": 6890,
-  "per_person": 530.0,
-  "bedrooms": 6,
-  "beds": 7,
-  "baths": 5.0,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "beach access",
-  "rating": 4.88,
-  "reviews": 25,
-  "km": 12.6,
-  "why": "own house + own pool; private pool; beach access; 12.6 km to Condado/Santurce nightlife; 4.88\u2605 (25); only open Mar 5-11",
-  "photo": "https://a0.muscache.com/im/pictures/miso/Hosting-20469512/original/b0badeb6-90b9-43f6-9d82-9ec41f210220.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 53.0,
-  "rank": 28,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 single bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 queen bed, 1 double bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "1 double bed"
-   }
-  ],
-  "bed_counts": {
-   "single": 1,
-   "king": 1,
-   "double": 3,
-   "queen": 2
-  },
-  "bed_people": 13
- },
- {
-  "lat": 18.3567,
-  "lng": -66.09039,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Private Big 4 House Friends & Fam in SanJuan 4:20",
-  "url": "https://www.airbnb.com/rooms/637574065535912755",
-  "area": "San Juan",
-  "dates": "Mar 5-11",
-  "total": 2981,
-  "per_person": 229.31,
-  "bedrooms": 7,
-  "beds": 12,
-  "baths": 3.0,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.76,
-  "reviews": 89,
-  "km": 10.9,
-  "why": "own house + own pool; pool; 10.9 km to Condado/Santurce nightlife; 4.76\u2605 (89); only open Mar 5-11",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-637574065535912755/original/20696681-3eeb-4190-9135-7f1c1af98a66.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 52.6,
-  "rank": 29,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 double bed, 1 single bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "1 double bed, 1 single bed"
-   },
-   {
-    "room": "Bedroom 7",
-    "beds": "1 double bed"
-   }
-  ],
-  "bed_counts": {
-   "king": 1,
-   "double": 9,
-   "single": 2
-  },
-  "bed_people": 22
- },
- {
-  "lat": 18.3863,
-  "lng": -66.0628,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Botanical Garden Retreat 2",
-  "url": "https://www.airbnb.com/rooms/1174675696019496589",
-  "area": "San Juan",
-  "dates": "Mar 6-12",
-  "total": 3046,
-  "per_person": 234.31,
-  "bedrooms": 5,
-  "beds": 11,
-  "baths": 3.5,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.78,
-  "reviews": 58,
-  "km": 7.3,
-  "why": "own house + own pool; pool; 7.3 km to Condado/Santurce nightlife; 4.78\u2605 (58)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1174675696019496589/original/f6926138-5cd9-45a3-ad59-934a9c8ac579.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 3046
-  },
-  "apart_m": null,
-  "score": 51.9,
-  "rank": 30,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed, 2 single beds"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "2 queen beds"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "2 queen beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "2 double beds"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 6,
-   "single": 2,
-   "double": 2,
-   "sofa bed": 1
-  },
-  "bed_people": 20
- },
- {
-  "lat": 18.395623,
-  "lng": -66.118629,
-  "also_on": null,
-  "kind": "single",
-  "source": "vrbo",
-  "name": "Mansion Laura - a master room for everyone.",
-  "url": "https://www.vrbo.com/3006211",
-  "area": "Guaynabo",
-  "dates": "Mar 5-11",
-  "total": 6554,
-  "per_person": 504.15,
-  "bedrooms": 7,
-  "beds": 7,
-  "baths": null,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 5.0,
-  "reviews": 16,
-  "km": 8.4,
-  "why": "own house + own pool; private pool; 8.4 km to Condado/Santurce nightlife; 5.0\u2605 (16); only open Mar 5-11",
-  "photo": "https://media.vrbo.com/lodging/86000000/85950000/85944900/85944838/w537h683x244y0-f4c992a4.jpg",
-  "alt": null,
-  "apart_m": null,
-  "score": 51.9,
-  "rank": 31,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 Queen Bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 King Bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "1 King Bed"
-   },
-   {
-    "room": "Bedroom 7",
-    "beds": "1 Queen Bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 5,
-   "king": 2
-  },
-  "bed_people": 14
- },
- {
-  "lat": 18.3377,
-  "lng": -66.1193,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "VistaLinda787 - Million Dollar View 4:20",
-  "url": "https://www.airbnb.com/rooms/1222544147223821232",
-  "area": "Guaynabo",
-  "dates": "Mar 5-11",
-  "total": 2430,
-  "per_person": 186.92,
-  "bedrooms": 5,
-  "beds": 10,
-  "baths": 2.0,
-  "sleeps": 15,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.78,
-  "reviews": 50,
-  "km": 13.9,
-  "why": "own house + own pool; pool; 13.9 km to Condado/Santurce nightlife; 4.78\u2605 (50); only open Mar 5-11",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1222544147223821232/original/46fe93ec-be23-4ee2-92f6-16608c9b22af.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 51.5,
-  "rank": 32,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "3 double beds, 1 single bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "2 single beds"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "king": 1,
-   "double": 5,
-   "single": 3,
-   "sofa bed": 1
-  },
-  "bed_people": 17
- },
- {
-  "lat": 18.42259,
-  "lng": -65.9833,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Vip House 1",
-  "url": "https://www.airbnb.com/rooms/921076480759571984",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 1422,
-  "per_person": 109.38,
-  "bedrooms": 5,
-  "beds": 7,
-  "baths": null,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 4.48,
-  "reviews": 54,
-  "km": 9.3,
-  "why": "own house + own pool; private pool; 9.3 km to Condado/Santurce nightlife; 4.48\u2605 (54)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-921076480759571984/original/1ca246ab-346a-4a5f-aeb9-447de9c8b733.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 1422
-  },
-  "apart_m": null,
-  "score": 51.2,
-  "rank": 33,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 bunk bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "double": 4,
-   "bunk": 1,
-   "sofa bed": 1
-  },
-  "bed_people": 12
- },
- {
-  "lat": 18.388318766004147,
-  "lng": -66.09747379672476,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Perfect for Families or Groups 4:20",
-  "url": "https://www.airbnb.com/rooms/1268988567789263360",
-  "area": "San Juan",
-  "dates": "Mar 6-12",
-  "total": 1768,
-  "per_person": 136.0,
-  "bedrooms": 5,
-  "beds": 7,
-  "baths": 2.0,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 4.43,
-  "reviews": 35,
-  "km": 7.8,
-  "why": "own house + own pool; private pool; 7.8 km to Condado/Santurce nightlife; 4.43\u2605 (35)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1268988567789263360/original/1566067e-5d10-41d4-b52c-cec490a808b1.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 50.8,
-  "rank": 34,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 double bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 double bed, 2 single beds"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 king bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 king bed"
-   }
-  ],
-  "bed_counts": {
-   "double": 3,
-   "single": 2,
-   "king": 2
-  },
-  "bed_people": 12
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.449595,
   "lng": -66.04744,
   "also_on": null,
@@ -2125,7 +995,7 @@
   },
   "apart_m": null,
   "score": 50.3,
-  "rank": 35,
+  "rank": 16,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2172,157 +1042,8 @@
   "bed_people": 18
  },
  {
-  "lat": 18.31699249776475,
-  "lng": -66.22830841695671,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Luxury Lake Retreat Infinity Pool 40 mins from SJU",
-  "url": "https://www.airbnb.com/rooms/1652945951763723313",
-  "area": "Naranjito",
-  "dates": "Mar 6-12",
-  "total": 4161,
-  "per_person": 320.08,
-  "bedrooms": 6,
-  "beds": 8,
-  "baths": null,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.9,
-  "reviews": 10,
-  "km": 22.7,
-  "why": "own house + own pool; pool; 22.7 km to Condado/Santurce nightlife; 4.9\u2605 (10)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1652945951763723313/original/414e10a5-65f0-484f-995c-ce18a2b5db12.jpeg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 4323
-  },
-  "apart_m": null,
-  "score": 49.9,
-  "rank": 36,
-  "shared_in_chat": false,
-  "bed_rooms": [],
-  "bed_counts": {},
-  "bed_people": 0
- },
- {
-  "lat": 18.40097,
-  "lng": -66.10658,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "Metropolitan Stylish Retreat",
-  "url": "https://www.airbnb.com/rooms/1068647255639955088",
-  "area": "San Juan",
-  "dates": "Mar 5-11",
-  "total": 3545,
-  "per_person": 272.69,
-  "bedrooms": 4,
-  "beds": 8,
-  "baths": 3.0,
-  "sleeps": 15,
-  "pool": "yes",
-  "beach": "",
-  "rating": 4.76,
-  "reviews": 76,
-  "km": 7.1,
-  "why": "own house + own pool; pool; 7.1 km to Condado/Santurce nightlife; 4.76\u2605 (76); only open Mar 5-11",
-  "photo": "https://a0.muscache.com/im/pictures/8c0ffd14-c5ce-4e11-8f32-9504f097f753.jpg",
-  "alt": null,
-  "apart_m": null,
-  "score": 49.7,
-  "rank": 37,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed, 1 single bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 queen bed, 1 single bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "2 queen beds"
-   },
-   {
-    "room": "Living room",
-    "beds": "1 sofa bed"
-   }
-  ],
-  "bed_counts": {
-   "queen": 5,
-   "single": 2,
-   "sofa bed": 1
-  },
-  "bed_people": 14
- },
- {
-  "lat": 18.4502,
-  "lng": -66.0444,
-  "also_on": null,
-  "kind": "single",
-  "source": "airbnb",
-  "name": "The Keys Beach House",
-  "url": "https://www.airbnb.com/rooms/1630555715070866653",
-  "area": "Ocean Park",
-  "dates": "Mar 5-11",
-  "total": 7844,
-  "per_person": 603.38,
-  "bedrooms": 6,
-  "beds": null,
-  "baths": 5.0,
-  "sleeps": 16,
-  "pool": "yes",
-  "beach": "beach access",
-  "rating": null,
-  "reviews": 0,
-  "km": 2.3,
-  "why": "own house + own pool; pool; beach access; 2.3 km to Condado/Santurce nightlife; only open Mar 5-11; new/unreviewed, check carefully",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1630555715070866653/original/95282f10-3b55-4831-aaf8-7745f3e543b4.jpeg",
-  "alt": null,
-  "apart_m": null,
-  "score": 48.4,
-  "rank": 38,
-  "shared_in_chat": false,
-  "bed_rooms": [
-   {
-    "room": "Bedroom 1",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 2",
-    "beds": "2 queen beds"
-   },
-   {
-    "room": "Bedroom 3",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 4",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 5",
-    "beds": "1 queen bed"
-   },
-   {
-    "room": "Bedroom 6",
-    "beds": "2 queen beds"
-   }
-  ],
-  "bed_counts": {
-   "queen": 8
-  },
-  "bed_people": 16
- },
- {
+  "page": "main",
+  "pinned": null,
   "lat": 18.452407006490056,
   "lng": -66.05506349008199,
   "also_on": null,
@@ -2348,7 +1069,7 @@
   "alt": null,
   "apart_m": null,
   "score": 48.1,
-  "rank": 39,
+  "rank": 17,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2391,35 +1112,625 @@
   "bed_people": 16
  },
  {
-  "lat": 18.34314,
-  "lng": -65.91902,
+  "page": "main",
+  "pinned": null,
+  "lat": 18.44967,
+  "lng": -66.047699,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Pool Mansion walk to Beach, sleeps 30+guests",
+  "url": "https://www.vrbo.com/4391724",
+  "area": "Ocean Park",
+  "dates": "Mar 6-12",
+  "total": 14557,
+  "per_person": 1119.77,
+  "bedrooms": 11,
+  "beds": 22,
+  "baths": null,
+  "sleeps": 30,
+  "pool": "private",
+  "beach": "walk to beach",
+  "rating": 5.0,
+  "reviews": 2,
+  "km": 1.9,
+  "why": "own house + own pool; private pool; walk to beach; 1.9 km to Condado/Santurce nightlife; 5.0\u2605 (2)",
+  "photo": "https://media.vrbo.com/lodging/113000000/112360000/112356200/112356154/493e5b1a.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 14477
+  },
+  "apart_m": null,
+  "score": 47.9,
+  "rank": 18,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 11",
+    "beds": "2 Queen Beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 4,
+   "queen": 14
+  },
+  "bed_people": 36
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.41843,
+  "lng": -66.04356,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
-  "name": "Hacienda w/Pool | 18 min Airport | Ocean+Mntn View",
-  "url": "https://www.airbnb.com/rooms/1283445835228545773",
-  "area": "Carolina",
-  "dates": "Mar 6-12",
-  "total": 6650,
-  "per_person": 511.54,
-  "bedrooms": 5,
-  "beds": 7,
+  "name": "San Juan 3-Home Estate \u2022 7BR, Pool, Groups",
+  "url": "https://www.airbnb.com/rooms/1715428769306980545",
+  "area": "San Juan",
+  "dates": "Mar 5-11",
+  "total": 3160,
+  "per_person": 243.08,
+  "bedrooms": 7,
+  "beds": 11,
   "baths": 4.0,
   "sleeps": 14,
   "pool": "yes",
   "beach": "",
-  "rating": 5.0,
-  "reviews": 104,
-  "km": 19.6,
-  "why": "own house + own pool; pool; 19.6 km to Condado/Santurce nightlife; 5.0\u2605 (104)",
-  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1283445835228545773/original/acb3fd50-2f24-433f-9914-c66b3ebda61e.jpeg",
+  "rating": null,
+  "reviews": 0,
+  "km": 4.4,
+  "why": "own house + own pool; pool; 4.4 km to Condado/Santurce nightlife; only open Mar 5-11; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1715428769306980545/original/c21322e8-7cfc-4cea-85f3-2444d3355a92.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 47.8,
+  "rank": 19,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "double": 1,
+   "single": 2,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "bed_people": 18
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.4511,
+  "lng": -66.0444,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Oasis ",
+  "url": "https://www.airbnb.com/rooms/1795868665444375178",
+  "area": "Ocean Park",
+  "dates": "Mar 5-11",
+  "total": 8025,
+  "per_person": 617.31,
+  "bedrooms": 6,
+  "beds": null,
+  "baths": 5.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beach access",
+  "rating": null,
+  "reviews": 0,
+  "km": 2.3,
+  "why": "own house + own pool; pool; beach access; 2.3 km to Condado/Santurce nightlife; new listing, no reviews; only open Mar 5-11; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1795868665444375178/original/d6503e98-bcf9-4e4e-880a-301a08b26cd8.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 47.7,
+  "rank": 20,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7
+  },
+  "bed_people": 14
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.443,
+  "lng": -66.0296,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Casa Luna ",
+  "url": "https://www.airbnb.com/rooms/1727230852937534055",
+  "area": "Isla Verde/Carolina beach",
+  "dates": "Mar 6-12",
+  "total": 7800,
+  "per_person": 600.0,
+  "bedrooms": 7,
+  "beds": null,
+  "baths": 6.5,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beach access",
+  "rating": null,
+  "reviews": 0,
+  "km": 4.0,
+  "why": "own house + own pool; pool; beach access; 4.0 km to Condado/Santurce nightlife; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1727230852937534055/original/d8bcd1db-9a29-4af6-a9cb-403b079cd121.jpeg",
   "alt": {
    "dates": "Mar 5-11",
-   "total": 6761
+   "total": 7800
   },
   "apart_m": null,
-  "score": 47.9,
-  "rank": 40,
+  "score": 46.5,
+  "rank": 21,
+  "shared_in_chat": false
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.44,
+  "lng": -66.0267,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Casa Corozo",
+  "url": "https://www.airbnb.com/rooms/1755334779578274060",
+  "area": "Isla Verde/Carolina beach",
+  "dates": "Mar 6-12",
+  "total": 6046,
+  "per_person": 465.08,
+  "bedrooms": 5,
+  "beds": null,
+  "baths": 3.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beach access",
+  "rating": null,
+  "reviews": 0,
+  "km": 4.3,
+  "why": "own house + own pool; pool; beach access; 4.3 km to Condado/Santurce nightlife; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1755334779578274060/original/1133d183-7ad8-44e9-9c45-94a2a1173512.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 6131
+  },
+  "apart_m": null,
+  "score": 46.3,
+  "rank": 22,
+  "shared_in_chat": false
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.4496,
+  "lng": -66.0706,
+  "also_on": {
+   "source": "vrbo",
+   "url": "https://www.vrbo.com/4705153",
+   "total": 6907
+  },
+  "kind": "single",
+  "source": "airbnb",
+  "name": "La Placita by Saffra \u00b7 Pool & City Life 4&5",
+  "url": "https://www.airbnb.com/rooms/40375437",
+  "area": "Miramar/Santurce",
+  "dates": "Mar 6-12",
+  "total": 6665,
+  "per_person": 512.69,
+  "bedrooms": 5,
+  "beds": 7,
+  "baths": 3.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.81,
+  "reviews": 117,
+  "km": 0.6,
+  "why": "pool; 0.6 km to Condado/Santurce nightlife; 4.81\u2605 (117)",
+  "photo": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-40375437/original/2fae18d4-ecfd-4ea9-be39-f0481ce3014c.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 6665
+  },
+  "apart_m": null,
+  "score": 46.3,
+  "rank": 23,
+  "shared_in_chat": false
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.45088,
+  "lng": -66.04632,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Casa Loiza 2 Pools",
+  "url": "https://www.airbnb.com/rooms/36064370",
+  "area": "Ocean Park",
+  "dates": "Mar 6-12",
+  "total": 12457,
+  "per_person": 958.23,
+  "bedrooms": 9,
+  "beds": 12,
+  "baths": 4.0,
+  "sleeps": 16,
+  "pool": "private",
+  "beach": "",
+  "rating": 4.74,
+  "reviews": 35,
+  "km": 2.1,
+  "why": "own house + own pool; private pool; 2.1 km to Condado/Santurce nightlife; 4.74\u2605 (35)",
+  "photo": "https://a0.muscache.com/im/pictures/ceb7fe3f-5bb3-4b2f-bfde-06049cccb04c.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 12270
+  },
+  "apart_m": null,
+  "score": 45.2,
+  "rank": 24,
+  "shared_in_chat": false
+ },
+ {
+  "page": "main",
+  "pinned": null,
+  "lat": 18.44197,
+  "lng": -66.03331,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "#9 Amazing Isla Verde Beach Pool House ",
+  "url": "https://www.airbnb.com/rooms/53290642",
+  "area": "Isla Verde/Carolina beach",
+  "dates": "Mar 6-12",
+  "total": 10361,
+  "per_person": 797.0,
+  "bedrooms": 7,
+  "beds": 12,
+  "baths": 6.5,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.7,
+  "reviews": 50,
+  "km": 3.6,
+  "why": "own house + own pool; pool; 3.6 km to Condado/Santurce nightlife; 4.7\u2605 (50)",
+  "photo": "https://a0.muscache.com/im/pictures/e48915fb-1baa-4977-85af-a1f8fee6bd43.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 10361
+  },
+  "apart_m": null,
+  "score": 44.4,
+  "rank": 25,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4064,
+  "lng": -66.0889,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Home Evol 3 In Puerto Rico",
+  "url": "https://www.airbnb.com/rooms/1694390842259478637",
+  "area": "San Juan",
+  "dates": "Mar 6-12",
+  "total": 2619,
+  "per_person": 201.46,
+  "bedrooms": 7,
+  "beds": 12,
+  "baths": 2.0,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "",
+  "rating": 5.0,
+  "reviews": 3,
+  "km": 5.6,
+  "why": "own house + own pool; pool; 5.6 km to Condado/Santurce nightlife; 5.0\u2605 (3)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694390842259478637/original/28575cf9-6ec0-4f8c-9166-ed579e0b089b.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 66.3,
+  "rank": 26,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 bunk beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 4,
+   "bunk": 4
+  },
+  "bed_people": 16
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.413,
+  "lng": -65.7729,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "PicuasMar: BIG NEW POOL, Beach, Sun & Fun!",
+  "url": "https://www.airbnb.com/rooms/782105567659917959",
+  "area": "R\u00edo Grande",
+  "dates": "Mar 6-12",
+  "total": 6147,
+  "per_person": 472.85,
+  "bedrooms": 5,
+  "beds": 8,
+  "baths": 4.0,
+  "sleeps": 13,
+  "pool": "private",
+  "beach": "beachfront",
+  "rating": 4.89,
+  "reviews": 84,
+  "km": 31.2,
+  "why": "own house + own pool; private pool; beachfront; 31.2 km to Condado/Santurce nightlife; 4.89\u2605 (84)",
+  "photo": "https://a0.muscache.com/im/pictures/84086425-2d37-4d4a-a295-1ce0272a40f9.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 6147
+  },
+  "apart_m": null,
+  "score": 64.5,
+  "rank": 27,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "bunk": 2
+  },
+  "bed_people": 12
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.43201,
+  "lng": -65.99957,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "XL- Hidden Gem Oasis Private Pool 4 min to SJU",
+  "url": "https://www.airbnb.com/rooms/941159538582578976",
+  "area": "Isla Verde/Carolina beach",
+  "dates": "Mar 6-12",
+  "total": 4432,
+  "per_person": 340.92,
+  "bedrooms": 6,
+  "beds": 10,
+  "baths": 3.0,
+  "sleeps": 15,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.95,
+  "reviews": 78,
+  "km": 7.3,
+  "why": "own house + own pool; pool; 7.3 km to Condado/Santurce nightlife; 4.95\u2605 (78)",
+  "photo": "https://a0.muscache.com/im/pictures/d1de5a68-de01-46d6-964c-06885292379d.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": 63.0,
+  "rank": 28,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 2,
+   "double": 3,
+   "sofa bed": 3,
+   "bunk": 1
+  },
+  "bed_people": 18
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.3958,
+  "lng": -65.9631,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Luxury Villa Duplex",
+  "url": "https://www.airbnb.com/rooms/1135620942703635188",
+  "area": "Carolina",
+  "dates": "Mar 6-12",
+  "total": 4948,
+  "per_person": 380.62,
+  "bedrooms": 5,
+  "beds": 7,
+  "baths": 3.5,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.97,
+  "reviews": 87,
+  "km": 12.5,
+  "why": "own house + own pool; pool; 12.5 km to Condado/Santurce nightlife; 4.97\u2605 (87)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1135620942703635188/original/a76f6540-646e-4214-bab5-9383622641d4.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 5141
+  },
+  "apart_m": null,
+  "score": 59.2,
+  "rank": 29,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2432,7 +1743,623 @@
    },
    {
     "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 2,
+   "queen": 2,
+   "double": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 14
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.429276,
+  "lng": -66.003033,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "PrivatePool/ 5 Min Airport & Isla Verde Beach/ 5 Bed /3 Bath",
+  "url": "https://www.vrbo.com/2386040",
+  "area": "Carolina",
+  "dates": "Mar 6-12",
+  "total": 2688,
+  "per_person": 206.77,
+  "bedrooms": 5,
+  "beds": 11,
+  "baths": 3.0,
+  "sleeps": 14,
+  "pool": "private",
+  "beach": "",
+  "rating": 4.7,
+  "reviews": 25,
+  "km": 7.1,
+  "why": "own house + own pool; private pool; 7.1 km to Condado/Santurce nightlife; 4.7\u2605 (25)",
+  "photo": "https://media.vrbo.com/lodging/70000000/69670000/69666000/69665924/51f32b2f.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 2785
+  },
+  "apart_m": null,
+  "score": 59.2,
+  "rank": 30,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "3 Twin Beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Twin Beds and 1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "single": 5
+  },
+  "bed_people": 13
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.42877,
+  "lng": -66.005134,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Sleep13-Water Tank-Solar Panels & Pool Jacuzzi & Bbq- 5 Min to Airport & Beach",
+  "url": "https://www.vrbo.com/4386569",
+  "area": "Carolina",
+  "dates": "Mar 6-12",
+  "total": 3147,
+  "per_person": 242.08,
+  "bedrooms": 4,
+  "beds": 8,
+  "baths": null,
+  "sleeps": 14,
+  "pool": "private",
+  "beach": "",
+  "rating": 4.7,
+  "reviews": 6,
+  "km": 6.9,
+  "why": "own house + own pool; private pool; 6.9 km to Condado/Santurce nightlife; 4.7\u2605 (6)",
+  "photo": "https://media.vrbo.com/lodging/113000000/112260000/112256600/112256502/13d6c213.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 3147
+  },
+  "apart_m": null,
+  "score": 59.0,
+  "rank": 31,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 King Bed and 1 Double Futon"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "king": 1,
+   "sofa bed": 1
+  },
+  "bed_people": 12
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.40032131028029,
+  "lng": -65.99590412850331,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Los Ramos Village Private POOL gem SPOT",
+  "url": "https://www.airbnb.com/rooms/1332591212349511799",
+  "area": "San Juan",
+  "dates": "Mar 6-12",
+  "total": 3100,
+  "per_person": 238.46,
+  "bedrooms": 5,
+  "beds": 10,
+  "baths": 4.0,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "",
+  "rating": 5.0,
+  "reviews": 16,
+  "km": 9.3,
+  "why": "own house + own pool; pool; 9.3 km to Condado/Santurce nightlife; 5.0\u2605 (16)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1332591212349511799/original/09b506f7-aa48-4141-996f-0a7938241e6c.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 58.6,
+  "rank": 32,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "sofa bed": 3,
+   "queen": 2,
+   "double": 1,
+   "single": 1,
+   "bunk": 1
+  },
+  "bed_people": 17
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4049,
+  "lng": -66.0403,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Casa Dos Pinos- New House with Solar Panel",
+  "url": "https://www.airbnb.com/rooms/759282512702853490",
+  "area": "San Juan",
+  "dates": "Mar 6-12",
+  "total": 5516,
+  "per_person": 424.31,
+  "bedrooms": 5,
+  "beds": 8,
+  "baths": 3.0,
+  "sleeps": 13,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.67,
+  "reviews": 107,
+  "km": 5.9,
+  "why": "own house + own pool; pool; 5.9 km to Condado/Santurce nightlife; 4.67\u2605 (107)",
+  "photo": "https://a0.muscache.com/im/pictures/miso/Hosting-759282512702853490/original/a7f5a104-cce5-4d8d-9e52-69896ed4d43a.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 5556
+  },
+  "apart_m": null,
+  "score": 57.3,
+  "rank": 33,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 5",
     "beds": "2 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "double": 1,
+   "single": 3,
+   "queen": 3,
+   "king": 1
+  },
+  "bed_people": 13
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4292,
+  "lng": -66.0061,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": " Pool |Jacuzzi| 5M SJU Airport & ISLA VERDE BEACH ",
+  "url": "https://www.airbnb.com/rooms/1224025676694774633",
+  "area": "Carolina",
+  "dates": "Mar 6-12",
+  "total": 3327,
+  "per_person": 255.92,
+  "bedrooms": 4,
+  "beds": 8,
+  "baths": 2.0,
+  "sleeps": 13,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.68,
+  "reviews": 57,
+  "km": 6.8,
+  "why": "own house + own pool; pool; 6.8 km to Condado/Santurce nightlife; 4.68\u2605 (57)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1224025676694774633/original/d4a479ff-7557-4e55-98dd-f57662cfc72c.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 56.9,
+  "rank": 34,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed, 1 sofa bed, 1 air mattress"
+   },
+   {
+    "room": "Living room",
+    "beds": "2 sofa beds, 1 air mattress"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "king": 1,
+   "sofa bed": 3,
+   "air mattress": 2
+  },
+  "bed_people": 20
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.393373,
+  "lng": -66.117372,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Luxury house with a pool with + no chores!",
+  "url": "https://www.vrbo.com/2726121",
+  "area": "Guaynabo",
+  "dates": "Mar 6-12",
+  "total": 4583,
+  "per_person": 352.54,
+  "bedrooms": 5,
+  "beds": 10,
+  "baths": null,
+  "sleeps": 16,
+  "pool": "private",
+  "beach": "",
+  "rating": 4.7,
+  "reviews": 23,
+  "km": 8.5,
+  "why": "own house + own pool; private pool; 8.5 km to Condado/Santurce nightlife; 4.7\u2605 (23)",
+  "photo": "https://media.vrbo.com/lodging/77000000/76640000/76633000/76632976/8d61a023.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 4583
+  },
+  "apart_m": null,
+  "score": 55.3,
+  "rank": 35,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 Double Beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 Queen Murphy Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 3,
+   "double": 2
+  },
+  "bed_people": 10
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.42223,
+  "lng": -65.98586,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Vip House 3",
+  "url": "https://www.airbnb.com/rooms/943771055134462016",
+  "area": "Carolina",
+  "dates": "Mar 6-12",
+  "total": 1366,
+  "per_person": 105.08,
+  "bedrooms": 4,
+  "beds": 8,
+  "baths": 1.0,
+  "sleeps": 14,
+  "pool": "private",
+  "beach": "",
+  "rating": 4.6,
+  "reviews": 52,
+  "km": 9.1,
+  "why": "own house + own pool; private pool; 9.1 km to Condado/Santurce nightlife; 4.6\u2605 (52)",
+  "photo": "https://a0.muscache.com/im/pictures/796a49c6-ee1b-4d0a-9d82-c5953b39de41.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": 54.1,
+  "rank": 36,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 1,
+   "bunk": 1,
+   "double": 4,
+   "sofa bed": 1
+  },
+  "bed_people": 14
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.41165,
+  "lng": -66.03933,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "The house of rest, Luxury Pool, 5 min the AirPort",
+  "url": "https://www.airbnb.com/rooms/1460534199107317559",
+  "area": "San Juan",
+  "dates": "Mar 6-12",
+  "total": 7064,
+  "per_person": 543.38,
+  "bedrooms": 5,
+  "beds": 11,
+  "baths": 3.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "",
+  "rating": 5.0,
+  "reviews": 38,
+  "km": 5.3,
+  "why": "own house + own pool; pool; 5.3 km to Condado/Santurce nightlife; 5.0\u2605 (38)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1460534199107317559/original/c1f2e219-81c1-4d55-bc43-13f75158bc7b.png",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 7064
+  },
+  "apart_m": null,
+  "score": 53.0,
+  "rank": 37,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 bunk beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 1,
+   "double": 1,
+   "bunk": 4
+  },
+  "bed_people": 14
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.42122,
+  "lng": -65.95089,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Las Casitas @ Hacienda Campo Rico (Hacienda Campo Rico)",
+  "url": "https://www.airbnb.com/rooms/20469512",
+  "area": "Carolina",
+  "dates": "Mar 5-11",
+  "total": 6890,
+  "per_person": 530.0,
+  "bedrooms": 6,
+  "beds": 7,
+  "baths": 5.0,
+  "sleeps": 14,
+  "pool": "private",
+  "beach": "beach access",
+  "rating": 4.88,
+  "reviews": 25,
+  "km": 12.6,
+  "why": "own house + own pool; private pool; beach access; 12.6 km to Condado/Santurce nightlife; 4.88\u2605 (25); only open Mar 5-11",
+  "photo": "https://a0.muscache.com/im/pictures/miso/Hosting-20469512/original/b0badeb6-90b9-43f6-9d82-9ec41f210220.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 53.0,
+  "rank": 38,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed"
+   }
+  ],
+  "bed_counts": {
+   "single": 1,
+   "king": 1,
+   "double": 3,
+   "queen": 2
+  },
+  "bed_people": 13
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.3567,
+  "lng": -66.09039,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Private Big 4 House Friends & Fam in SanJuan 4:20",
+  "url": "https://www.airbnb.com/rooms/637574065535912755",
+  "area": "San Juan",
+  "dates": "Mar 5-11",
+  "total": 2981,
+  "per_person": 229.31,
+  "bedrooms": 7,
+  "beds": 12,
+  "baths": 3.0,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.76,
+  "reviews": 89,
+  "km": 10.9,
+  "why": "own house + own pool; pool; 10.9 km to Condado/Santurce nightlife; 4.76\u2605 (89); only open Mar 5-11",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-637574065535912755/original/20696681-3eeb-4190-9135-7f1c1af98a66.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 52.6,
+  "rank": 39,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
    },
    {
     "room": "Bedroom 4",
@@ -2440,14 +2367,1429 @@
    },
    {
     "room": "Bedroom 5",
-    "beds": "1 queen bed"
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 double bed"
    }
   ],
   "bed_counts": {
    "king": 1,
-   "queen": 4,
-   "double": 2
+   "double": 9,
+   "single": 2
+  },
+  "bed_people": 22
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.3863,
+  "lng": -66.0628,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Botanical Garden Retreat 2",
+  "url": "https://www.airbnb.com/rooms/1174675696019496589",
+  "area": "San Juan",
+  "dates": "Mar 6-12",
+  "total": 3046,
+  "per_person": 234.31,
+  "bedrooms": 5,
+  "beds": 11,
+  "baths": 3.5,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "",
+  "rating": 4.78,
+  "reviews": 58,
+  "km": 7.3,
+  "why": "own house + own pool; pool; 7.3 km to Condado/Santurce nightlife; 4.78\u2605 (58)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1174675696019496589/original/f6926138-5cd9-45a3-ad59-934a9c8ac579.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 3046
+  },
+  "apart_m": null,
+  "score": 51.9,
+  "rank": 40,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed, 2 single beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 6,
+   "single": 2,
+   "double": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 20
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.395623,
+  "lng": -66.118629,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Mansion Laura - a master room for everyone.",
+  "url": "https://www.vrbo.com/3006211",
+  "area": "Guaynabo",
+  "dates": "Mar 5-11",
+  "total": 6554,
+  "per_person": 504.15,
+  "bedrooms": 7,
+  "beds": 7,
+  "baths": null,
+  "sleeps": 14,
+  "pool": "private",
+  "beach": "",
+  "rating": 5.0,
+  "reviews": 16,
+  "km": 8.4,
+  "why": "own house + own pool; private pool; 8.4 km to Condado/Santurce nightlife; 5.0\u2605 (16); only open Mar 5-11",
+  "photo": "https://media.vrbo.com/lodging/86000000/85950000/85944900/85944838/w537h683x244y0-f4c992a4.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": 51.9,
+  "rank": 41,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "king": 2
   },
   "bed_people": 14
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.432991,
+  "lng": -65.878357,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Villa Cristiana: Infinity Pool, Ocean View, Slide, Game Room",
+  "url": "https://www.vrbo.com/4208331",
+  "area": "Lo\u00edza",
+  "dates": "Mar 6-12",
+  "total": 10176,
+  "per_person": 782.77,
+  "bedrooms": 5,
+  "beds": 11,
+  "baths": null,
+  "sleeps": 16,
+  "pool": "private",
+  "beach": "beachfront",
+  "rating": 4.9,
+  "reviews": 9,
+  "km": 19.9,
+  "why": "own house + own pool; private pool; beachfront; 19.9 km to Condado/Santurce nightlife; 4.9\u2605 (9)",
+  "photo": "https://media.vrbo.com/lodging/110000000/109120000/109112100/109112006/28280743.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": 46.2,
+  "rank": 42,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": null,
+  "lng": null,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Villa Paradiso",
+  "url": "https://www.vrbo.com/130301938",
+  "area": "San Juan (unverified)",
+  "dates": "Mar 6-12",
+  "total": 13591,
+  "per_person": 1045.46,
+  "bedrooms": 9,
+  "beds": 11,
+  "baths": null,
+  "sleeps": null,
+  "pool": "private",
+  "beach": "beachfront",
+  "rating": 5.0,
+  "reviews": 1,
+  "km": null,
+  "why": "own house + own pool; private pool; beachfront; 5.0\u2605 (1)",
+  "photo": "https://media.vrbo.com/lodging/131000000/130310000/130302000/130301938/c74711f4.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 13591
+  },
+  "apart_m": null,
+  "score": 40.3,
+  "rank": 43,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.380873,
+  "lng": -65.829855,
+  "also_on": {
+   "source": "airbnb",
+   "url": "https://www.airbnb.com/rooms/1687061334385933502",
+   "total": 13005
+  },
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Beachfront, Luxury Oasis with Private Resort Pool",
+  "url": "https://www.vrbo.com/5276150",
+  "area": "R\u00edo Grande",
+  "dates": "Mar 6-12",
+  "total": 12628,
+  "per_person": 971.38,
+  "bedrooms": 6,
+  "beds": 8,
+  "baths": null,
+  "sleeps": 16,
+  "pool": "private",
+  "beach": "beachfront",
+  "rating": 5.0,
+  "reviews": 4,
+  "km": 26.1,
+  "why": "own house + own pool; private pool; beachfront; 26.1 km to Condado/Santurce nightlife; 5.0\u2605 (4)",
+  "photo": "https://media.vrbo.com/lodging/131000000/130880000/130874600/130874594/39aa4e41.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": 39.1,
+  "rank": 44,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.43340295350764,
+  "lng": -65.85344902961096,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Beachfront, jacuzzi, gym. Flexible Check out",
+  "url": "https://www.airbnb.com/rooms/1782216479158902600",
+  "area": "Median\u00eda Baja",
+  "dates": "Mar 6-12",
+  "total": 10420,
+  "per_person": 801.54,
+  "bedrooms": 6,
+  "beds": 9,
+  "baths": 6.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beachfront",
+  "rating": 5.0,
+  "reviews": 6,
+  "km": 22.5,
+  "why": "own house + own pool; pool; beachfront; 22.5 km to Condado/Santurce nightlife; 5.0\u2605 (6)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1782216479158902600/original/b355852a-67b9-471a-bcca-79056bdafa45.png",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 10420
+  },
+  "apart_m": null,
+  "score": 37.7,
+  "rank": 45,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "bunk": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 14
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.38062,
+  "lng": -65.74649,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Beach Front near Playa Luquillo",
+  "url": "https://www.airbnb.com/rooms/862435426215766230",
+  "area": "Luquillo",
+  "dates": "Mar 6-12",
+  "total": 5702,
+  "per_person": 438.62,
+  "bedrooms": 6,
+  "beds": 9,
+  "baths": 4.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beachfront",
+  "rating": 4.23,
+  "reviews": 31,
+  "km": 34.6,
+  "why": "own house + own pool; pool; beachfront; 34.6 km to Condado/Santurce nightlife; 4.23\u2605 (31)",
+  "photo": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-862435426215766230/original/c7a656ac-6651-482e-a5cf-60f6769d0ce8.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 5758
+  },
+  "apart_m": null,
+  "score": 37.6,
+  "rank": 46,
+  "shared_in_chat": false,
+  "bed_rooms": [],
+  "bed_counts": {},
+  "bed_people": 0
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.45323,
+  "lng": -66.05107,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Santorini Villa 9BDR+9BA OceanPark Pool BeachHouse",
+  "url": "https://www.airbnb.com/rooms/868798069836194343",
+  "area": "Ocean Park",
+  "dates": "Mar 6-12",
+  "total": 15871,
+  "per_person": 1220.85,
+  "bedrooms": 9,
+  "beds": 12,
+  "baths": 10.5,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "beachfront",
+  "rating": 4.75,
+  "reviews": 59,
+  "km": 1.6,
+  "why": "own house + own pool; pool; beachfront; 1.6 km to Condado/Santurce nightlife; 4.75\u2605 (59)",
+  "photo": "https://a0.muscache.com/im/pictures/miso/Hosting-868798069836194343/original/b7087926-f6e4-4e83-9a46-9ac17a61fe80.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 15645
+  },
+  "apart_m": null,
+  "score": 32.8,
+  "rank": 47,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed, 1 small double bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 3,
+   "sofa bed": 2,
+   "queen": 6,
+   "double": 1
+  },
+  "bed_people": 24
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.3829,
+  "lng": -65.7217,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Guest favorite/amazing beach villa/private pool",
+  "url": "https://www.airbnb.com/rooms/961743967062496753",
+  "area": "Luquillo",
+  "dates": "Mar 5-11",
+  "total": 13472,
+  "per_person": 1036.31,
+  "bedrooms": 10,
+  "beds": 19,
+  "baths": 12.0,
+  "sleeps": 16,
+  "pool": "yes",
+  "beach": "beachfront",
+  "rating": 5.0,
+  "reviews": 25,
+  "km": 37.1,
+  "why": "own house + own pool; pool; beachfront; 37.1 km to Condado/Santurce nightlife; 5.0\u2605 (25); only open Mar 5-11",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-961743967062496753/original/346f3749-7bc2-49fc-bfd3-a8636542f6b3.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 29.700000000000003,
+  "rank": 48,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 sofa bed, 2 bunk beds"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "1 queen bed, 1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7,
+   "bunk": 5,
+   "sofa bed": 2
+  },
+  "bed_people": 28
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.48843,
+  "lng": -66.40837,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Casa Mar Vega Baja, Puerto Rico Apt #5",
+  "url": "https://www.airbnb.com/rooms/49050824",
+  "area": "Vega Baja",
+  "dates": "Mar 6-12",
+  "total": 3911,
+  "per_person": 300.85,
+  "bedrooms": 5,
+  "beds": 9,
+  "baths": 2.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beachfront",
+  "rating": 4.5,
+  "reviews": 10,
+  "km": 36.3,
+  "why": "pool; beachfront; 36.3 km to Condado/Santurce nightlife; 4.5\u2605 (10)",
+  "photo": "https://a0.muscache.com/im/pictures/f1323d9a-9d5a-4820-9021-a3fe9a0a4285.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 3896
+  },
+  "apart_m": null,
+  "score": 27.9,
+  "rank": 49,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 small double beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 small double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 2,
+   "single": 2,
+   "double": 4,
+   "sofa bed": 1
+  },
+  "bed_people": 16
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.451149,
+  "lng": -66.041465,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Oceanfront Villa 9 Bedrooms/9 EnSuite Baths & Pool",
+  "url": "https://www.vrbo.com/5152013",
+  "area": "Ocean Park",
+  "dates": "Mar 6-12",
+  "total": 14191,
+  "per_person": 1091.62,
+  "bedrooms": 9,
+  "beds": 11,
+  "baths": 9.0,
+  "sleeps": 18,
+  "pool": "private",
+  "beach": "beachfront",
+  "rating": 5.0,
+  "reviews": 3,
+  "km": 2.6,
+  "why": "private pool; beachfront; 2.6 km to Condado/Santurce nightlife; 5.0\u2605 (3)",
+  "photo": "https://media.vrbo.com/lodging/128000000/127330000/127327400/127327313/d745c88f.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 14043
+  },
+  "apart_m": null,
+  "score": 24.200000000000003,
+  "rank": 50,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.38001,
+  "lng": -65.71569,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Luquillo| 6BR Beachfront Villa + Rooftop |CivaHaus",
+  "url": "https://www.airbnb.com/rooms/1456609144561969687",
+  "area": "Luquillo",
+  "dates": "Mar 6-12",
+  "total": 4419,
+  "per_person": 339.92,
+  "bedrooms": 6,
+  "beds": 8,
+  "baths": 2.5,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": 4.88,
+  "reviews": 24,
+  "km": 37.8,
+  "why": "no pool; beachfront; 37.8 km to Condado/Santurce nightlife; 4.88\u2605 (24)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1456609144561969687/original/cc09f046-0841-4802-b084-89a69c9d77c0.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 4419
+  },
+  "apart_m": null,
+  "score": 20.0,
+  "rank": 51,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "2 sofa beds"
+   }
+  ],
+  "bed_counts": {
+   "queen": 6,
+   "sofa bed": 2
+  },
+  "bed_people": 16
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.37721,
+  "lng": -65.71495,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Unique & Spacious Family Haven: Roof, Garden, View",
+  "url": "https://www.airbnb.com/rooms/594530648865150608",
+  "area": "Luquillo",
+  "dates": "Mar 6-12",
+  "total": 4290,
+  "per_person": 330.0,
+  "bedrooms": 8,
+  "beds": null,
+  "baths": 4.0,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": 5.0,
+  "reviews": 3,
+  "km": 37.9,
+  "why": "no pool; beachfront; 37.9 km to Condado/Santurce nightlife; 5.0\u2605 (3)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-594530648865150608/original/a8b176f3-a012-4f27-99d2-5dfcd12989bf.png",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 4290
+  },
+  "apart_m": null,
+  "score": 18.1,
+  "rank": 52,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 8
+  },
+  "bed_people": 16
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.44398,
+  "lng": -66.11503,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Portofino Cata\u00f1o entire home maximum 23 people",
+  "url": "https://www.airbnb.com/rooms/1081907751288294568",
+  "area": "Cata\u00f1o",
+  "dates": "Mar 6-12",
+  "total": 5580,
+  "per_person": 429.23,
+  "bedrooms": 5,
+  "beds": 16,
+  "baths": 3.0,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": null,
+  "reviews": 0,
+  "km": 5.2,
+  "why": "no pool; beachfront; 5.2 km to Condado/Santurce nightlife; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/6be62fcb-1406-421a-aaae-55332386a292.jpg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 5580
+  },
+  "apart_m": null,
+  "score": 14.399999999999999,
+  "rank": 53,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom",
+    "beds": "5 queen beds, 4 double beds, 7 sofa beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "5 queen beds, 4 double beds, 7 sofa beds"
+   }
+  ],
+  "bed_counts": {
+   "queen": 10,
+   "double": 8,
+   "sofa bed": 14
+  },
+  "bed_people": 64
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4805,
+  "lng": -66.3439,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Splash Short Term Rental",
+  "url": "https://www.airbnb.com/rooms/1074482184406691092",
+  "area": "Balneario Cerro Gordo",
+  "dates": "Mar 6-12",
+  "total": 4500,
+  "per_person": 346.15,
+  "bedrooms": 5,
+  "beds": 9,
+  "baths": 4.0,
+  "sleeps": 15,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": 4.6,
+  "reviews": 20,
+  "km": 29.4,
+  "why": "no pool; beachfront; 29.4 km to Condado/Santurce nightlife; 4.6\u2605 (20)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1074482184406691092/original/4151897f-9937-44c1-a712-31cf17e2cbd8.png",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 4500
+  },
+  "apart_m": null,
+  "score": 12.8,
+  "rank": 54,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed, 1 bunk bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds"
+   }
+  ],
+  "bed_counts": {
+   "queen": 2,
+   "bunk": 1,
+   "king": 1,
+   "double": 4
+  },
+  "bed_people": 16
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.3846,
+  "lng": -65.7498,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Beachfront Family Escape in Luquillo \u2013 Sleeps 16,",
+  "url": "https://www.airbnb.com/rooms/32496087",
+  "area": "Playa Fortuna",
+  "dates": "Mar 6-12",
+  "total": 4127,
+  "per_person": 317.46,
+  "bedrooms": 4,
+  "beds": 10,
+  "baths": 2.0,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": 4.33,
+  "reviews": 61,
+  "km": 34.1,
+  "why": "no pool; beachfront; 34.1 km to Condado/Santurce nightlife; 4.33\u2605 (61)",
+  "photo": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-32496087/original/c1fc03f9-b9ae-4660-aa38-1b0bb3730aec.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 4088
+  },
+  "apart_m": null,
+  "score": 7.7,
+  "rank": 55,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed, 1 bunk bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed, 1 bunk bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed, 1 bunk bed"
+   }
+  ],
+  "bed_counts": {
+   "double": 3,
+   "bunk": 3,
+   "queen": 1
+  },
+  "bed_people": 14
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.150188,
+  "lng": -65.825928,
+  "also_on": null,
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Fabulous beachfront Palmas del Mar 6 bedrooms for 13!",
+  "url": "https://www.vrbo.com/5191550",
+  "area": "Palmas del Mar, Humacao",
+  "dates": "Mar 6-12",
+  "total": 9879,
+  "per_person": 759.92,
+  "bedrooms": 6,
+  "beds": 8,
+  "baths": null,
+  "sleeps": 13,
+  "pool": "shared",
+  "beach": "beachfront",
+  "rating": null,
+  "reviews": 0,
+  "km": 42.0,
+  "why": "shared pool; beachfront; 42.0 km to Condado/Santurce nightlife; new listing, no reviews; new/unreviewed, check carefully",
+  "photo": "https://media.vrbo.com/lodging/129000000/128230000/128222900/128222843/cbc03b49.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": 0.5,
+  "rank": 56,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.408095,
+  "lng": -66.331898,
+  "also_on": {
+   "source": "airbnb",
+   "url": "https://www.airbnb.com/rooms/1727140272010917689",
+   "total": 9417
+  },
+  "kind": "single",
+  "source": "vrbo",
+  "name": "Villa Rosy Beach House | Sleeps 16 by the Beach",
+  "url": "https://www.vrbo.com/20305023ha",
+  "area": "Vega Alta",
+  "dates": "Mar 6-12",
+  "total": 9110,
+  "per_person": 700.77,
+  "bedrooms": 6,
+  "beds": 11,
+  "baths": null,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": 4.7,
+  "reviews": 3,
+  "km": 28.4,
+  "why": "no pool; beachfront; 28.4 km to Condado/Santurce nightlife; 4.7\u2605 (3)",
+  "photo": "https://media.vrbo.com/lodging/134000000/133680000/133674500/133674472/a2127743.jpg",
+  "alt": null,
+  "apart_m": null,
+  "score": -2.9,
+  "rank": 57,
+  "shared_in_chat": false
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.44371,
+  "lng": -66.01765,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "The Penthouse SJU 8BDR+7BA |Sleep 24| Million$View",
+  "url": "https://www.airbnb.com/rooms/693298922063743328",
+  "area": "Isla Verde/Carolina beach",
+  "dates": "Mar 6-12",
+  "total": 11638,
+  "per_person": 895.23,
+  "bedrooms": 8,
+  "beds": 12,
+  "baths": 7.5,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": 4.85,
+  "reviews": 48,
+  "km": 5.2,
+  "why": "no pool; beachfront; 5.2 km to Condado/Santurce nightlife; 4.85\u2605 (48)",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-693298922063743328/original/fd089a22-8e0b-4ae4-a5d3-3363b7080e8a.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 11460
+  },
+  "apart_m": null,
+  "score": -5.7,
+  "rank": 58,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds, 1 double bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 king bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 4,
+   "queen": 7,
+   "double": 1
+  },
+  "bed_people": 24
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4523,
+  "lng": -66.05052,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Entire Villa - 7BR | Pool + Sun Deck | Ocean Park",
+  "url": "https://www.airbnb.com/rooms/818702052996085995",
+  "area": "Ocean Park",
+  "dates": "Mar 6-12",
+  "total": 20991,
+  "per_person": 1614.69,
+  "bedrooms": 7,
+  "beds": null,
+  "baths": null,
+  "sleeps": 16,
+  "pool": "shared",
+  "beach": "beachfront",
+  "rating": 4.86,
+  "reviews": 21,
+  "km": 1.6,
+  "why": "shared pool; beachfront; 1.6 km to Condado/Santurce nightlife; 4.86\u2605 (21)",
+  "photo": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-818702052996085995/original/94b46514-72c2-4f46-a40d-8fc4813c3a19.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 20766
+  },
+  "apart_m": null,
+  "score": -15.7,
+  "rank": 59,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 6
+  },
+  "bed_people": 12
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4725,
+  "lng": -66.2816,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Beachfront 8BR Building, Sleeps 24 by AQUA",
+  "url": "https://www.airbnb.com/rooms/1437741593742889782",
+  "area": "Dorado",
+  "dates": "Mar 6-12",
+  "total": 16804,
+  "per_person": 1292.62,
+  "bedrooms": 8,
+  "beds": 12,
+  "baths": 4.0,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": null,
+  "reviews": 0,
+  "km": 22.8,
+  "why": "no pool; beachfront; 22.8 km to Condado/Santurce nightlife; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1437741593742889782/original/41493488-b324-4f22-b8d7-4f730560f537.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 16299
+  },
+  "apart_m": null,
+  "score": -38.1,
+  "rank": 60,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 3",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 4",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 8,
+   "sofa bed": 4
+  },
+  "bed_people": 24
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4727,
+  "lng": -66.281,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Beachfront 6BR + Ocean-View PH, Sleeps 22 by AQUA",
+  "url": "https://www.airbnb.com/rooms/1437743526850259578",
+  "area": "Dorado",
+  "dates": "Mar 6-12",
+  "total": 17455,
+  "per_person": 1342.69,
+  "bedrooms": 6,
+  "beds": 9,
+  "baths": 5.0,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": null,
+  "reviews": 0,
+  "km": 22.8,
+  "why": "no pool; beachfront; 22.8 km to Condado/Santurce nightlife; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1437743526850259578/original/0a99872e-434a-4920-9f30-c5334d2a644e.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 16929
+  },
+  "apart_m": null,
+  "score": -48.6,
+  "rank": 61,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 3",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 6,
+   "sofa bed": 3
+  },
+  "bed_people": 18
+ },
+ {
+  "page": "far",
+  "pinned": null,
+  "lat": 18.4725,
+  "lng": -66.2816,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Entire Beachfront 14BR Complex, Sleeps 46 by AQUA",
+  "url": "https://www.airbnb.com/rooms/1411070978106400864",
+  "area": "Dorado",
+  "dates": "Mar 6-12",
+  "total": 35192,
+  "per_person": 2707.08,
+  "bedrooms": 14,
+  "beds": 25,
+  "baths": 9.0,
+  "sleeps": 16,
+  "pool": "none",
+  "beach": "beachfront",
+  "rating": null,
+  "reviews": 0,
+  "km": 22.8,
+  "why": "no pool; beachfront; 22.8 km to Condado/Santurce nightlife; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1411070978106400864/original/2878fe92-37d7-4015-a21d-e2e20dfb09ba.jpeg",
+  "alt": {
+   "dates": "Mar 5-11",
+   "total": 34020
+  },
+  "apart_m": null,
+  "score": -108.9,
+  "rank": 62,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 11",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 12",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 13",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 14",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 3",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 4",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 5",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 6",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 7",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 10,
+   "bunk": 4,
+   "sofa bed": 7
+  },
+  "bed_people": 42
  }
 ]

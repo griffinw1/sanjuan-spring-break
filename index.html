@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/style.css?v=6">
 </head>
-<body>
+<body data-page="main">
   <header class="hero">
     <div class="wrap">
       <p class="eyebrow">Spring Break 2027</p>
@@ -27,6 +27,7 @@
         <a href="#map-sec">Map</a>
         <a href="#options">Options</a>
         <a href="#group">Group</a>
+        <a href="beach.html">Beachfront &amp; farther out →</a>
       </nav>
     </div>
   </header>
@@ -57,6 +58,8 @@
       </div>
       <div id="map" class="map" role="region" aria-label="Map of all options"></div>
     </section>
+
+    <div class="page-switch"><p><strong>This page:</strong> places within 5 km of downtown (Condado, Santurce, Ocean Park, Isla Verde).</p><a class="btn-ghost" href="beach.html">Beachfront houses &amp; farther out →</a></div>
 
     <section id="options" aria-labelledby="options-h">
       <div class="section-head">
@@ -127,6 +130,6 @@
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
-  <script src="assets/app.js?v=5" defer></script>
+  <script src="assets/app.js?v=6" defer></script>
 </body>
 </html>

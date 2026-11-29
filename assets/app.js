@@ -13,7 +13,8 @@ const BRANCH = "main";
   "use strict";
 
   const $ = (sel) => document.querySelector(sel);
-  const state = { listings: [], people: [], votes: {}, picks: [], byKey: {}, loaded: false };
+  const PAGE = document.body.dataset.page || "main"; // "main" (within 5 km of downtown) or "far" (beachfront + farther out)
+  const state = { all: [], listings: [], people: [], votes: {}, picks: [], byKey: {}, loaded: false };
   const ORD = ["1st", "2nd", "3rd"];
   const idFromUrl = (u) => (String(u || "").split("?")[0].replace(/\/+$/, "").split("/").pop() || "").replace(/[^A-Za-z0-9]/g, "");
   const optKey = (l) => (l.kind === "pair" && Array.isArray(l.units) ? l.units.map((u) => idFromUrl(u.url)).sort().join("_") : idFromUrl(l.url));
@@ -211,6 +212,8 @@ const BRANCH = "main";
       </div>
       <div class="body">
         <div class="badges">
+          ${l.pinned ? `<span class="badge pinned">★ Group favorite</span>` : ""}
+          ${l.beach === "beachfront" ? `<span class="badge beachfront">Beachfront</span>` : ""}
           ${isPair ? `<span class="badge pair">Pair · ${units.length} listings</span>` : ""}
           ${sources}
           ${poolBadge(l.pool)}
@@ -245,6 +248,7 @@ const BRANCH = "main";
     const max = num($("#f-max").value);
     return {
       pool: $("#f-pool").checked,
+      beachfront: !!($("#f-beach") && $("#f-beach").checked),
       kind: $("#f-kind").value,
       dates: $("#f-dates").value,
       max: max != null && max > 0 ? max : null,
@@ -256,6 +260,7 @@ const BRANCH = "main";
     const f = readFilters();
     let rows = state.listings.filter((l) => {
       if (f.pool && !hasPool(l)) return false;
+      if (f.beachfront && l.beach !== "beachfront") return false;
       if (f.kind && (l.kind || "single") !== f.kind) return false;
       if (f.dates && !windowFor(l, f.dates)) return false;
       if (f.max != null) {
@@ -273,7 +278,7 @@ const BRANCH = "main";
     };
     rows = rows.slice().sort(sorters[f.sort] || byRank);
 
-    $("#count").textContent = `${rows.length} of ${state.listings.length} options shown`;
+    $("#count").textContent = `${rows.length} of ${state.listings.length} options shown on this page`;
     $("#list").innerHTML = rows.length
       ? rows.map((l) => card(l, f.dates)).join("")
       : `<div class="empty">No options match these filters. <button type="button" class="btn-ghost" id="empty-reset">Reset filters</button></div>`;
@@ -321,6 +326,7 @@ const BRANCH = "main";
     });
     return out.sort((a, b) => a.i - b.i || a.name.localeCompare(b.name));
   }
+  const optHref = (o) => ((o.page || "main") === PAGE ? "" : (o.page === "far" ? "beach.html" : "./")) + "#opt-" + o.rank;
   const optLabel = (k) => { const o = state.byKey[k]; return o ? "#" + o.rank + " " + o.name : "(option no longer listed)"; };
 
   // the free store drops some requests at random, so every read retries a few times
@@ -403,14 +409,14 @@ const BRANCH = "main";
       ? rows.map(([k, p], i) => {
           const o = state.byKey[k];
           const vs = votersFor(k).map((v) => v.name + " (" + ORD[v.i] + ")").join(", ");
-          return `<div class="trow"><span class="n">${i + 1}</span><div style="min-width:0"><a href="#opt-${esc(o.rank)}">#${esc(o.rank)} ${esc(o.name)}</a><div class="bar"><i style="width:${(100 * p) / max}%"></i></div><div class="vby">${esc(vs)}</div></div><span class="pts">${p} pts</span></div>`;
+          return `<div class="trow"><span class="n">${i + 1}</span><div style="min-width:0"><a href="${esc(optHref(o))}">#${esc(o.rank)} ${esc(o.name)}</a><div class="bar"><i style="width:${(100 * p) / max}%"></i></div><div class="vby">${esc(vs)}</div></div><span class="pts">${p} pts</span></div>`;
         }).join("")
       : `<p class="muted">No votes yet. Be the first.</p>`;
     const voted = state.people.filter((p) => (state.votes[p.slug] || []).length);
     $("#ballots").innerHTML = !state.loaded ? `<p class="muted">Loading votes…</p>` : voted.length
       ? voted.map((p) => `<div class="ballot-row"><strong>${esc(firstName(p))}</strong><ol>${state.votes[p.slug].map((k) => {
           const o = state.byKey[k];
-          return `<li>${o ? `<a href="#opt-${esc(o.rank)}">${esc(optLabel(k))}</a>` : esc(optLabel(k))}</li>`;
+          return `<li>${o ? `<a href="${esc(optHref(o))}">${esc(optLabel(k))}</a>` : esc(optLabel(k))}</li>`;
         }).join("")}</ol></div>`).join("")
       : `<p class="muted">Nobody has voted yet.</p>`;
     const missing = state.people.filter((p) => !(state.votes[p.slug] || []).length).map(firstName);
@@ -446,7 +452,7 @@ const BRANCH = "main";
     $("#template-link").href = blobUrl("people/_template.md");
     $("#template-link").target = "_blank";
     $("#template-link").rel = "noopener";
-    ["#f-pool", "#f-kind", "#f-dates", "#f-sort"].forEach((s) => $(s).addEventListener("change", renderList));
+    ["#f-pool", "#f-beach", "#f-kind", "#f-dates", "#f-sort"].forEach((s) => $(s) && $(s).addEventListener("change", renderList));
     $("#f-max").addEventListener("input", renderList);
     $("#f-reset").addEventListener("click", resetFilters);
   }
@@ -460,8 +466,9 @@ const BRANCH = "main";
     if (people.status === "fulfilled") renderPeople();
 
     if (listings.status === "fulfilled" && Array.isArray(listings.value)) {
-      state.listings = listings.value;
-      state.listings.forEach((l) => { state.byKey[optKey(l)] = l; });
+      state.all = listings.value;
+      state.all.forEach((l) => { state.byKey[optKey(l)] = l; });
+      state.listings = state.all.filter((l) => (l.page || "main") === PAGE);
       renderList();
       try { renderMap(); } catch (e) { console.error(e); }
     } else {

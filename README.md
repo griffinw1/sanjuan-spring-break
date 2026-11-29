@@ -9,7 +9,9 @@ nearby listings that fit 13 together). It also shows everyone's profile and has 
 
 ## View the site
 
-**https://griffinw1.github.io/sanjuan-spring-break/**
+**https://griffinw1.github.io/sanjuan-spring-break/** (places within 5 km of downtown, plus the 3 group favorites pinned on top)
+
+Beachfront houses and anything farther out: **https://griffinw1.github.io/sanjuan-spring-break/beach.html**
 
 It's a plain static site: `index.html`, `assets/style.css` and `assets/app.js`. There's no build step.
 The page reads `data/listings.json` and `data/people.json` when it loads.

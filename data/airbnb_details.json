@@ -4074,5 +4074,858 @@
   ],
   "pool": "none",
   "cap": 12
+ },
+ "1008765333651198611": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1029750635784222398": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool/hot tub without a gate or lock",
+   "Vacation rentals with a pool in Fajardo Region",
+   "Vacation rentals with a pool in Puerto Rico"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1039408350298399835": {
+  "amen": [
+   "Beaches",
+   "Private pool",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "private",
+  "cap": 15
+ },
+ "1064739074167767847": {
+  "amen": [
+   "Beach essentials",
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1074482184406691092": {
+  "amen": [
+   "Beach access",
+   "Beach view",
+   "Beaches",
+   "Beachfront vacation rentals in Sabana",
+   "Vacation rentals with beach access in Sabana",
+   "Vacation rentals with beach access in Vega Alta Region",
+   "Waterfront",
+   "Waterfront vacation rentals in Sabana"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "1146603955447317710": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1157931742381036418": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Pitahaya",
+   "Vacation rentals with a pool in Puerto Rico"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1166232781846139129": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Vega Baja",
+   "Vacation rentals with a pool in Vega Baja Region"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1203782419019648228": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool",
+   "Private hot tub - available all year, open 24 hours",
+   "Shared beach access",
+   "Vacation rentals with a pool in Zarzal",
+   "Vacation rentals with beach access in R\u00edo Grande Region",
+   "Vacation rentals with beach access in Zarzal"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "1205767991181110843": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Pool table",
+   "Vacation rentals with a pool in Lo\u00edza",
+   "Vacation rentals with beach access in Lo\u00edza",
+   "Waterfront",
+   "Waterfront vacation rentals in Lo\u00edza"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1206107284577650303": {
+  "amen": [
+   "Beach essentials",
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1239103001312123169": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Sabana",
+   "Vacation rentals with a pool in Vega Alta Region"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1252093675883855617": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Ocean view",
+   "Pool view",
+   "Private pool - available all year, open 24 hours",
+   "Sea view",
+   "Vacation rentals with a pool in Mata de Pl\u00e1tano",
+   "Vacation rentals with a pool in Puerto Rico"
+  ],
+  "pool": "private",
+  "cap": 14
+ },
+ "1320854258485373575": {
+  "amen": [
+   "Beaches",
+   "Pool table",
+   "Vacation rentals with a pool in Dorado",
+   "Vacation rentals with a pool in Dorado Region"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1360901177397421940": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool/hot tub without a gate or lock",
+   "Private hot tub - available all year, open 24 hours",
+   "Vacation rentals with a pool in Dorado",
+   "Vacation rentals with a pool in Dorado Region"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1411070978106400864": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Vacation rentals with beach access in Dorado",
+   "Vacation rentals with beach access in Dorado Region",
+   "Waterfront",
+   "Waterfront vacation rentals in Dorado"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1424636209180652344": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Humacao Region",
+   "Vacation rentals with a pool in Punta Santiago"
+  ],
+  "pool": "yes",
+  "cap": 13
+ },
+ "1436914410208664176": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in Dorado",
+   "Vacation rentals with beach access in Dorado Region"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1437741593742889782": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Vacation rentals with beach access in Dorado",
+   "Waterfront",
+   "Waterfront vacation rentals in Dorado"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1437743526850259578": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Vacation rentals with beach access in Dorado",
+   "Vacation rentals with beach access in Dorado Region",
+   "Waterfront",
+   "Waterfront vacation rentals in Dorado"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1445908241939299018": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Ceiba",
+   "Vacation rentals with a pool in Machos",
+   "Vacation rentals with a pool in Roosevelt Roads"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1456609144561969687": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in Luquillo",
+   "Waterfront",
+   "Waterfront vacation rentals in Luquillo",
+   "Waterfront vacation rentals in Pitahaya"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1457612948939122522": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in R\u00edo Grande Region",
+   "Vacation rentals with a pool in Zarzal",
+   "Vacation rentals with beach access in R\u00edo Grande Region",
+   "Vacation rentals with beach access in Zarzal"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1494170229716512360": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Cabezas",
+   "Vacation rentals with a pool in Fajardo Region",
+   "Vacation rentals with a pool in Las Croabas",
+   "Vacation rentals with beach access in Cabezas",
+   "Vacation rentals with beach access in Las Croabas"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1530511976966795476": {
+  "amen": [
+   "Beaches",
+   "Hot tub",
+   "Pool"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "1536327182583187762": {
+  "amen": [
+   "Beaches",
+   "Hot tub",
+   "Pool",
+   "Pool table"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "1548925653509156515": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Vega Baja Region",
+   "Vacation rentals with a pool in Yeguada",
+   "Vacation rentals with beach access in Vega Baja Region",
+   "Vacation rentals with beach access in Yeguada"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "1602413200889642711": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "16240308": {
+  "amen": [
+   "Beaches",
+   "Ocean view",
+   "Pool view",
+   "Pool/hot tub without a gate or lock",
+   "Private pool",
+   "Sea view",
+   "Vacation rentals with a pool in Machos",
+   "Vacation rentals with a pool in Roosevelt Roads"
+  ],
+  "pool": "private",
+  "cap": 13
+ },
+ "1668247486331386033": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1675495803945685876": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Hot tub",
+   "Pool",
+   "Pool/hot tub without a gate or lock",
+   "Shared beach access",
+   "Vacation rentals with a pool in Humacao Region",
+   "Vacation rentals with a pool in Palmas del Mar",
+   "Vacation rentals with beach access in Humacao Region",
+   "Vacation rentals with beach access in Palmas del Mar"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1686509343195829726": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Machos",
+   "Vacation rentals with a pool in Roosevelt Roads"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1687061334385933502": {
+  "amen": [
+   "Beach access \u2013 Beachfront",
+   "Beach essentials",
+   "Beaches",
+   "Beachfront vacation rentals in Zarzal",
+   "Hot tub",
+   "Pool",
+   "Vacation rentals with a pool in Zarzal",
+   "Vacation rentals with beach access in Zarzal",
+   "Waterfront",
+   "Waterfront vacation rentals in Zarzal"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1692045666449499937": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1692058973247109844": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "1709526516355542928": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Dorado",
+   "Vacation rentals with a pool in Dorado Region"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1718176154445262693": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Vega Baja",
+   "Vacation rentals with a pool in Vega Baja Region"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1721964596461887077": {
+  "amen": [
+   "Beach essentials",
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "1727140272010917689": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in Sabana",
+   "Vacation rentals with beach access in Vega Alta Region",
+   "Waterfront",
+   "Waterfront vacation rentals in Sabana"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1729944324286586554": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "1731383591054067724": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "1737172532780271731": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "1755480321845227360": {
+  "amen": [
+   "Beaches",
+   "Pool table",
+   "Vacation rentals with a pool in Humacao",
+   "Vacation rentals with a pool in Humacao Region",
+   "Vacation rentals with a pool in Puerto Rico"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1782099183508944771": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Waterfront"
+  ],
+  "pool": "yes",
+  "cap": 15
+ },
+ "1804801935624714604": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Pool"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "1812517299593300348": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in R\u00edo Grande Region",
+   "Vacation rentals with a pool in Zarzal"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1814708927556308869": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Ocean view",
+   "Pool",
+   "Pool view",
+   "Vacation rentals with a pool in Palmas del Mar",
+   "Vacation rentals with beach access in Humacao Region",
+   "Vacation rentals with beach access in Palmas del Mar",
+   "Waterfront",
+   "Waterfront vacation rentals in Humacao Region",
+   "Waterfront vacation rentals in Palmas del Mar"
+  ],
+  "pool": "yes",
+  "cap": 15
+ },
+ "1815254551273846205": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool/hot tub without a gate or lock",
+   "Vacation rentals with a pool in Carolina"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "2302261": {
+  "amen": [
+   "Beach access",
+   "Beach view",
+   "Beaches",
+   "Ocean view",
+   "Pool view",
+   "Pool/hot tub without a gate or lock",
+   "Private hot tub",
+   "Sea view",
+   "Vacation rentals with a pool in Mameyes II",
+   "Vacation rentals with beach access in Mameyes II",
+   "Vacation rentals with beach access in R\u00edo Grande Region"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "25903040": {
+  "amen": [
+   "Beach view",
+   "Beaches",
+   "Ocean view",
+   "Pool view",
+   "Pool/hot tub without a gate or lock",
+   "Sea view",
+   "Shared beach access",
+   "Shared hot tub",
+   "Vacation rentals with a pool in Cabezas",
+   "Vacation rentals with a pool in Las Croabas",
+   "Vacation rentals with beach access in Las Croabas",
+   "Waterfront"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "32496087": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Beachfront vacation rentals in Playa Fortuna",
+   "Vacation rentals with beach access in Playa Fortuna",
+   "Waterfront",
+   "Waterfront vacation rentals in Playa Fortuna"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "36005428": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Vacation rentals with beach access in Puerto Nuevo",
+   "Waterfront",
+   "Waterfront vacation rentals in Puerto Nuevo",
+   "Waterfront vacation rentals in Vega Baja Region"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "48135338": {
+  "amen": [
+   "Beaches",
+   "Pool table",
+   "Private hot tub - available all year, open 24 hours",
+   "Shared beach access",
+   "Vacation rentals with a pool in Vega Baja",
+   "Vacation rentals with beach access in Vega Baja"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "49050824": {
+  "amen": [
+   "Beach access",
+   "Beach view",
+   "Beaches",
+   "Beachfront vacation rentals in Puerto Nuevo",
+   "Sea view",
+   "Vacation rentals with a pool in Puerto Nuevo",
+   "Vacation rentals with beach access in Puerto Nuevo"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "50882889": {
+  "amen": [
+   "Beach essentials",
+   "Beach view",
+   "Beaches",
+   "Ocean view",
+   "Sea view",
+   "Shared beach access",
+   "Vacation rentals with beach access in Mameyes I",
+   "Vacation rentals with beach access in Playa Fortuna",
+   "Whirlpool stainless steel gas stove",
+   "Whirlpool stainless steel single oven"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "53064364": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Private pool - available all year",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "private",
+  "cap": 16
+ },
+ "53735143": {
+  "amen": [
+   "Beaches",
+   "Private pool",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "private",
+  "cap": 14
+ },
+ "53735145": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "yes",
+  "cap": 14
+ },
+ "53735147": {
+  "amen": [
+   "Beaches",
+   "Private pool",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "private",
+  "cap": 16
+ },
+ "587063582388943078": {
+  "amen": [
+   "Beaches",
+   "Private pool",
+   "Vacation rentals with a pool in Vega Baja",
+   "Vacation rentals with a pool in Vega Baja Region"
+  ],
+  "pool": "private",
+  "cap": 15
+ },
+ "593620176227512536": {
+  "amen": [
+   "Beach view",
+   "Beaches",
+   "Private pool - available all year",
+   "Vacation rentals with a pool in Fajardo",
+   "Vacation rentals with a pool in Quebrada Fajardo"
+  ],
+  "pool": "private",
+  "cap": 16
+ },
+ "594530648865150608": {
+  "amen": [
+   "Beaches",
+   "Beachfront vacation rentals in Luquillo",
+   "Shared beach access",
+   "Vacation rentals with beach access in Luquillo"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "603015980201939529": {
+  "amen": [
+   "Beach essentials",
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "608366555718538640": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Shared beach access",
+   "Vacation rentals with beach access in Dorado",
+   "Vacation rentals with beach access in Dorado Region",
+   "Vacation rentals with beach access in Puerto Rico"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "674021367303904504": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool/hot tub without a gate or lock",
+   "Private hot tub - available all year, open 24 hours"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "782105567659917959": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beach view",
+   "Beaches",
+   "Beachfront vacation rentals in Zarzal",
+   "Ocean view",
+   "Pool/hot tub without a gate or lock",
+   "Private pool",
+   "Vacation rentals with a pool in Zarzal",
+   "Vacation rentals with beach access in Zarzal",
+   "Waterfront",
+   "Waterfront vacation rentals in Zarzal"
+  ],
+  "pool": "private",
+  "cap": 13
+ },
+ "845661472595985687": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool view",
+   "Vacation rentals with a pool in Sabana",
+   "Vacation rentals with a pool in Vega Alta Region"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "862435426215766230": {
+  "amen": [
+   "Beaches",
+   "Beachfront vacation rentals in Playa Fortuna",
+   "Pool table",
+   "Pool/hot tub without a gate or lock",
+   "Private hot tub",
+   "Shared beach access \u2013 Beachfront",
+   "Vacation rentals with beach access in Mameyes I",
+   "Vacation rentals with beach access in Playa Fortuna",
+   "Waterfront",
+   "Waterfront vacation rentals in Mameyes I",
+   "Waterfront vacation rentals in Playa Fortuna"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "865877011213803186": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Vacation rentals with beach access in Puerto Rico",
+   "Vacation rentals with beach access in Vega Baja",
+   "Vacation rentals with beach access in Vega Baja Region"
+  ],
+  "pool": "none",
+  "cap": 13
+ },
+ "868798734438825126": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Humacao Region",
+   "Vacation rentals with a pool in Puerto Rico",
+   "Vacation rentals with a pool in Punta Santiago"
+  ],
+  "pool": "yes",
+  "cap": 13
+ },
+ "906492502769946577": {
+  "amen": [
+   "Beach access",
+   "Beach essentials",
+   "Beaches",
+   "Ocean view",
+   "Pool view",
+   "Pool/hot tub without a gate or lock",
+   "Private pool",
+   "Vacation rentals with a pool in Zarzal",
+   "Vacation rentals with beach access in Zarzal"
+  ],
+  "pool": "private",
+  "cap": 13
+ },
+ "913805051022586550": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool table",
+   "Pool view",
+   "Private outdoor pool - available all year, pool toys",
+   "Vacation rentals with a pool in Humacao",
+   "Vacation rentals with a pool in Humacao Region"
+  ],
+  "pool": "private",
+  "cap": 16
+ },
+ "937812067514465613": {
+  "amen": [
+   "Beach view",
+   "Beaches",
+   "Pool view",
+   "Pool/hot tub without a gate or lock"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "961743967062496753": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Pool view",
+   "Vacation rentals with a pool in Luquillo",
+   "Vacation rentals with a pool in Pitahaya",
+   "Vacation rentals with beach access in Luquillo",
+   "Vacation rentals with beach access in Pitahaya"
+  ],
+  "pool": "yes",
+  "cap": 16
  }
 }

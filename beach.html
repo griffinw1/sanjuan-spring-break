@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beachfront &amp; Farther Out · San Juan Spring Break</title>
+  <meta name="description" content="Rental options, group profiles and voting for our San Juan, Puerto Rico spring break trip.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="assets/style.css?v=6">
+</head>
+<body data-page="far">
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Spring Break 2027</p>
+      <h1>Beachfront &amp; farther out</h1>
+      <ul class="facts">
+        <li><span>Dates</span><strong>Mar 6–12</strong><em>backup Mar 5–11</em></li>
+        <li><span>Group</span><strong id="fact-size">13 people</strong></li>
+        <li><span>Price per person</span><strong>total ÷ <b id="fact-div">13</b></strong></li>
+      </ul>
+      <nav class="jump">
+        <a href="#vote">Vote</a>
+        <a href="#map-sec">Map</a>
+        <a href="#options">Options</a>
+        <a href="#group">Group</a>
+        <a href="./">← Main page (near downtown)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="vote" aria-labelledby="vote-h">
+      <div class="section-head">
+        <h2 id="vote-h">Vote</h2>
+        <p class="muted">Pick who you are, tap <b>Vote</b> on up to 3 options below (first tap = 1st choice), then save. 1st = 3 pts, 2nd = 2, 3rd = 1. Everyone can see who picked what, and you can change yours anytime.</p>
+      </div>
+      <div class="vote-grid">
+        <div class="vote-box">
+          <h3>Standings</h3>
+          <div id="tally" class="tally"><p class="muted">Loading votes…</p></div>
+        </div>
+        <div class="vote-box">
+          <h3>Who voted for what</h3>
+          <div id="ballots" class="ballots"><p class="muted">Loading votes…</p></div>
+          <p id="notyet" class="muted small"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="map-sec" aria-labelledby="map-h">
+      <div class="section-head">
+        <h2 id="map-h">Map</h2>
+        <p class="muted">Numbers match the ranks below. Green = private pool, blue = pool, grey = no pool. ★ = Condado/Santurce nightlife. Tap a pin for details.</p>
+      </div>
+      <div id="map" class="map" role="region" aria-label="Map of all options"></div>
+    </section>
+
+    <div class="page-switch"><p><strong>This page:</strong> every beachfront house we found (Dorado to Humacao), plus the best places more than 5 km from downtown. Note: all beaches in Puerto Rico are public by law, so "private beach" really means a quiet beach right outside the house.</p><a class="btn-ghost" href="./">← Main page</a></div>
+
+    <section id="options" aria-labelledby="options-h">
+      <div class="section-head">
+        <h2 id="options-h">Rental options</h2>
+        <p class="muted" id="count"></p>
+      </div>
+
+      <form id="filters" class="filters" onsubmit="return false">
+        <label class="chk"><input type="checkbox" id="f-pool"> Pool only</label>
+        <label class="chk"><input type="checkbox" id="f-beach"> Beachfront only</label>
+        <label>Type
+          <select id="f-kind">
+            <option value="">Any</option>
+            <option value="single">Single house</option>
+            <option value="pair">Pair of listings</option>
+          </select>
+        </label>
+        <label>Dates
+          <select id="f-dates">
+            <option value="">Any</option>
+            <option value="Mar 6-12">Mar 6–12</option>
+            <option value="Mar 5-11">Mar 5–11</option>
+          </select>
+        </label>
+        <label>Max / person
+          <input type="number" id="f-max" inputmode="numeric" min="0" step="25" placeholder="$ any">
+        </label>
+        <label>Sort
+          <select id="f-sort">
+            <option value="rank">Rank</option>
+            <option value="price">Price (low → high)</option>
+            <option value="rating">Rating (high → low)</option>
+          </select>
+        </label>
+        <button type="button" id="f-reset" class="btn-ghost">Reset</button>
+      </form>
+
+      <div id="list" class="list" aria-live="polite">
+        <p class="muted">Loading options…</p>
+      </div>
+    </section>
+
+    <section id="group" aria-labelledby="group-h">
+      <div class="section-head">
+        <h2 id="group-h">Group</h2>
+        <p class="muted">Tap a card to edit that profile on GitHub. <a id="template-link" href="#">Start from the template</a>.</p>
+      </div>
+      <div id="people" class="people"><p class="muted">Loading group…</p></div>
+    </section>
+
+  </main>
+
+  <div class="ballot-bar" id="ballot-bar">
+    <div class="wrap bb-in">
+      <label class="bb-me">I am
+        <select id="me"><option value="">Pick your name</option></select>
+      </label>
+      <div id="mypicks" class="mypicks"><span class="muted">Tap Vote on up to 3 options</span></div>
+      <div class="bb-act">
+        <button type="button" class="btn-ghost" id="clear">Clear</button>
+        <button type="button" class="btn" id="save" disabled>Save my vote</button>
+      </div>
+      <p id="vstatus" class="muted small bb-status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <footer class="wrap foot">
+    <p class="muted">Prices are totals for the stay including fees where known, split 13 ways. <a id="repo-link" href="#" target="_blank" rel="noopener">Source on GitHub</a> · <a id="suggest-link" href="#" target="_blank" rel="noopener">Suggest an option</a></p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
+  <script src="assets/app.js?v=6" defer></script>
+</body>
+</html>

@@ -5,7 +5,7 @@ N = 13
 CENTER = (18.452, -66.066)  # Condado / Santurce nightlife
 def km(a, b, c, d): return 111 * math.hypot(a - c, (b - d) * math.cos(math.radians(18.4)))
 def area(lat, lng, fallback):
-    if lng < -66.095 and lat > 18.455: return "Old San Juan"
+    if -66.13 < lng < -66.095 and lat > 18.455: return "Old San Juan"
     if -66.095 <= lng < -66.06 and lat >= 18.452: return "Condado"
     if -66.085 <= lng < -66.06 and 18.44 <= lat < 18.452: return "Miramar/Santurce"
     if -66.06 <= lng < -66.035 and lat >= 18.447: return "Ocean Park"
@@ -28,7 +28,7 @@ for r in raw:
         pool = 'yes'
     if pool == 'none' and re.search(r'\bpool\b', (r.get('name') or '') + ' ' + (r.get('subtitle') or ''), re.I):
         pool = 'yes'
-    beach = 'beachfront' if re.search(r'beachfront|waterfront', am + (r.get('name') or '') + (r.get('subtitle') or ''), re.I) else \
+    beach = 'beachfront' if re.search(r'Beachfront|Private beach', am) or re.search(r'beach ?front|ocean ?front|on the beach|frente al mar', (r.get('name') or '') + ' ' + (r.get('subtitle') or ''), re.I) else \
             'beach access' if re.search(r'Beach access', am) else ''
     k = km(r['lat'], r['lng'], *CENTER)
     rows[key] = dict(source='airbnb', id=r['id'], url=r['url'], name=r.get('name') or r['title'],
@@ -77,7 +77,7 @@ for x in rows.values():
     cap = x.get('sleeps') or 0
     if (x.get('bedrooms') or 0) < 4: continue
     if cap >= N or (cap == 0 and (x.get('beds') or 0) >= 7):
-        if x.get('km') is not None and x['km'] > 25: continue
+        if x.get('km') is not None and x['km'] > (70 if x.get('beach') == 'beachfront' else 25): continue
         x = dict(x, kind='single', per_person=round(x['total'] / N, 2))
         x['score'] = score(x, x['total'], x['km'], x['rating'], x['reviews'], x['pool'], x['beach'], x['beds'])
         x['why'] = why(x)
@@ -139,6 +139,15 @@ for a, b in itertools.combinations(singles_only, 2):
         keep, other = (a, b) if a['total'] <= b['total'] else (b, a)
         keep['also_on'] = {'source': other['source'], 'url': other['url'], 'total': other['total']}
         drop.add(id(other))
+# same house on both sites where the map pins are too far apart to auto-match (checked by name/photos/beds)
+SAME = [('1687061334385933502', 'vrbo5276150'), ('1727140272010917689', 'vrbo20305023ha')]
+for a_id, b_id in SAME:
+    a = next((o for o in singles_only if o.get('id') == a_id and id(o) not in drop), None)
+    b = next((o for o in singles_only if o.get('id') == b_id and id(o) not in drop), None)
+    if a and b:
+        keep, other = (a, b) if a['total'] <= b['total'] else (b, a)
+        keep['also_on'] = {'source': other['source'], 'url': other['url'], 'total': other['total']}
+        drop.add(id(other))
 allopts = [o for o in allopts if id(o) not in drop]
 for o in allopts:
     if o['dates'] != 'Mar 6-12': o['score'] -= 3; o['why'] += '; only open Mar 5-11'
@@ -154,10 +163,27 @@ SHARED = {'1792163119318678660', '1412491136019581895'}  # listings Maddie poste
 for o in allopts:
     if not o.get('reviews') and o['kind'] == 'single': o['score'] -= 3; o['why'] += '; new/unreviewed, check carefully'
 allopts.sort(key=lambda o: -o['score'])
-keep = ['lat','lng','also_on','kind','source','name','url','area','dates','total','per_person','bedrooms','beds','baths','sleeps','pool','beach','rating','reviews','km','why','photo','alt','apart_m','score']
+keep = ['page','pinned','lat','lng','also_on','kind','source','name','url','area','dates','total','per_person','bedrooms','beds','baths','sleeps','pool','beach','rating','reviews','km','why','photo','alt','apart_m','score']
 BEDS = json.load(open(f'{D}/beds_clean.json')) if os.path.exists(f'{D}/beds_clean.json') else {}
 site = []
-for i, o in enumerate(allopts[:40], 1):
+# Group's current favorites, pinned to the top in this order (Griffin's call, Nov 29)
+PINNED = ['802338516522279234', '1672154538594538157', '1630555715070866653']
+lid_of = lambda o: (o.get('url') or '').rstrip('/').split('/')[-1]
+pinned = [next(o for o in allopts if lid_of(o) == p) for p in PINNED if any(lid_of(o) == p for o in allopts)]
+rest = [o for o in allopts if o not in pinned]
+for o in pinned: o['pinned'] = True
+# Main page: pinned + best options within 5 km of downtown nightlife that aren't beachfront.
+# Second page ("beach.html"): every beachfront house + the best options farther than 5 km.
+MAIN_N, FAR_N = 25, 15
+is_near = lambda o: o.get('km') is not None and o['km'] <= 5 and o.get('beach') != 'beachfront'
+main = pinned + [o for o in rest if is_near(o)][:MAIN_N - len(pinned)]
+far_beach = [o for o in rest if o['kind'] == 'single' and o.get('beach') == 'beachfront']
+far_other = [o for o in rest if not is_near(o) and o.get('beach') != 'beachfront'][:FAR_N]
+far = sorted(far_beach + far_other, key=lambda o: -o['score'])
+for o in main: o['page'] = 'main'
+for o in far: o['page'] = 'far'
+top = main + far
+for i, o in enumerate(top, 1):
     s = {k: o.get(k) for k in keep}
     s['rank'] = i
     s['shared_in_chat'] = (o.get('id') in SHARED) or any(u['id'] in SHARED for u in o.get('units', []))
@@ -167,4 +193,4 @@ for i, o in enumerate(allopts[:40], 1):
         s['units'] = [{k: u.get(k) for k in keep if k not in ('alt','score','apart_m')} for u in o['units']]
     site.append(s)
 json.dump(site, open(f'{D}/listings.json', 'w'), indent=1)
-print('wrote', len(site), 'to listings.json')
+print('wrote', len(site), 'to listings.json;', sum(1 for x in site if x.get('beach')=='beachfront'), 'beachfront')
