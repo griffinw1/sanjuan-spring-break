@@ -240,15 +240,31 @@ const BRANCH = "main";
   }
   const optLabel = (k) => { const o = state.byKey[k]; return o ? "#" + o.rank + " " + o.name : "(option no longer listed)"; };
 
+  // the free store drops some requests at random, so every read retries a few times
   async function kvGet(slug) {
-    const r = await fetch(`${KV_BASE}/GetValue/${KV_APP}/${encodeURIComponent(slug)}?t=${Date.now()}`, { cache: "no-store" });
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    let v = await r.json();
-    v = typeof v === "string" ? v : "";
-    return v.split("~").filter((k) => /^[A-Za-z0-9_]+$/.test(k)).slice(0, 3);
+    let err;
+    for (let a = 0; a < 4; a++) {
+      try {
+        const r = await fetch(`${KV_BASE}/GetValue/${KV_APP}/${encodeURIComponent(slug)}`);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        let v = await r.json();
+        v = typeof v === "string" ? v : "";
+        return v.split("~").filter((k) => /^[A-Za-z0-9_]+$/.test(k)).slice(0, 3);
+      } catch (e) { err = e; await new Promise((r) => setTimeout(r, 250 + 400 * a)); }
+    }
+    throw err;
   }
   async function loadVotes() {
-    const res = await Promise.allSettled(state.people.map((p) => kvGet(p.slug)));
+    // a few at a time; the store doesn't like bursts
+    const res = new Array(state.people.length);
+    let next = 0;
+    await Promise.all([0, 1, 2].map(async () => {
+      while (next < state.people.length) {
+        const i = next++;
+        try { res[i] = { status: "fulfilled", value: await kvGet(state.people[i].slug) }; }
+        catch (e) { res[i] = { status: "rejected" }; }
+      }
+    }));
     let ok = 0;
     res.forEach((r, i) => { if (r.status === "fulfilled") { ok++; state.votes[state.people[i].slug] = r.value; } });
     if (!ok && state.people.length) throw new Error("vote store unreachable");
@@ -265,9 +281,12 @@ const BRANCH = "main";
     $("#vstatus").textContent = "Saving…";
     try {
       // the store doesn't send CORS headers on writes, so write blind, then read back to confirm
-      await fetch(`${KV_BASE}/UpdateValue/${KV_APP}/${encodeURIComponent(me)}/${encodeURIComponent(val)}`, { method: "POST", mode: "no-cors" });
-      await new Promise((r) => setTimeout(r, 600));
-      const back = await kvGet(me);
+      let back = null;
+      for (let a = 0; a < 3 && (!back || back.join("~") !== state.picks.slice(0, 3).join("~")); a++) {
+        try { await fetch(`${KV_BASE}/UpdateValue/${KV_APP}/${encodeURIComponent(me)}/${encodeURIComponent(val)}`, { method: "POST", mode: "no-cors" }); } catch (e) {}
+        await new Promise((r) => setTimeout(r, 700));
+        back = await kvGet(me);
+      }
       if (back.join("~") !== state.picks.slice(0, 3).join("~")) throw new Error("mismatch");
       state.votes[me] = back; state.dirty = false;
       $("#vstatus").textContent = "Saved. Everyone can see it now; change it anytime.";
