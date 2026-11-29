@@ -76,31 +76,6 @@
  },
  {
   "source": "vrbo",
-  "id": "130301938",
-  "url": "https://www.vrbo.com/130301938",
-  "name": "Villa Paradiso",
-  "area": "San Juan (unverified)",
-  "lat": null,
-  "lng": null,
-  "total": 13591,
-  "price_note": "6-night total from VRBO search card, 'All fees included' (excludes taxes); Mar 5-11 total $13,591; listing page would not load for sleeps/coords",
-  "dates": "Mar 6-12",
-  "bedrooms": 9,
-  "beds": 11,
-  "baths": null,
-  "sleeps": null,
-  "pool": "private",
-  "beach": "beachfront",
-  "rating": 10.0,
-  "reviews": 1,
-  "photo": "https://media.vrbo.com/lodging/131000000/130310000/130302000/130301938/c74711f4.jpg",
-  "kind": "single",
-  "alt_total": {
-   "Mar 5-11": 13591
-  }
- },
- {
-  "source": "vrbo",
   "id": "4290193",
   "url": "https://www.vrbo.com/4290193ha",
   "name": "8 Bedroom House just 20 steps to the Beach",

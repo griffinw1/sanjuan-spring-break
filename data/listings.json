@@ -2547,41 +2547,36 @@
   "apart_m": null,
   "score": 46.2,
   "rank": 42,
-  "shared_in_chat": false
- },
- {
-  "page": "far",
-  "pinned": null,
-  "lat": null,
-  "lng": null,
-  "also_on": null,
-  "kind": "single",
-  "source": "vrbo",
-  "name": "Villa Paradiso",
-  "url": "https://www.vrbo.com/130301938",
-  "area": "San Juan (unverified)",
-  "dates": "Mar 6-12",
-  "total": 13591,
-  "per_person": 1045.46,
-  "bedrooms": 9,
-  "beds": 11,
-  "baths": null,
-  "sleeps": null,
-  "pool": "private",
-  "beach": "beachfront",
-  "rating": 5.0,
-  "reviews": 1,
-  "km": null,
-  "why": "own house + own pool; private pool; beachfront; 5.0\u2605 (1)",
-  "photo": "https://media.vrbo.com/lodging/131000000/130310000/130302000/130301938/c74711f4.jpg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 13591
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 Queen Beds and 2 Twin Beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 Queen Bed and 1 Twin Bunk Bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 6,
+   "single": 2,
+   "bunk": 1
   },
-  "apart_m": null,
-  "score": 40.3,
-  "rank": 43,
-  "shared_in_chat": false
+  "bed_people": 18
  },
  {
   "page": "far",
@@ -2615,8 +2610,39 @@
   "alt": null,
   "apart_m": null,
   "score": 39.1,
-  "rank": 44,
-  "shared_in_chat": false
+  "rank": 43,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 Queen Beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 5,
+   "queen": 2
+  },
+  "bed_people": 14
  },
  {
   "page": "far",
@@ -2649,7 +2675,7 @@
   },
   "apart_m": null,
   "score": 37.7,
-  "rank": 45,
+  "rank": 44,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2719,7 +2745,7 @@
   },
   "apart_m": null,
   "score": 37.6,
-  "rank": 46,
+  "rank": 45,
   "shared_in_chat": false,
   "bed_rooms": [],
   "bed_counts": {},
@@ -2756,7 +2782,7 @@
   },
   "apart_m": null,
   "score": 32.8,
-  "rank": 47,
+  "rank": 46,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2832,7 +2858,7 @@
   "alt": null,
   "apart_m": null,
   "score": 29.700000000000003,
-  "rank": 48,
+  "rank": 47,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2914,7 +2940,7 @@
   },
   "apart_m": null,
   "score": 27.9,
-  "rank": 49,
+  "rank": 48,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -2981,8 +3007,53 @@
   },
   "apart_m": null,
   "score": 24.200000000000003,
-  "rank": 50,
-  "shared_in_chat": false
+  "rank": 49,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Double Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 King Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 King Bed and 1 Double Sofa Bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 6,
+   "double": 1,
+   "queen": 3,
+   "sofa bed": 1
+  },
+  "bed_people": 22
  },
  {
   "page": "far",
@@ -3015,7 +3086,7 @@
   },
   "apart_m": null,
   "score": 20.0,
-  "rank": 51,
+  "rank": 50,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3084,7 +3155,7 @@
   },
   "apart_m": null,
   "score": 18.1,
-  "rank": 52,
+  "rank": 51,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3156,7 +3227,7 @@
   },
   "apart_m": null,
   "score": 14.399999999999999,
-  "rank": 53,
+  "rank": 52,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3206,7 +3277,7 @@
   },
   "apart_m": null,
   "score": 12.8,
-  "rank": 54,
+  "rank": 53,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3269,7 +3340,7 @@
   },
   "apart_m": null,
   "score": 7.7,
-  "rank": 55,
+  "rank": 54,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3324,8 +3395,21 @@
   "alt": null,
   "apart_m": null,
   "score": 0.5,
-  "rank": 56,
-  "shared_in_chat": false
+  "rank": 55,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom",
+    "beds": "3 King Beds, 1 Queen Bed, 1 Double Sofa Bed and 3 Twin Beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 3,
+   "queen": 1,
+   "sofa bed": 1,
+   "single": 3
+  },
+  "bed_people": 13
  },
  {
   "page": "far",
@@ -3359,8 +3443,39 @@
   "alt": null,
   "apart_m": null,
   "score": -2.9,
-  "rank": 57,
-  "shared_in_chat": false
+  "rank": 56,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Twin Bunk Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Twin Bunk Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Twin Bunk Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 3,
+   "bunk": 4
+  },
+  "bed_people": 14
  },
  {
   "page": "far",
@@ -3393,7 +3508,7 @@
   },
   "apart_m": null,
   "score": -5.7,
-  "rank": 58,
+  "rank": 57,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3467,7 +3582,7 @@
   },
   "apart_m": null,
   "score": -15.7,
-  "rank": 59,
+  "rank": 58,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3531,7 +3646,7 @@
   },
   "apart_m": null,
   "score": -38.1,
-  "rank": 60,
+  "rank": 59,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3620,7 +3735,7 @@
   },
   "apart_m": null,
   "score": -48.6,
-  "rank": 61,
+  "rank": 60,
   "shared_in_chat": false,
   "bed_rooms": [
    {
@@ -3697,7 +3812,7 @@
   },
   "apart_m": null,
   "score": -108.9,
-  "rank": 62,
+  "rank": 61,
   "shared_in_chat": false,
   "bed_rooms": [
    {

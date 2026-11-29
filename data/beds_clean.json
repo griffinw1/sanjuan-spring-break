@@ -2076,5 +2076,164 @@
    "queen": 14
   },
   "people": 36
+ },
+ "4208331": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 Queen Beds and 2 Twin Beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 Queen Bed and 1 Twin Bunk Bed"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "queen": 6,
+   "single": 2,
+   "bunk": 1
+  },
+  "people": 18
+ },
+ "5276150": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 Queen Beds"
+   }
+  ],
+  "counts": {
+   "king": 5,
+   "queen": 2
+  },
+  "people": 14
+ },
+ "5152013": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Double Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 King Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 King Bed and 1 Double Sofa Bed"
+   }
+  ],
+  "counts": {
+   "king": 6,
+   "double": 1,
+   "queen": 3,
+   "sofa bed": 1
+  },
+  "people": 22
+ },
+ "5191550": {
+  "rooms": [
+   {
+    "room": "Bedroom",
+    "beds": "3 King Beds, 1 Queen Bed, 1 Double Sofa Bed and 3 Twin Beds"
+   }
+  ],
+  "counts": {
+   "king": 3,
+   "queen": 1,
+   "sofa bed": 1,
+   "single": 3
+  },
+  "people": 13
+ },
+ "20305023ha": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Twin Bunk Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Twin Bunk Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Twin Bunk Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "counts": {
+   "queen": 3,
+   "bunk": 4
+  },
+  "people": 14
  }
 }
