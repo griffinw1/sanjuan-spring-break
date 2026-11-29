@@ -239,3 +239,4 @@ body { padding-bottom: 150px; }
 .bb-act { display: flex; gap: 8px; }
 .bb-status { flex-basis: 100%; margin: 0; }
 .btn:disabled { opacity: .5; cursor: default; }
+.vote-grid .vote-box { text-align: left; }
