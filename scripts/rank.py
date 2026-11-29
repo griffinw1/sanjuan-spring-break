@@ -81,6 +81,15 @@ for x in rows.values():
         x = dict(x, kind='single', per_person=round(x['total'] / N, 2))
         x['score'] = score(x, x['total'], x['km'], x['rating'], x['reviews'], x['pool'], x['beach'], x['beds'])
         x['why'] = why(x)
+        # group wants its own place with its own pool: whole houses with a pool get a big boost
+        txt = (x.get('name') or '') + ' ' + (x.get('subtitle') or '')
+        unitlike = re.search(r'condo|apartment|apt\b|penthouse|suite|unit|studio|hotel|guesthouse|hostel|\d\s*&\s*\d', txt, re.I)
+        x['own_house'] = not unitlike
+        if x['own_house'] and x['pool'] in ('private', 'yes'):
+            x['score'] += 18 if x['pool'] == 'private' or re.search(r'private pool', txt, re.I) else 12
+            x['why'] = 'own house + own pool; ' + x['why']
+        elif unitlike:
+            x['score'] -= 8
         singles.append(x)
 
 halves = [x for x in rows.values() if 5 <= (x.get('sleeps') or 0) < N and x.get('km') is not None and x['km'] <= 8 and (x.get('bedrooms') or 0) >= 3]
@@ -99,7 +108,7 @@ for a, b in itertools.combinations(halves, 2):
              baths=(a['baths'] or 0) + (b['baths'] or 0), sleeps=a['sleeps'] + b['sleeps'], pool=pool,
              beach=a['beach'] or b['beach'], rating=round(rating, 2), reviews=(a['reviews'] or 0) + (b['reviews'] or 0),
              photo=a['photo'], url=a['url'], apart_m=round(dist * 1000), units=[a, b], is_new=False)
-    p['score'] = score(p, tot, p['km'], rating, p['reviews'] / 2, pool, p['beach'], p['beds']) - (0 if dist < 0.05 else 3) - 6  # being apart costs
+    p['score'] = score(p, tot, p['km'], rating, p['reviews'] / 2, pool, p['beach'], p['beds']) - (0 if dist < 0.05 else 3) - 20  # two apartments, shared building pool: group prefers own house
     p['why'] = why(p) + (f"; same building" if dist < 0.05 else f"; {p['apart_m']} m apart")
     pairs.append(p)
 pairs.sort(key=lambda p: -p['score'])

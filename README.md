@@ -3,7 +3,7 @@
 Planning hub for our group trip to **San Juan, Puerto Rico**: 13 people, **Mar 6–12, 2027**
 (backup **Mar 5–11**).
 
-The site ranks rental options from Airbnb and VRBO (single houses that fit everyone, plus pairs of
+The site ranks rental options from Airbnb and VRBO (single houses that fit everyone, ranked first when it's our own house with its own pool, plus pairs of
 nearby listings that fit 13 together). It also shows everyone's profile and links to the vote.
 **Price per person = total ÷ 13.**
 
