@@ -1484,5 +1484,151 @@
    "queen": 7
   },
   "source": "airbnb"
+ },
+ "1224025676694774633": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed, 1 sofa bed, 1 air mattress"
+   },
+   {
+    "room": "Living room",
+    "beds": "2 sofa beds, 1 air mattress"
+   },
+   {
+    "room": "Living room",
+    "beds": "2 sofa beds, Air mattress"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed, Bed linens, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "King bed, Sofa bed, Air mattress, Bed linens, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Balcony",
+    "beds": "Bed linens, Crib, Hammock, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Exterior",
+    "beds": "Bed linens, Crib, Hammock"
+   },
+   {
+    "room": "Hot tub",
+    "beds": "Crib, Pack \u2019n play/Travel crib, Bed linens"
+   }
+  ],
+  "counts": {
+   "queen": 6,
+   "king": 1,
+   "sofa bed": 5,
+   "air mattress": 2
+  },
+  "source": "airbnb"
+ },
+ "1585194309401284452": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "3 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "3 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "3 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "3 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed, Bed linens"
+   }
+  ],
+  "counts": {
+   "queen": 14
+  },
+  "source": "airbnb"
+ },
+ "943771055134462016": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Bunk bed"
+   }
+  ],
+  "counts": {
+   "queen": 1,
+   "bunk": 1,
+   "double": 4,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
  }
 }

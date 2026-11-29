@@ -993,6 +993,92 @@
   },
   "people": 14
  },
+ "1224025676694774633": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed, 1 sofa bed, 1 air mattress"
+   },
+   {
+    "room": "Living room",
+    "beds": "2 sofa beds, 1 air mattress"
+   }
+  ],
+  "counts": {
+   "queen": 4,
+   "king": 1,
+   "sofa bed": 3,
+   "air mattress": 2
+  },
+  "people": 20
+ },
+ "1585194309401284452": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "3 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "3 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   }
+  ],
+  "counts": {
+   "queen": 8
+  },
+  "people": 16
+ },
+ "943771055134462016": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "counts": {
+   "queen": 1,
+   "bunk": 1,
+   "double": 4,
+   "sofa bed": 1
+  },
+  "people": 14
+ },
  "3464562": {
   "rooms": [
    {

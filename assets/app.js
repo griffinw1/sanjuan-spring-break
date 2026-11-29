@@ -105,7 +105,7 @@ const BRANCH = "main";
   }
 
   // ---------- Map ----------
-  let map = null, markerLayer = null;
+  let map = null, markerLayer = null, markersByRank = {};
   const NIGHTLIFE = [18.452, -66.066];
   function renderMap() {
     if (!window.L || !$("#map")) return;
@@ -119,7 +119,7 @@ const BRANCH = "main";
         .bindPopup("<b>Condado / Santurce nightlife</b><br>La Placita, Calle Loíza and Condado are all within ~2 km of here.").addTo(map);
       markerLayer = L.layerGroup().addTo(map);
     }
-    markerLayer.clearLayers();
+    markerLayer.clearLayers(); markersByRank = {};
     const pts = [];
     state.listings.forEach((l) => {
       const spots = l.kind === "pair" && Array.isArray(l.units) ? l.units.filter((u) => num(u.lat) != null) : num(l.lat) != null ? [l] : [];
@@ -133,11 +133,40 @@ const BRANCH = "main";
           <b>${money(perPerson(l))}</b> / person · ${money(l.total)} total<br>
           ${esc(POOL_LABEL[pool] || "Pool?")} · ${esc(l.bedrooms ?? "?")} BR · ${esc(l.beds ?? "?")} beds${beds ? "<br>" + esc(beds) : ""}<br>
           <a href="#opt-${esc(l.rank)}">See details ↓</a> · ${safeUrl(l.url) ? `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">Listing ↗</a>` : ""}`;
-        L.marker([num(p.lat), num(p.lng)], { icon, zIndexOffset: -num(l.rank) }).bindPopup(html).addTo(markerLayer);
+        const mk = L.marker([num(p.lat), num(p.lng)], { icon, zIndexOffset: -num(l.rank) }).bindPopup(html).addTo(markerLayer);
+        if (!markersByRank[l.rank]) markersByRank[l.rank] = mk;
         pts.push([num(p.lat), num(p.lng)]);
       });
     });
     if (pts.length && !map._fitted) { map.fitBounds(L.latLngBounds(pts.concat([NIGHTLIFE])).pad(0.08)); map._fitted = true; }
+  }
+
+  // ---------- Mini map (static OSM tiles, no JS map per card) ----------
+  const MZ = 14, HALF_W = 260, HALF_H = 80;
+  const worldPx = (lat, lng) => {
+    const n = 256 * Math.pow(2, MZ), r = (lat * Math.PI) / 180;
+    return [((lng + 180) / 360) * n, ((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * n];
+  };
+  function miniMap(l) {
+    const lat = num(l.lat), lng = num(l.lng);
+    if (lat == null || lng == null) return "";
+    const [px, py] = worldPx(lat, lng);
+    const tiles = [];
+    for (let tx = Math.floor((px - HALF_W) / 256); tx <= Math.floor((px + HALF_W) / 256); tx++)
+      for (let ty = Math.floor((py - HALF_H) / 256); ty <= Math.floor((py + HALF_H) / 256); ty++)
+        tiles.push(`<img src="https://tile.openstreetmap.org/${MZ}/${tx}/${ty}.png" alt="" loading="lazy" style="left:calc(50% + ${Math.round(tx * 256 - px)}px);top:calc(50% + ${Math.round(ty * 256 - py)}px)">`);
+    const [nx, ny] = worldPx(NIGHTLIFE[0], NIGHTLIFE[1]);
+    const dx = Math.round(nx - px), dy = Math.round(ny - py);
+    const star = Math.abs(dx) < HALF_W - 10 && Math.abs(dy) < HALF_H - 10 ? `<span class="mm-star" style="left:calc(50% + ${dx}px);top:calc(50% + ${dy}px)" title="Nightlife">★</span>` : "";
+    return `<button type="button" class="minimap" data-rank="${esc(l.rank)}" aria-label="Show #${esc(l.rank)} on the big map">${tiles.join("")}${star}<span class="mm-pin"></span>
+      <span class="mm-cap">${esc(l.area || "")}${num(l.km) != null ? " · " + esc(num(l.km).toFixed(1)) + " km to nightlife ★" : ""}</span></button>`;
+  }
+  function focusOnMap(rank) {
+    const m = markersByRank[rank];
+    if (!map || !m) return;
+    $("#map-sec").scrollIntoView({ behavior: "smooth", block: "start" });
+    map.setView(m.getLatLng(), 15);
+    m.openPopup();
   }
 
   function card(l, dates) {
@@ -189,6 +218,7 @@ const BRANCH = "main";
         </div>
         <h3>${esc(l.name)}</h3>
         ${l.area ? `<p class="area">${esc(l.area)}</p>` : ""}
+        ${miniMap(l)}
         <div class="price">
           <span class="pp">${money(pp)} <small>/ person</small></span>
           <span class="tot">${money(shownTotal)} total${isPair ? " (combined)" : ""}</span>
@@ -247,6 +277,7 @@ const BRANCH = "main";
     $("#list").innerHTML = rows.length
       ? rows.map((l) => card(l, f.dates)).join("")
       : `<div class="empty">No options match these filters. <button type="button" class="btn-ghost" id="empty-reset">Reset filters</button></div>`;
+    $("#list").querySelectorAll(".minimap").forEach((b) => b.addEventListener("click", () => focusOnMap(b.dataset.rank)));
     $("#list").querySelectorAll(".vote-btn").forEach((b) => b.addEventListener("click", () => togglePick(b.dataset.key)));
     const er = $("#empty-reset");
     if (er) er.addEventListener("click", resetFilters);

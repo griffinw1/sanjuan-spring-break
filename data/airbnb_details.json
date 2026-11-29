@@ -3825,5 +3825,254 @@
   ],
   "pool": "none",
   "cap": 8
+ },
+ "1537328946432000808": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "1585194309401284452": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in Cata\u00f1o",
+   "Vacation rentals with beach access in Cata\u00f1o",
+   "Waterfront",
+   "Waterfront vacation rentals in Cata\u00f1o",
+   "Waterfront vacation rentals in Puerto Rico"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1517676436387833396": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1274916233260202111": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 15
+ },
+ "1714164485548166014": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 14
+ },
+ "1417601766497334407": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1629307819388417292": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 16
+ },
+ "1105827610566003780": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in San Juan",
+   "Vacation rentals with beach access in San Juan",
+   "Waterfront",
+   "Waterfront vacation rentals in San Juan",
+   "Waterfront vacation rentals in San Juan Region"
+  ],
+  "pool": "yes",
+  "cap": 12
+ },
+ "1629384353094941543": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in San Juan",
+   "Vacation rentals with a pool in San Juan Region",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "yes",
+  "cap": 12
+ },
+ "1403638643110575881": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1451103113489648938": {
+  "amen": [
+   "Beaches",
+   "Shared beach access",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1421157736921960288": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Pool/hot tub without a gate or lock",
+   "Private outdoor pool - available all year, open 24 hours",
+   "Vacation rentals with a pool in San Juan",
+   "Vacation rentals with a pool in San Juan Region",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "private",
+  "cap": 12
+ },
+ "1366132905622481476": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1505912636412610995": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Waterfront",
+   "Waterfront vacation rentals in San Juan",
+   "Waterfront vacation rentals in San Juan Region"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1020540635788201349": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1008245442764626257": {
+  "amen": [
+   "Beaches"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "847345385292927166": {
+  "amen": [
+   "Beach access",
+   "Beaches",
+   "Vacation rentals with beach access in Puerto Rico",
+   "Vacation rentals with beach access in San Juan",
+   "Vacation rentals with beach access in San Juan Region"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1545168447399817942": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Carolina"
+  ],
+  "pool": "yes",
+  "cap": 15
+ },
+ "1224025676694774633": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Hot tub",
+   "Pool",
+   "Shared beach access",
+   "Vacation rentals with a pool in San Juan",
+   "Vacation rentals with a pool in San Juan Region",
+   "Vacation rentals with beach access in San Juan"
+  ],
+  "pool": "yes",
+  "cap": 13
+ },
+ "1748005885400444106": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Carolina"
+  ],
+  "pool": "yes",
+  "cap": 13
+ },
+ "943771055134462016": {
+  "amen": [
+   "Beaches",
+   "Private pool - available all year, open 24 hours",
+   "Vacation rentals with a pool in Carolina",
+   "Vacation rentals with a pool in Puerto Rico"
+  ],
+  "pool": "private",
+  "cap": 14
+ },
+ "1086969296859872401": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Pool/hot tub without a gate or lock",
+   "Private hot tub"
+  ],
+  "pool": "none",
+  "cap": 12
+ },
+ "1411913463200040425": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Pool table",
+   "Vacation rentals with a pool in San Juan"
+  ],
+  "pool": "yes",
+  "cap": 12
+ },
+ "1698103751853023340": {
+  "amen": [
+   "Beaches",
+   "Pool",
+   "Vacation rentals with a pool in Lo\u00edza",
+   "Vacation rentals with a pool in Puerto Rico"
+  ],
+  "pool": "yes",
+  "cap": 16
+ },
+ "1303074281341797982": {
+  "amen": [
+   "Beach essentials",
+   "Beaches",
+   "Hot tub",
+   "Pool table"
+  ],
+  "pool": "none",
+  "cap": 12
  }
 }
