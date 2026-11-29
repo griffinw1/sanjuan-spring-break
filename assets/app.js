@@ -17,7 +17,7 @@ const BRANCH = "main";
   const ORD = ["1st", "2nd", "3rd"];
   const idFromUrl = (u) => (String(u || "").split("?")[0].replace(/\/+$/, "").split("/").pop() || "").replace(/[^A-Za-z0-9]/g, "");
   const optKey = (l) => (l.kind === "pair" && Array.isArray(l.units) ? l.units.map((u) => idFromUrl(u.url)).sort().join("_") : idFromUrl(l.url));
-  const firstName = (p) => String(p.name || p.slug || "?").trim().split(/\s+/)[0];
+  const firstName = (p) => String(p.name || p.slug || "?").trim();
 
   const esc = (v) =>
     String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({

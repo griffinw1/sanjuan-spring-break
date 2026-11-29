@@ -4,7 +4,7 @@ Planning hub for our group trip to **San Juan, Puerto Rico**: 13 people, **Mar 6
 (backup **Mar 5–11**).
 
 The site ranks rental options from Airbnb and VRBO (single houses that fit everyone, ranked first when it's our own house with its own pool, plus pairs of
-nearby listings that fit 13 together). It also shows everyone's profile and links to the vote.
+nearby listings that fit 13 together). It also shows everyone's profile and has voting built in: pick your name, tap Vote on up to 3 options, save. Everyone sees who picked what.
 **Price per person = total ÷ 13.**
 
 ## View the site
@@ -58,4 +58,4 @@ click the pencil icon, edit, and commit. To start a new profile, copy `people/_t
 The top of `assets/app.js` has two settings:
 
 - `REPO_URL`: the GitHub repo used for profile and issue links.
-- `VOTE_URL`: the external voting page. Leave it empty to hide the Vote section.
+- `KV_BASE` / `KV_APP`: where votes are saved (keyvalue.immanuel.co, a free no-login store; one key per person slug). Anyone with the site can change votes, so every vote shows a name.
