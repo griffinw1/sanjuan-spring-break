@@ -1,0 +1,1488 @@
+{
+ "802338516522279234": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 king bed, 1 sofa bed"
+   }
+  ],
+  "counts": {
+   "queen": 4,
+   "bunk": 2,
+   "king": 2,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "822533463383984874": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "King bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "King bed"
+   }
+  ],
+  "counts": {
+   "king": 3,
+   "double": 1,
+   "single": 2,
+   "bunk": 2,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "1667603310775411907": {
+  "rooms": [],
+  "counts": {},
+  "source": "airbnb"
+ },
+ "1694390842259478637": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Bunk bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Bunk bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 bunk beds, Bed linens"
+   }
+  ],
+  "counts": {
+   "king": 4,
+   "bunk": 6
+  },
+  "source": "airbnb"
+ },
+ "1672154538594538157": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "2 double beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 queen beds, Bed linens"
+   }
+  ],
+  "counts": {
+   "double": 4,
+   "queen": 12
+  },
+  "source": "airbnb"
+ },
+ "941159538582578976": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed, Sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Bunk bed"
+   }
+  ],
+  "counts": {
+   "queen": 2,
+   "double": 3,
+   "sofa bed": 3,
+   "bunk": 1
+  },
+  "source": "airbnb"
+ },
+ "1135620942703635188": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "King bed, Bed linens"
+   }
+  ],
+  "counts": {
+   "king": 2,
+   "queen": 2,
+   "double": 4,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "1332591212349511799": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed, Sofa bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed, Single bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Bunk bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Sofa bed"
+   },
+   {
+    "room": "Exterior",
+    "beds": "Bed linens"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "sofa bed": 3,
+   "queen": 2,
+   "double": 1,
+   "single": 1,
+   "bunk": 1
+  },
+  "source": "airbnb"
+ },
+ "50549295": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 bunk beds"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "queen": 3,
+   "bunk": 2
+  },
+  "source": "airbnb"
+ },
+ "1346374031760510580": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Queen bed"
+   }
+  ],
+  "counts": {
+   "queen": 8
+  },
+  "source": "airbnb"
+ },
+ "1760394309117277338": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Single bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Double bed, Single bed, Sofa bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Bunk bed, Bed linens"
+   }
+  ],
+  "counts": {
+   "queen": 5,
+   "single": 2,
+   "double": 1,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "source": "airbnb"
+ },
+ "1675581746611159832": {
+  "rooms": [],
+  "counts": {},
+  "source": "airbnb"
+ },
+ "759282512702853490": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Double bed, Single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "King bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 single beds, Bed linens"
+   }
+  ],
+  "counts": {
+   "double": 1,
+   "single": 5,
+   "queen": 3,
+   "king": 1
+  },
+  "source": "airbnb"
+ },
+ "1492873110586042220": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "queen": 6
+  },
+  "source": "airbnb"
+ },
+ "1381127161950976999": {
+  "rooms": [],
+  "counts": {},
+  "source": "airbnb"
+ },
+ "1692027600616143299": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Double bed, Single bed, Sofa bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Bunk bed, Bed linens"
+   }
+  ],
+  "counts": {
+   "queen": 5,
+   "double": 1,
+   "single": 2,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "source": "airbnb"
+ },
+ "1792163119318678660": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Bed linens"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "2 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "Double bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "Double bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 11",
+    "beds": "2 queen beds, Bed linens"
+   }
+  ],
+  "counts": {
+   "queen": 19,
+   "double": 6
+  },
+  "source": "airbnb"
+ },
+ "1460534199107317559": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 bunk beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 bunk beds, Bed linens"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "queen": 1,
+   "double": 1,
+   "bunk": 8
+  },
+  "source": "airbnb"
+ },
+ "20469512": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed"
+   }
+  ],
+  "counts": {
+   "single": 1,
+   "king": 1,
+   "double": 3,
+   "queen": 2
+  },
+  "source": "airbnb"
+ },
+ "637574065535912755": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Double bed, Single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Double bed, Single bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Double bed"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "double": 9,
+   "single": 2
+  },
+  "source": "airbnb"
+ },
+ "1174675696019496589": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed, 2 single beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "counts": {
+   "queen": 6,
+   "single": 2,
+   "double": 2,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "1222544147223821232": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "3 double beds, 1 single bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "3 double beds, Single bed"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "double": 8,
+   "single": 3,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "921076480759571984": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "Sofa bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Bunk bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Double bed"
+   }
+  ],
+  "counts": {
+   "double": 4,
+   "bunk": 1,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "1268988567789263360": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed, 2 single beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Double bed, 2 single beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "King bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "King bed"
+   }
+  ],
+  "counts": {
+   "double": 3,
+   "single": 4,
+   "king": 2
+  },
+  "source": "airbnb"
+ },
+ "1652945951763723313": {
+  "rooms": [],
+  "counts": {},
+  "source": "airbnb"
+ },
+ "1068647255639955088": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "counts": {
+   "queen": 5,
+   "single": 2,
+   "sofa bed": 1
+  },
+  "source": "airbnb"
+ },
+ "1630555715070866653": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed"
+   }
+  ],
+  "counts": {
+   "queen": 8
+  },
+  "source": "airbnb"
+ },
+ "1414679380009412677": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Queen bed, Bed linens"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "queen": 7
+  },
+  "source": "airbnb"
+ },
+ "1283445835228545773": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "King bed, Bed linens, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds, Bed linens, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Bed linens, Pack \u2019n play/Travel crib"
+   },
+   {
+    "room": "Deck",
+    "beds": "Hammock"
+   }
+  ],
+  "counts": {
+   "king": 1,
+   "queen": 6,
+   "double": 4
+  },
+  "source": "airbnb"
+ },
+ "1715428769306980545": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 1",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "Double bed, Single bed, Sofa bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "Queen bed, Single bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "Queen bed, Bed linens"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "Bunk bed, Bed linens"
+   }
+  ],
+  "counts": {
+   "queen": 5,
+   "double": 1,
+   "single": 2,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "source": "airbnb"
+ },
+ "1795868665444375178": {
+  "rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   }
+  ],
+  "counts": {
+   "queen": 7
+  },
+  "source": "airbnb"
+ }
+}

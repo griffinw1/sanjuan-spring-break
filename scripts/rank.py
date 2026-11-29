@@ -135,7 +135,7 @@ for o in allopts:
 singles_only = [o for o in allopts if o['kind'] == 'single' and o.get('lat')]
 drop = set()
 for a, b in itertools.combinations(singles_only, 2):
-    if a['source'] != b['source'] and km(a['lat'], a['lng'], b['lat'], b['lng']) < 0.06 and a.get('bedrooms') == b.get('bedrooms'):
+    if a['source'] != b['source'] and km(a['lat'], a['lng'], b['lat'], b['lng']) < 0.06 and abs((a.get('bedrooms') or 0) - (b.get('bedrooms') or 0)) <= 1:
         keep, other = (a, b) if a['total'] <= b['total'] else (b, a)
         keep['also_on'] = {'source': other['source'], 'url': other['url'], 'total': other['total']}
         drop.add(id(other))
@@ -154,12 +154,15 @@ SHARED = {'1792163119318678660', '1412491136019581895'}  # listings Maddie poste
 for o in allopts:
     if not o.get('reviews') and o['kind'] == 'single': o['score'] -= 3; o['why'] += '; new/unreviewed, check carefully'
 allopts.sort(key=lambda o: -o['score'])
-keep = ['also_on','kind','source','name','url','area','dates','total','per_person','bedrooms','beds','baths','sleeps','pool','beach','rating','reviews','km','why','photo','alt','apart_m','score']
+keep = ['lat','lng','also_on','kind','source','name','url','area','dates','total','per_person','bedrooms','beds','baths','sleeps','pool','beach','rating','reviews','km','why','photo','alt','apart_m','score']
+BEDS = json.load(open(f'{D}/beds_clean.json')) if os.path.exists(f'{D}/beds_clean.json') else {}
 site = []
 for i, o in enumerate(allopts[:40], 1):
     s = {k: o.get(k) for k in keep}
     s['rank'] = i
     s['shared_in_chat'] = (o.get('id') in SHARED) or any(u['id'] in SHARED for u in o.get('units', []))
+    lid = (o.get('url') or '').rstrip('/').split('/')[-1]
+    if lid in BEDS: s['bed_rooms'], s['bed_counts'], s['bed_people'] = BEDS[lid]['rooms'], BEDS[lid]['counts'], BEDS[lid]['people']
     if o['kind'] == 'pair':
         s['units'] = [{k: u.get(k) for k in keep if k not in ('alt','score','apart_m')} for u in o['units']]
     site.append(s)

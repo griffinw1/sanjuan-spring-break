@@ -89,6 +89,11 @@
   "alt": {
    "dates": "Mar 5-11",
    "total": 5920
+  },
+  "also_on": {
+   "source": "vrbo",
+   "url": "https://www.vrbo.com/3464562",
+   "total": 6966
   }
  },
  {
@@ -118,45 +123,6 @@
   "score": 66.3,
   "why": "own house + own pool; pool; 5.6 km to Condado/Santurce nightlife; 5.0\u2605 (3)",
   "own_house": true
- },
- {
-  "source": "vrbo",
-  "id": "vrbo3464562",
-  "url": "https://www.vrbo.com/3464562",
-  "name": "Large San Juan Home/ Rooftop Pool / Close to SJU/ Gated Driveway",
-  "area": "Hato Rey area",
-  "lat": 18.418696,
-  "lng": -66.050794,
-  "total": 6966,
-  "price_note": "6-night total from VRBO search card, 'All fees included' (excludes taxes); Mar 5-11 total $6,966",
-  "dates": "Mar 6-12",
-  "bedrooms": 7,
-  "beds": 11,
-  "baths": null,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 5.0,
-  "reviews": 5,
-  "photo": "https://media.vrbo.com/lodging/96000000/95380000/95376500/95376423/4844e98e.jpg",
-  "kind": "single",
-  "alt_total": {
-   "Mar 5-11": 6966
-  },
-  "km": 4.0,
-  "is_new": false,
-  "vrbo_alt": {
-   "dates": "Mar 5-11",
-   "total": 6966
-  },
-  "per_person": 535.85,
-  "score": 65.9,
-  "why": "own house + own pool; private pool; 4.0 km to Condado/Santurce nightlife; 5.0\u2605 (5)",
-  "own_house": true,
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 6966
-  }
  },
  {
   "source": "airbnb",

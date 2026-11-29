@@ -90,6 +90,56 @@ const BRANCH = "main";
     return u ? `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}</a>` : "";
   }
 
+  // ---------- Beds ----------
+  const BED_ORDER = ["king", "queen", "double", "single", "bunk", "sofa bed", "air mattress", "floor mattress", "hammock", "crib", "other"];
+  const BED_LABEL = { king: "king", queen: "queen", double: "double/full", single: "single/twin", bunk: "bunk", "sofa bed": "sofa bed", "air mattress": "air mattress", "floor mattress": "floor mattress", hammock: "hammock", crib: "crib", other: "other" };
+  function bedsBox(l) {
+    const c = l.bed_counts || {};
+    const types = BED_ORDER.filter((k) => c[k]);
+    if (!types.length) return `<div class="beds-box"><strong>Bed types:</strong> <span class="note">not listed by the host, ask before booking</span></div>`;
+    const chips = types.map((k) => `<span>${esc(c[k])} ${esc(BED_LABEL[k])}</span>`).join("");
+    const rooms = Array.isArray(l.bed_rooms) ? l.bed_rooms : [];
+    return `<div class="beds-box"><strong>Beds by type</strong><div class="bt">${chips}</div>
+      ${num(l.bed_people) ? `<div class="note">About ${esc(l.bed_people)} people if couples share king/queen/double/sofa beds and each bunk sleeps 2.</div>` : ""}
+      ${rooms.length ? `<details><summary>Room by room</summary><ul>${rooms.map((r) => `<li><b>${esc(r.room)}:</b> ${esc(r.beds)}</li>`).join("")}</ul></details>` : ""}</div>`;
+  }
+
+  // ---------- Map ----------
+  let map = null, markerLayer = null;
+  const NIGHTLIFE = [18.452, -66.066];
+  function renderMap() {
+    if (!window.L || !$("#map")) return;
+    if (!map) {
+      map = L.map("map", { scrollWheelZoom: false, tap: true });
+      L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+        maxZoom: 19, subdomains: "abcd",
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      }).addTo(map);
+      L.marker(NIGHTLIFE, { icon: L.divIcon({ className: "", html: '<div class="star">★</div>', iconSize: [26, 26], iconAnchor: [13, 13] }), zIndexOffset: 1000 })
+        .bindPopup("<b>Condado / Santurce nightlife</b><br>La Placita, Calle Loíza and Condado are all within ~2 km of here.").addTo(map);
+      markerLayer = L.layerGroup().addTo(map);
+    }
+    markerLayer.clearLayers();
+    const pts = [];
+    state.listings.forEach((l) => {
+      const spots = l.kind === "pair" && Array.isArray(l.units) ? l.units.filter((u) => num(u.lat) != null) : num(l.lat) != null ? [l] : [];
+      spots.forEach((p) => {
+        const pool = String(l.pool || "none").toLowerCase();
+        const mine = state.picks.indexOf(optKey(l)) >= 0;
+        const icon = L.divIcon({ className: "", html: `<div class="pin ${esc(pool)}${mine ? " mine" : ""}">${esc(l.rank)}</div>`, iconSize: [28, 28], iconAnchor: [14, 14] });
+        const c = l.bed_counts || {};
+        const beds = BED_ORDER.filter((k) => c[k]).map((k) => c[k] + " " + BED_LABEL[k]).join(", ");
+        const html = `<b>#${esc(l.rank)} ${esc(l.name)}</b><br>${esc(l.area || "")}${num(l.km) != null ? " · " + esc(num(l.km).toFixed(1)) + " km to nightlife" : ""}<br>
+          <b>${money(perPerson(l))}</b> / person · ${money(l.total)} total<br>
+          ${esc(POOL_LABEL[pool] || "Pool?")} · ${esc(l.bedrooms ?? "?")} BR · ${esc(l.beds ?? "?")} beds${beds ? "<br>" + esc(beds) : ""}<br>
+          <a href="#opt-${esc(l.rank)}">See details ↓</a> · ${safeUrl(l.url) ? `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">Listing ↗</a>` : ""}`;
+        L.marker([num(p.lat), num(p.lng)], { icon, zIndexOffset: -num(l.rank) }).bindPopup(html).addTo(markerLayer);
+        pts.push([num(p.lat), num(p.lng)]);
+      });
+    });
+    if (pts.length && !map._fitted) { map.fitBounds(L.latLngBounds(pts.concat([NIGHTLIFE])).pad(0.08)); map._fitted = true; }
+  }
+
   function card(l, dates) {
     const isPair = l.kind === "pair" && Array.isArray(l.units) && l.units.length;
     const units = isPair ? l.units : [];
@@ -144,7 +194,9 @@ const BRANCH = "main";
           <span class="tot">${money(shownTotal)} total${isPair ? " (combined)" : ""}</span>
         </div>
         ${other ? `<p class="alt">Also open ${esc(other.dates)}: ${money(other.total)} (${money(split(other.total))} / person)</p>` : ""}
+        ${l.also_on && safeUrl(l.also_on.url) ? `<p class="alt">Same house is also on <a href="${esc(safeUrl(l.also_on.url))}" target="_blank" rel="noopener">${esc(SOURCE_LABEL[l.also_on.source] || l.also_on.source)}</a> for ${money(l.also_on.total)}</p>` : ""}
         ${stats(l)}
+        ${bedsBox(l)}
         <ul class="meta">
           <li><span aria-hidden="true">🏖</span><span>${esc(l.beach || "Beach info unknown")}</span></li>
           <li><span aria-hidden="true">★</span><span>${esc(ratingText(l))}</span></li>
@@ -333,7 +385,7 @@ const BRANCH = "main";
     const missing = state.people.filter((p) => !(state.votes[p.slug] || []).length).map(firstName);
     $("#notyet").textContent = !state.loaded ? "" : missing.length ? `Voted ${voted.length}/${state.people.length}. Still to vote: ${missing.join(", ")}` : "Everyone has voted.";
     renderBallotBar();
-    if (state.listings.length) renderList();
+    if (state.listings.length) { renderList(); try { renderMap(); } catch (e) {} }
     if (state.people.length) renderPeople();
   }
   function setupVoting() {
@@ -380,6 +432,7 @@ const BRANCH = "main";
       state.listings = listings.value;
       state.listings.forEach((l) => { state.byKey[optKey(l)] = l; });
       renderList();
+      try { renderMap(); } catch (e) { console.error(e); }
     } else {
       $("#list").innerHTML = `<div class="empty">Couldn't load data/listings.json. If you opened index.html straight from disk, serve the folder instead (python3 -m http.server).</div>`;
     }

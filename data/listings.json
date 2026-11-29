@@ -1,5 +1,7 @@
 [
  {
+  "lat": 18.44986,
+  "lng": -66.04771,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -24,10 +26,53 @@
   "apart_m": null,
   "score": 75.1,
   "rank": 1,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 king bed, 1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "bunk": 2,
+   "king": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 18
  },
  {
-  "also_on": null,
+  "lat": 18.4187,
+  "lng": -66.0508,
+  "also_on": {
+   "source": "vrbo",
+   "url": "https://www.vrbo.com/3464562",
+   "total": 6966
+  },
   "kind": "single",
   "source": "airbnb",
   "name": "Casa Vibe| Private Pool, Rooftop, 2 Parking spots",
@@ -54,9 +99,49 @@
   "apart_m": null,
   "score": 67.3,
   "rank": 2,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 3,
+   "double": 1,
+   "single": 2,
+   "bunk": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 16
  },
  {
+  "lat": 18.4436,
+  "lng": -66.0706,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -84,9 +169,14 @@
   "apart_m": null,
   "score": 66.7,
   "rank": 3,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [],
+  "bed_counts": {},
+  "bed_people": 0
  },
  {
+  "lat": 18.4064,
+  "lng": -66.0889,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -111,39 +201,46 @@
   "apart_m": null,
   "score": 66.3,
   "rank": 4,
-  "shared_in_chat": false
- },
- {
-  "also_on": null,
-  "kind": "single",
-  "source": "vrbo",
-  "name": "Large San Juan Home/ Rooftop Pool / Close to SJU/ Gated Driveway",
-  "url": "https://www.vrbo.com/3464562",
-  "area": "Hato Rey area",
-  "dates": "Mar 6-12",
-  "total": 6966,
-  "per_person": 535.85,
-  "bedrooms": 7,
-  "beds": 11,
-  "baths": null,
-  "sleeps": 14,
-  "pool": "private",
-  "beach": "",
-  "rating": 5.0,
-  "reviews": 5,
-  "km": 4.0,
-  "why": "own house + own pool; private pool; 4.0 km to Condado/Santurce nightlife; 5.0\u2605 (5)",
-  "photo": "https://media.vrbo.com/lodging/96000000/95380000/95376500/95376423/4844e98e.jpg",
-  "alt": {
-   "dates": "Mar 5-11",
-   "total": 6966
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 bunk beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 4,
+   "bunk": 4
   },
-  "apart_m": null,
-  "score": 65.9,
-  "rank": 5,
-  "shared_in_chat": false
+  "bed_people": 16
  },
  {
+  "lat": 18.4486,
+  "lng": -66.0581,
   "also_on": {
    "source": "vrbo",
    "url": "https://www.vrbo.com/5552769",
@@ -174,10 +271,47 @@
   },
   "apart_m": null,
   "score": 65.7,
-  "rank": 6,
-  "shared_in_chat": false
+  "rank": 5,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "double": 2,
+   "queen": 8
+  },
+  "bed_people": 20
  },
  {
+  "lat": 18.43201,
+  "lng": -65.99957,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -201,10 +335,53 @@
   "alt": null,
   "apart_m": null,
   "score": 63.0,
-  "rank": 7,
-  "shared_in_chat": false
+  "rank": 6,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Living room 1",
+    "beds": "1 sofa bed"
+   },
+   {
+    "room": "Living room 2",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 2,
+   "double": 3,
+   "sofa bed": 3,
+   "bunk": 1
+  },
+  "bed_people": 18
  },
  {
+  "lat": 18.3958,
+  "lng": -65.9631,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -231,10 +408,45 @@
   },
   "apart_m": null,
   "score": 59.2,
-  "rank": 8,
-  "shared_in_chat": false
+  "rank": 7,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 2,
+   "queen": 2,
+   "double": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 14
  },
  {
+  "lat": 18.429276,
+  "lng": -66.003033,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -261,10 +473,39 @@
   },
   "apart_m": null,
   "score": 59.2,
-  "rank": 9,
-  "shared_in_chat": false
+  "rank": 8,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "3 Twin Beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Twin Beds and 1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "single": 5
+  },
+  "bed_people": 13
  },
  {
+  "lat": 18.42877,
+  "lng": -66.005134,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -291,10 +532,36 @@
   },
   "apart_m": null,
   "score": 59.0,
-  "rank": 10,
-  "shared_in_chat": false
+  "rank": 9,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 King Bed and 1 Double Futon"
+   }
+  ],
+  "bed_counts": {
+   "queen": 4,
+   "king": 1,
+   "sofa bed": 1
+  },
+  "bed_people": 12
  },
  {
+  "lat": 18.44167,
+  "lng": -66.02615,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -321,10 +588,49 @@
   },
   "apart_m": null,
   "score": 58.8,
-  "rank": 11,
-  "shared_in_chat": false
+  "rank": 10,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed and 1 Double Sofa Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Double Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 5,
+   "sofa bed": 1,
+   "double": 2
+  },
+  "bed_people": 18
  },
  {
+  "lat": 18.40032131028029,
+  "lng": -65.99590412850331,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -348,10 +654,47 @@
   "alt": null,
   "apart_m": null,
   "score": 58.6,
-  "rank": 12,
-  "shared_in_chat": false
+  "rank": 11,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 sofa bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "sofa bed": 3,
+   "queen": 2,
+   "double": 1,
+   "single": 1,
+   "bunk": 1
+  },
+  "bed_people": 17
  },
  {
+  "lat": 18.4447,
+  "lng": -66.1847,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -378,10 +721,40 @@
   },
   "apart_m": null,
   "score": 58.5,
-  "rank": 13,
-  "shared_in_chat": false
+  "rank": 12,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 bunk beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 3,
+   "bunk": 2
+  },
+  "bed_people": 12
  },
  {
+  "lat": 18.451311,
+  "lng": -66.054045,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -408,10 +781,51 @@
   },
   "apart_m": null,
   "score": 58.4,
-  "rank": 14,
-  "shared_in_chat": false
+  "rank": 13,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7,
+   "king": 1
+  },
+  "bed_people": 16
  },
  {
+  "lat": 18.4429,
+  "lng": -66.0289,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -438,10 +852,46 @@
   },
   "apart_m": null,
   "score": 57.9,
-  "rank": 15,
-  "shared_in_chat": false
+  "rank": 14,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 8
+  },
+  "bed_people": 16
  },
  {
+  "lat": 18.4196,
+  "lng": -66.0447,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -468,10 +918,50 @@
   },
   "apart_m": null,
   "score": 57.4,
-  "rank": 16,
-  "shared_in_chat": false
+  "rank": 15,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "single": 2,
+   "double": 1,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "bed_people": 18
  },
  {
+  "lat": 18.44403,
+  "lng": -66.06973,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -498,10 +988,15 @@
   },
   "apart_m": null,
   "score": 57.3,
-  "rank": 17,
-  "shared_in_chat": false
+  "rank": 16,
+  "shared_in_chat": false,
+  "bed_rooms": [],
+  "bed_counts": {},
+  "bed_people": 0
  },
  {
+  "lat": 18.4049,
+  "lng": -66.0403,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -528,10 +1023,41 @@
   },
   "apart_m": null,
   "score": 57.3,
-  "rank": 18,
-  "shared_in_chat": false
+  "rank": 17,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "double": 1,
+   "single": 3,
+   "queen": 3,
+   "king": 1
+  },
+  "bed_people": 13
  },
  {
+  "lat": 18.393373,
+  "lng": -66.117372,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -558,10 +1084,35 @@
   },
   "apart_m": null,
   "score": 55.3,
-  "rank": 19,
-  "shared_in_chat": false
+  "rank": 18,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 Double Beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 Queen Murphy Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 3,
+   "double": 2
+  },
+  "bed_people": 10
  },
  {
+  "lat": 18.445707233755385,
+  "lng": -66.03499647410831,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -585,10 +1136,43 @@
   "alt": null,
   "apart_m": null,
   "score": 55.3,
-  "rank": 20,
-  "shared_in_chat": false
+  "rank": 19,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 6
+  },
+  "bed_people": 14
  },
  {
+  "lat": 18.45018683609019,
+  "lng": -66.0424479066984,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -615,10 +1199,15 @@
   },
   "apart_m": null,
   "score": 54.2,
-  "rank": 21,
-  "shared_in_chat": false
+  "rank": 20,
+  "shared_in_chat": false,
+  "bed_rooms": [],
+  "bed_counts": {},
+  "bed_people": 0
  },
  {
+  "lat": 18.440968,
+  "lng": -66.029398,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -645,10 +1234,47 @@
   },
   "apart_m": null,
   "score": 54.0,
-  "rank": 22,
-  "shared_in_chat": false
+  "rank": 21,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 2,
+   "queen": 7
+  },
+  "bed_people": 18
  },
  {
+  "lat": 18.4196,
+  "lng": -66.0447,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -675,10 +1301,50 @@
   },
   "apart_m": null,
   "score": 53.8,
-  "rank": 23,
-  "shared_in_chat": false
+  "rank": 22,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "double": 1,
+   "single": 2,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "bed_people": 18
  },
  {
+  "lat": 18.4486,
+  "lng": -66.0581,
   "also_on": {
    "source": "vrbo",
    "url": "https://www.vrbo.com/5552768",
@@ -709,10 +1375,63 @@
   },
   "apart_m": null,
   "score": 53.7,
-  "rank": 24,
-  "shared_in_chat": true
+  "rank": 23,
+  "shared_in_chat": true,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 11",
+    "beds": "2 queen beds, Bed linens"
+   }
+  ],
+  "bed_counts": {
+   "queen": 13,
+   "double": 4
+  },
+  "bed_people": 34
  },
  {
+  "lat": 18.41165,
+  "lng": -66.03933,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -739,10 +1458,41 @@
   },
   "apart_m": null,
   "score": 53.0,
-  "rank": 25,
-  "shared_in_chat": false
+  "rank": 24,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 bunk beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 bunk beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 1,
+   "double": 1,
+   "bunk": 4
+  },
+  "bed_people": 14
  },
  {
+  "lat": 18.42122,
+  "lng": -65.95089,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -766,10 +1516,45 @@
   "alt": null,
   "apart_m": null,
   "score": 53.0,
-  "rank": 26,
-  "shared_in_chat": false
+  "rank": 25,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 double bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed"
+   }
+  ],
+  "bed_counts": {
+   "single": 1,
+   "king": 1,
+   "double": 3,
+   "queen": 2
+  },
+  "bed_people": 13
  },
  {
+  "lat": 18.3567,
+  "lng": -66.09039,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -793,10 +1578,48 @@
   "alt": null,
   "apart_m": null,
   "score": 52.6,
-  "rank": 27,
-  "shared_in_chat": false
+  "rank": 26,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 double bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 double bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "double": 9,
+   "single": 2
+  },
+  "bed_people": 22
  },
  {
+  "lat": 18.3863,
+  "lng": -66.0628,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -823,10 +1646,45 @@
   },
   "apart_m": null,
   "score": 51.9,
-  "rank": 28,
-  "shared_in_chat": false
+  "rank": 27,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed, 2 single beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 6,
+   "single": 2,
+   "double": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 20
  },
  {
+  "lat": 18.395623,
+  "lng": -66.118629,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -850,10 +1708,47 @@
   "alt": null,
   "apart_m": null,
   "score": 51.9,
-  "rank": 29,
-  "shared_in_chat": false
+  "rank": 28,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "king": 2
+  },
+  "bed_people": 14
  },
  {
+  "lat": 18.3377,
+  "lng": -66.1193,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -877,10 +1772,45 @@
   "alt": null,
   "apart_m": null,
   "score": 51.5,
-  "rank": 30,
-  "shared_in_chat": false
+  "rank": 29,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "3 double beds, 1 single bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "double": 5,
+   "single": 3,
+   "sofa bed": 1
+  },
+  "bed_people": 17
  },
  {
+  "lat": 18.42259,
+  "lng": -65.9833,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -907,10 +1837,44 @@
   },
   "apart_m": null,
   "score": 51.2,
-  "rank": 31,
-  "shared_in_chat": false
+  "rank": 30,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 bunk bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "double": 4,
+   "bunk": 1,
+   "sofa bed": 1
+  },
+  "bed_people": 12
  },
  {
+  "lat": 18.388318766004147,
+  "lng": -66.09747379672476,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -934,10 +1898,40 @@
   "alt": null,
   "apart_m": null,
   "score": 50.8,
-  "rank": 32,
-  "shared_in_chat": false
+  "rank": 31,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed, 2 single beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 king bed"
+   }
+  ],
+  "bed_counts": {
+   "double": 3,
+   "single": 2,
+   "king": 2
+  },
+  "bed_people": 12
  },
  {
+  "lat": 18.449595,
+  "lng": -66.04744,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -964,10 +1958,55 @@
   },
   "apart_m": null,
   "score": 50.3,
-  "rank": 33,
-  "shared_in_chat": false
+  "rank": 32,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 Queen Bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "1 Queen Bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7,
+   "king": 2
+  },
+  "bed_people": 18
  },
  {
+  "lat": 18.31699249776475,
+  "lng": -66.22830841695671,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -994,10 +2033,15 @@
   },
   "apart_m": null,
   "score": 49.9,
-  "rank": 34,
-  "shared_in_chat": false
+  "rank": 33,
+  "shared_in_chat": false,
+  "bed_rooms": [],
+  "bed_counts": {},
+  "bed_people": 0
  },
  {
+  "lat": 18.40097,
+  "lng": -66.10658,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -1021,10 +2065,40 @@
   "alt": null,
   "apart_m": null,
   "score": 49.7,
-  "rank": 35,
-  "shared_in_chat": false
+  "rank": 34,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Living room",
+    "beds": "1 sofa bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "single": 2,
+   "sofa bed": 1
+  },
+  "bed_people": 14
  },
  {
+  "lat": 18.4502,
+  "lng": -66.0444,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -1048,10 +2122,42 @@
   "alt": null,
   "apart_m": null,
   "score": 48.4,
-  "rank": 36,
-  "shared_in_chat": false
+  "rank": 35,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "2 queen beds"
+   }
+  ],
+  "bed_counts": {
+   "queen": 8
+  },
+  "bed_people": 16
  },
  {
+  "lat": 18.452407006490056,
+  "lng": -66.05506349008199,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -1075,10 +2181,51 @@
   "alt": null,
   "apart_m": null,
   "score": 48.1,
-  "rank": 37,
-  "shared_in_chat": false
+  "rank": 36,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 7
+  },
+  "bed_people": 16
  },
  {
+  "lat": 18.34314,
+  "lng": -65.91902,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -1105,10 +2252,40 @@
   },
   "apart_m": null,
   "score": 47.9,
-  "rank": 38,
-  "shared_in_chat": false
+  "rank": 37,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 double beds"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "king": 1,
+   "queen": 4,
+   "double": 2
+  },
+  "bed_people": 14
  },
  {
+  "lat": 18.44967,
+  "lng": -66.047699,
   "also_on": null,
   "kind": "single",
   "source": "vrbo",
@@ -1135,10 +2312,63 @@
   },
   "apart_m": null,
   "score": 47.9,
-  "rank": 39,
-  "shared_in_chat": false
+  "rank": 38,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 King Bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 8",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 9",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 10",
+    "beds": "2 Queen Beds"
+   },
+   {
+    "room": "Bedroom 11",
+    "beds": "2 Queen Beds"
+   }
+  ],
+  "bed_counts": {
+   "king": 4,
+   "queen": 14
+  },
+  "bed_people": 36
  },
  {
+  "lat": 18.41843,
+  "lng": -66.04356,
   "also_on": null,
   "kind": "single",
   "source": "airbnb",
@@ -1162,7 +2392,104 @@
   "alt": null,
   "apart_m": null,
   "score": 47.8,
+  "rank": 39,
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed, 1 single bed, 1 sofa bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed, 1 single bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 7",
+    "beds": "1 bunk bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 5,
+   "double": 1,
+   "single": 2,
+   "sofa bed": 1,
+   "bunk": 1
+  },
+  "bed_people": 18
+ },
+ {
+  "lat": 18.4511,
+  "lng": -66.0444,
+  "also_on": null,
+  "kind": "single",
+  "source": "airbnb",
+  "name": "Oasis ",
+  "url": "https://www.airbnb.com/rooms/1795868665444375178",
+  "area": "Ocean Park",
+  "dates": "Mar 5-11",
+  "total": 8025,
+  "per_person": 617.31,
+  "bedrooms": 6,
+  "beds": null,
+  "baths": 5.0,
+  "sleeps": 14,
+  "pool": "yes",
+  "beach": "beach access",
+  "rating": null,
+  "reviews": 0,
+  "km": 2.3,
+  "why": "own house + own pool; pool; beach access; 2.3 km to Condado/Santurce nightlife; new listing, no reviews; only open Mar 5-11; new/unreviewed, check carefully",
+  "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1795868665444375178/original/d6503e98-bcf9-4e4e-880a-301a08b26cd8.jpeg",
+  "alt": null,
+  "apart_m": null,
+  "score": 47.7,
   "rank": 40,
-  "shared_in_chat": false
+  "shared_in_chat": false,
+  "bed_rooms": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 queen beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 5",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 6",
+    "beds": "1 queen bed"
+   }
+  ],
+  "bed_counts": {
+   "queen": 7
+  },
+  "bed_people": 14
  }
 ]
