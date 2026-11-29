@@ -22,14 +22,32 @@
         <li><span>Price per person</span><strong>total ÷ <b id="fact-div">13</b></strong></li>
       </ul>
       <nav class="jump">
+        <a href="#vote">Vote</a>
         <a href="#options">Options</a>
         <a href="#group">Group</a>
-        <a href="#vote" id="nav-vote" hidden>Vote</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
+    <section id="vote" aria-labelledby="vote-h">
+      <div class="section-head">
+        <h2 id="vote-h">Vote</h2>
+        <p class="muted">Pick who you are, tap <b>Vote</b> on up to 3 options below (first tap = 1st choice), then save. 1st = 3 pts, 2nd = 2, 3rd = 1. Everyone can see who picked what, and you can change yours anytime.</p>
+      </div>
+      <div class="vote-grid">
+        <div class="vote-box">
+          <h3>Standings</h3>
+          <div id="tally" class="tally"><p class="muted">Loading votes…</p></div>
+        </div>
+        <div class="vote-box">
+          <h3>Who voted for what</h3>
+          <div id="ballots" class="ballots"><p class="muted">Loading votes…</p></div>
+          <p id="notyet" class="muted small"></p>
+        </div>
+      </div>
+    </section>
+
     <section id="options" aria-labelledby="options-h">
       <div class="section-head">
         <h2 id="options-h">Rental options</h2>
@@ -78,14 +96,21 @@
       <div id="people" class="people"><p class="muted">Loading group…</p></div>
     </section>
 
-    <section id="vote" aria-labelledby="vote-h" hidden>
-      <div class="vote-box">
-        <h2 id="vote-h">Vote</h2>
-        <p>Pick your top choices on the voting page.</p>
-        <a id="vote-link" class="btn" href="#" target="_blank" rel="noopener">Open voting page</a>
-      </div>
-    </section>
   </main>
+
+  <div class="ballot-bar" id="ballot-bar">
+    <div class="wrap bb-in">
+      <label class="bb-me">I am
+        <select id="me"><option value="">Pick your name</option></select>
+      </label>
+      <div id="mypicks" class="mypicks"><span class="muted">Tap Vote on up to 3 options</span></div>
+      <div class="bb-act">
+        <button type="button" class="btn-ghost" id="clear">Clear</button>
+        <button type="button" class="btn" id="save" disabled>Save my vote</button>
+      </div>
+      <p id="vstatus" class="muted small bb-status" aria-live="polite"></p>
+    </div>
+  </div>
 
   <footer class="wrap foot">
     <p class="muted">Prices are totals for the stay including fees where known, split 13 ways. <a id="repo-link" href="#" target="_blank" rel="noopener">Source on GitHub</a> · <a id="suggest-link" href="#" target="_blank" rel="noopener">Suggest an option</a></p>

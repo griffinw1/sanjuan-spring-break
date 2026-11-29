@@ -1,7 +1,10 @@
 // San Juan Spring Break: static site, no build step.
 // Edit these two constants when the repo or voting page changes.
 const REPO_URL = "https://github.com/griffinw1/sanjuan-spring-break";
-const VOTE_URL = "https://claude.ai/artifact/VHyUNbiJeSDxMmanr9e9uA"; // e.g. a Google Form / poll link. Empty hides the Vote section.
+// Votes live in a free no-login key/value store (keyvalue.immanuel.co): one key per person (their slug),
+// value = up to 3 option ids joined by "~" (a pair's id is its two listing ids joined by "_").
+const KV_BASE = "https://keyvalue.immanuel.co/api/KeyVal";
+const KV_APP = "va3p6x28";
 
 const GROUP_SIZE = 13;
 const BRANCH = "main";
@@ -10,7 +13,11 @@ const BRANCH = "main";
   "use strict";
 
   const $ = (sel) => document.querySelector(sel);
-  const state = { listings: [], people: [], voteCounts: {} };
+  const state = { listings: [], people: [], votes: {}, picks: [], byKey: {}, loaded: false };
+  const ORD = ["1st", "2nd", "3rd"];
+  const idFromUrl = (u) => (String(u || "").split("?")[0].replace(/\/+$/, "").split("/").pop() || "").replace(/[^A-Za-z0-9]/g, "");
+  const optKey = (l) => (l.kind === "pair" && Array.isArray(l.units) ? l.units.map((u) => idFromUrl(u.url)).sort().join("_") : idFromUrl(l.url));
+  const firstName = (p) => String(p.name || p.slug || "?").trim().split(/\s+/)[0];
 
   const esc = (v) =>
     String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({
@@ -93,7 +100,9 @@ const BRANCH = "main";
     const pp = perPerson(l, dates);
     const other = usingAlt ? { dates: l.dates, total: num(l.total) } : l.alt && l.alt.dates ? { dates: l.alt.dates, total: num(l.alt.total) } : null;
     const apart = num(l.apart_m);
-    const votes = state.voteCounts[l.rank] || 0;
+    const key = optKey(l);
+    const myIdx = state.picks.indexOf(key);
+    const voters = votersFor(key);
 
     const photo = isPair
       ? `<div class="photo split">${units.slice(0, 2).map(photoBox).join("")}`
@@ -116,7 +125,7 @@ const BRANCH = "main";
       : linkBtn(l.url, `View on ${SOURCE_LABEL[String(l.source || "").toLowerCase()] || "site"}`);
 
     return `
-    <article class="card" id="opt-${esc(l.rank)}">
+    <article class="card${myIdx >= 0 ? " picked" : ""}" id="opt-${esc(l.rank)}">
       ${photo}
         <span class="rank" title="Rank">#${esc(l.rank)}</span>
         ${l.shared_in_chat ? `<span class="chat-flag">Shared in chat</span>` : ""}
@@ -144,8 +153,8 @@ const BRANCH = "main";
         </ul>
         ${l.why ? `<p class="why">${esc(l.why)}</p>` : ""}
         ${unitsHtml}
-        <div class="actions">${links}</div>
-        ${votes ? `<div class="votes">${votes} ${votes === 1 ? "person has" : "people have"} this in their picks</div>` : ""}
+        <div class="actions">${links}<button type="button" class="btn vote-btn" data-key="${esc(key)}" aria-pressed="${myIdx >= 0}">${myIdx >= 0 ? "Your " + ORD[myIdx] + " pick ✓ (tap to remove)" : "Vote for this"}</button></div>
+        ${voters.length ? `<div class="votes">Votes: ${esc(voters.map((v) => v.name + " (" + ORD[v.i] + ")").join(", "))}</div>` : ""}
       </div>
     </article>`;
   }
@@ -186,6 +195,7 @@ const BRANCH = "main";
     $("#list").innerHTML = rows.length
       ? rows.map((l) => card(l, f.dates)).join("")
       : `<div class="empty">No options match these filters. <button type="button" class="btn-ghost" id="empty-reset">Reset filters</button></div>`;
+    $("#list").querySelectorAll(".vote-btn").forEach((b) => b.addEventListener("click", () => togglePick(b.dataset.key)));
     const er = $("#empty-reset");
     if (er) er.addEventListener("click", resetFilters);
   }
@@ -203,8 +213,9 @@ const BRANCH = "main";
     }
     box.innerHTML = state.people
       .map((p) => {
-        const first = String(p.name || p.slug || "?").trim().split(/\s+/)[0];
-        const votes = Array.isArray(p.votes) && p.votes.length ? p.votes.map((v) => "#" + v).join(", ") : "none yet";
+        const first = firstName(p);
+        const mine = state.votes[p.slug] || [];
+        const votes = mine.length ? mine.map((k) => (state.byKey[k] ? "#" + state.byKey[k].rank : "?")).join(", ") : "none yet";
         const href = blobUrl("people/" + encodeURIComponent(p.slug || first.toLowerCase()) + ".md");
         return `
         <a class="person" href="${esc(href)}" target="_blank" rel="noopener">
@@ -218,15 +229,110 @@ const BRANCH = "main";
       .join("");
   }
 
-  function countVotes() {
-    const counts = {};
+  // ---------- Voting ----------
+  function votersFor(key) {
+    const out = [];
     state.people.forEach((p) => {
-      (Array.isArray(p.votes) ? p.votes : []).forEach((v) => {
-        const k = num(v);
-        if (k != null) counts[k] = (counts[k] || 0) + 1;
-      });
+      const i = (state.votes[p.slug] || []).indexOf(key);
+      if (i >= 0) out.push({ name: firstName(p), i });
     });
-    state.voteCounts = counts;
+    return out.sort((a, b) => a.i - b.i || a.name.localeCompare(b.name));
+  }
+  const optLabel = (k) => { const o = state.byKey[k]; return o ? "#" + o.rank + " " + o.name : "(option no longer listed)"; };
+
+  async function kvGet(slug) {
+    const r = await fetch(`${KV_BASE}/GetValue/${KV_APP}/${encodeURIComponent(slug)}?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    let v = await r.json();
+    v = typeof v === "string" ? v : "";
+    return v.split("~").filter((k) => /^[A-Za-z0-9_]+$/.test(k)).slice(0, 3);
+  }
+  async function loadVotes() {
+    const res = await Promise.allSettled(state.people.map((p) => kvGet(p.slug)));
+    let ok = 0;
+    res.forEach((r, i) => { if (r.status === "fulfilled") { ok++; state.votes[state.people[i].slug] = r.value; } });
+    if (!ok && state.people.length) throw new Error("vote store unreachable");
+    state.loaded = true;
+    const me = $("#me").value;
+    if (me && !state.picks.length && !state.dirty) state.picks = (state.votes[me] || []).slice();
+    renderVotes();
+  }
+  async function saveVote() {
+    const me = $("#me").value;
+    if (!me) return;
+    const val = state.picks.slice(0, 3).join("~") || "-";
+    $("#save").disabled = true;
+    $("#vstatus").textContent = "Saving…";
+    try {
+      // the store doesn't send CORS headers on writes, so write blind, then read back to confirm
+      await fetch(`${KV_BASE}/UpdateValue/${KV_APP}/${encodeURIComponent(me)}/${encodeURIComponent(val)}`, { method: "POST", mode: "no-cors" });
+      await new Promise((r) => setTimeout(r, 600));
+      const back = await kvGet(me);
+      if (back.join("~") !== state.picks.slice(0, 3).join("~")) throw new Error("mismatch");
+      state.votes[me] = back; state.dirty = false;
+      $("#vstatus").textContent = "Saved. Everyone can see it now; change it anytime.";
+    } catch (e) {
+      $("#vstatus").textContent = "Couldn't save. Check your connection and try again.";
+    }
+    renderVotes();
+  }
+  function togglePick(key) {
+    if (!$("#me").value) { $("#vstatus").textContent = "Pick your name first (bottom bar)."; $("#me").focus(); return; }
+    const i = state.picks.indexOf(key);
+    if (i >= 0) state.picks.splice(i, 1);
+    else { if (state.picks.length >= 3) state.picks.shift(); state.picks.push(key); }
+    state.dirty = true;
+    $("#vstatus").textContent = "Not saved yet. Tap Save my vote.";
+    renderVotes();
+  }
+  function renderBallotBar() {
+    const box = $("#mypicks");
+    box.innerHTML = state.picks.length
+      ? state.picks.map((k, i) => `<span class="pk">${i + 1}. ${esc(optLabel(k).slice(0, 34))}</span>`).join("")
+      : `<span class="muted">Tap Vote on up to 3 options</span>`;
+    $("#save").disabled = !($("#me").value && state.loaded && state.dirty);
+  }
+  function renderVotes() {
+    const pts = {};
+    Object.values(state.votes).forEach((ks) => ks.forEach((k, i) => { if (state.byKey[k]) pts[k] = (pts[k] || 0) + (3 - i); }));
+    const rows = Object.entries(pts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    const max = rows.length ? rows[0][1] : 1;
+    $("#tally").innerHTML = !state.loaded ? `<p class="muted">Loading votes…</p>` : rows.length
+      ? rows.map(([k, p], i) => {
+          const o = state.byKey[k];
+          const vs = votersFor(k).map((v) => v.name + " (" + ORD[v.i] + ")").join(", ");
+          return `<div class="trow"><span class="n">${i + 1}</span><div style="min-width:0"><a href="#opt-${esc(o.rank)}">#${esc(o.rank)} ${esc(o.name)}</a><div class="bar"><i style="width:${(100 * p) / max}%"></i></div><div class="vby">${esc(vs)}</div></div><span class="pts">${p} pts</span></div>`;
+        }).join("")
+      : `<p class="muted">No votes yet. Be the first.</p>`;
+    const voted = state.people.filter((p) => (state.votes[p.slug] || []).length);
+    $("#ballots").innerHTML = !state.loaded ? `<p class="muted">Loading votes…</p>` : voted.length
+      ? voted.map((p) => `<div class="ballot-row"><strong>${esc(firstName(p))}</strong><ol>${state.votes[p.slug].map((k) => {
+          const o = state.byKey[k];
+          return `<li>${o ? `<a href="#opt-${esc(o.rank)}">${esc(optLabel(k))}</a>` : esc(optLabel(k))}</li>`;
+        }).join("")}</ol></div>`).join("")
+      : `<p class="muted">Nobody has voted yet.</p>`;
+    const missing = state.people.filter((p) => !(state.votes[p.slug] || []).length).map(firstName);
+    $("#notyet").textContent = !state.loaded ? "" : missing.length ? `Voted ${voted.length}/${state.people.length}. Still to vote: ${missing.join(", ")}` : "Everyone has voted.";
+    renderBallotBar();
+    if (state.listings.length) renderList();
+    if (state.people.length) renderPeople();
+  }
+  function setupVoting() {
+    state.people.forEach((p) => { const o = document.createElement("option"); o.value = p.slug; o.textContent = firstName(p); $("#me").append(o); });
+    let saved = null; try { saved = localStorage.getItem("me"); } catch (e) {}
+    if (saved && state.people.some((p) => p.slug === saved)) $("#me").value = saved;
+    $("#me").addEventListener("change", () => {
+      try { localStorage.setItem("me", $("#me").value); } catch (e) {}
+      state.picks = (state.votes[$("#me").value] || []).slice(); state.dirty = false;
+      $("#vstatus").textContent = state.picks.length ? "These are your saved picks." : "";
+      renderVotes();
+    });
+    $("#clear").addEventListener("click", () => { state.picks = []; state.dirty = true; $("#vstatus").textContent = "Cleared. Save to remove your vote."; renderVotes(); });
+    $("#save").addEventListener("click", saveVote);
+    const refresh = () => loadVotes().catch(() => { if (!state.loaded) { $("#tally").innerHTML = `<p class="muted">Couldn't reach the vote store. Try reloading.</p>`; } });
+    refresh();
+    setInterval(() => { if (!document.hidden) refresh(); }, 30000);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
   }
 
   function setupStatic() {
@@ -238,12 +344,6 @@ const BRANCH = "main";
     $("#template-link").href = blobUrl("people/_template.md");
     $("#template-link").target = "_blank";
     $("#template-link").rel = "noopener";
-    const vote = safeUrl(VOTE_URL);
-    if (vote) {
-      $("#vote").hidden = false;
-      $("#nav-vote").hidden = false;
-      $("#vote-link").href = vote;
-    }
     ["#f-pool", "#f-kind", "#f-dates", "#f-sort"].forEach((s) => $(s).addEventListener("change", renderList));
     $("#f-max").addEventListener("input", renderList);
     $("#f-reset").addEventListener("click", resetFilters);
@@ -255,16 +355,16 @@ const BRANCH = "main";
 
     if (people.status === "fulfilled" && Array.isArray(people.value)) state.people = people.value;
     else $("#people").innerHTML = `<p class="muted">Couldn't load data/people.json.</p>`;
-    countVotes();
     if (people.status === "fulfilled") renderPeople();
 
     if (listings.status === "fulfilled" && Array.isArray(listings.value)) {
       state.listings = listings.value;
+      state.listings.forEach((l) => { state.byKey[optKey(l)] = l; });
       renderList();
     } else {
       $("#list").innerHTML = `<div class="empty">Couldn't load data/listings.json. If you opened index.html straight from disk, serve the folder instead (python3 -m http.server).</div>`;
     }
   }
 
-  init();
+  init().then(setupVoting);
 })();
