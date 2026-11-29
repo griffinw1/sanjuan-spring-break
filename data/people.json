@@ -102,5 +102,13 @@
   "room_pref": "",
   "budget": "",
   "votes": []
+ },
+ {
+  "slug": "ben",
+  "name": "Ben",
+  "notes": "Added Nov 29.",
+  "room_pref": "",
+  "budget": "",
+  "votes": []
  }
 ]
