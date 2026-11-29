@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>San Juan Spring Break</title>
+  <meta name="description" content="Rental options, group profiles and voting for our San Juan, Puerto Rico spring break trip.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Spring Break 2027</p>
+      <h1>San Juan, Puerto Rico</h1>
+      <ul class="facts">
+        <li><span>Dates</span><strong>Mar 6–12</strong><em>backup Mar 5–11</em></li>
+        <li><span>Group</span><strong id="fact-size">13 people</strong></li>
+        <li><span>Price per person</span><strong>total ÷ <b id="fact-div">13</b></strong></li>
+      </ul>
+      <nav class="jump">
+        <a href="#options">Options</a>
+        <a href="#group">Group</a>
+        <a href="#vote" id="nav-vote" hidden>Vote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="options" aria-labelledby="options-h">
+      <div class="section-head">
+        <h2 id="options-h">Rental options</h2>
+        <p class="muted" id="count"></p>
+      </div>
+
+      <form id="filters" class="filters" onsubmit="return false">
+        <label class="chk"><input type="checkbox" id="f-pool"> Pool only</label>
+        <label>Type
+          <select id="f-kind">
+            <option value="">Any</option>
+            <option value="single">Single house</option>
+            <option value="pair">Pair of listings</option>
+          </select>
+        </label>
+        <label>Dates
+          <select id="f-dates">
+            <option value="">Any</option>
+            <option value="Mar 6-12">Mar 6–12</option>
+            <option value="Mar 5-11">Mar 5–11</option>
+          </select>
+        </label>
+        <label>Max / person
+          <input type="number" id="f-max" inputmode="numeric" min="0" step="25" placeholder="$ any">
+        </label>
+        <label>Sort
+          <select id="f-sort">
+            <option value="rank">Rank</option>
+            <option value="price">Price (low → high)</option>
+            <option value="rating">Rating (high → low)</option>
+          </select>
+        </label>
+        <button type="button" id="f-reset" class="btn-ghost">Reset</button>
+      </form>
+
+      <div id="list" class="list" aria-live="polite">
+        <p class="muted">Loading options…</p>
+      </div>
+    </section>
+
+    <section id="group" aria-labelledby="group-h">
+      <div class="section-head">
+        <h2 id="group-h">Group</h2>
+        <p class="muted">Tap a card to edit that profile on GitHub. <a id="template-link" href="#">Start from the template</a>.</p>
+      </div>
+      <div id="people" class="people"><p class="muted">Loading group…</p></div>
+    </section>
+
+    <section id="vote" aria-labelledby="vote-h" hidden>
+      <div class="vote-box">
+        <h2 id="vote-h">Vote</h2>
+        <p>Pick your top choices on the voting page.</p>
+        <a id="vote-link" class="btn" href="#" target="_blank" rel="noopener">Open voting page</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p class="muted">Prices are totals for the stay including fees where known, split 13 ways. <a id="repo-link" href="#" target="_blank" rel="noopener">Source on GitHub</a> · <a id="suggest-link" href="#" target="_blank" rel="noopener">Suggest an option</a></p>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

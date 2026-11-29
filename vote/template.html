@@ -1,0 +1,221 @@
+<title>San Juan House Vote</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one column; sticky "your ballot" bar; tally on top, options below as compact rows */
+:root{
+  --bg:#f3f7f6; --surface:#ffffff; --fg:#10221f; --muted:#5b6f6b; --line:#d6e2df;
+  --accent:#0b7a72; --accent-ink:#ffffff; --sun:#e8a33d; --pool:#1f7fc4; --warn:#b4542b;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1615; --surface:#13201e; --fg:#e3eeec; --muted:#93a8a4; --line:#24413c;
+  --accent:#3cc1b4; --accent-ink:#06201d; --sun:#f0b85c; --pool:#5fb4f0; --warn:#f08a5d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1615; --surface:#13201e; --fg:#e3eeec; --muted:#93a8a4; --line:#24413c;
+  --accent:#3cc1b4; --accent-ink:#06201d; --sun:#f0b85c; --pool:#5fb4f0; --warn:#f08a5d; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:860px;margin:0 auto;padding-block:20px 120px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,6vw,44px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:20px;font-weight:600}
+.lede{color:var(--muted);margin:6px 0 0;max-width:62ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-size:12px;font-weight:600;letter-spacing:.02em;padding:4px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted)}
+.chip.pool{color:var(--pool);border-color:color-mix(in srgb,var(--pool) 40%,var(--line))}
+.chip.new{color:var(--warn)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
+.who{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select,button{font:inherit}
+select{padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.btn{padding:9px 14px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,select:focus-visible,.opt:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.status{font-size:13px;color:var(--muted)}
+.tally{display:grid;gap:8px}
+.trow{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:4px}
+.bar>i{display:block;height:100%;background:var(--accent)}
+.tname{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pts{font-variant-numeric:tabular-nums;font-weight:600}
+.voters{font-size:13px;color:var(--muted)}
+.list{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;text-align:left;color:inherit;width:100%}
+.opt[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent)}
+.opt img{width:84px;height:84px;object-fit:cover;border-radius:10px;background:var(--line)}
+.opt .top{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.opt .nm{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank{font-family:var(--display);font-weight:800;color:var(--muted);font-size:13px}
+.price{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.price small{color:var(--muted);font-weight:500}
+.meta{font-size:13px;color:var(--muted);margin-top:2px}
+.why{font-size:13px;margin-top:4px}
+.opt a{color:var(--accent);font-size:13px;font-weight:600}
+.badge{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;font-family:var(--display)}
+.ballot{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding-block:10px calc(10px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));z-index:5}
+.ballot .in{max-width:860px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.picks{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0;font-size:13px}
+.pick{padding:3px 8px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters label{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
+@media (prefers-reduced-motion:no-preference){.bar>i{transition:width .4s ease}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>San Juan, March 2027: which house?</h1>
+    <p class="lede">Ranked Airbnb and VRBO options for 13 people. Pick your name, tap your top 3 (first tap = 1st choice), then save. 1st = 3 pts, 2nd = 2, 3rd = 1.</p>
+    <div class="facts">
+      <span class="chip">Mar 6–12 (backup Mar 5–11)</span>
+      <span class="chip">13 people · per person = total ÷ 13</span>
+      <span class="chip">Prices = Airbnb/VRBO total before taxes</span>
+      <span class="chip pool">Pool = big plus</span>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="tally-h">
+    <h2 id="tally-h">Live tally</h2>
+    <div id="tally" class="tally"><p class="status">No votes yet. Be the first: pick your name below.</p></div>
+    <div id="voters" class="voters"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="you-h">
+    <h2 id="you-h">You</h2>
+    <div class="who">
+      <label for="me">I am</label>
+      <select id="me"><option value="">Pick your name</option></select>
+      <span id="dbstatus" class="status">Connecting…</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="opts-h" style="display:grid;gap:12px">
+    <h2 id="opts-h">Options</h2>
+    <div class="filters">
+      <label><input type="checkbox" id="f-pool"> Pool only</label>
+      <label><input type="checkbox" id="f-single"> One house only</label>
+    </div>
+    <div id="list" class="list"></div>
+  </section>
+</div>
+
+<div class="ballot"><div class="in">
+  <div id="picks" class="picks"><span class="status">Your top 3 shows here</span></div>
+  <button class="btn ghost" id="clear" type="button">Clear</button>
+  <button class="btn" id="save" type="button" disabled>Save my vote</button>
+</div></div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const OPTS = DATA.listings, PEOPLE = DATA.people;
+const byKey = Object.fromEntries(OPTS.map(o => [o.key, o]));
+const $ = s => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const safeUrl = u => (typeof u === 'string' && u.startsWith('https://')) ? u : null;
+const money = n => '$' + Math.round(n).toLocaleString('en-US');
+let picks = [], votes = {}, db = null, uid = null, canWrite = true;
+
+function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+function lsSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+
+for (const p of PEOPLE){ const o = el('option', null, p.name); o.value = p.slug; $('#me').append(o); }
+$('#me').value = lsGet('me') || '';
+$('#me').addEventListener('change', () => { lsSet('me', $('#me').value); renderBallot(); });
+
+function optLine(o){
+  const bits = [];
+  if (o.bedrooms) bits.push(o.bedrooms + ' BR'); if (o.beds) bits.push(o.beds + ' beds');
+  if (o.baths) bits.push(o.baths + ' ba'); if (o.sleeps) bits.push('sleeps ' + o.sleeps);
+  return [o.area, bits.join(' · ')].filter(Boolean).join(' — ');
+}
+function renderList(){
+  const list = $('#list'); list.replaceChildren();
+  const poolOnly = $('#f-pool').checked, singleOnly = $('#f-single').checked;
+  for (const o of OPTS){
+    if (poolOnly && (o.pool === 'none' || !o.pool)) continue;
+    if (singleOnly && o.kind !== 'single') continue;
+    const b = el('div', 'opt'); b.tabIndex = 0; b.setAttribute('role','button');
+    const idx = picks.indexOf(o.key); b.setAttribute('aria-pressed', idx >= 0 ? 'true' : 'false');
+    const img = el('img'); img.alt = ''; img.loading = 'lazy'; const ph = safeUrl(o.photo); if (ph) img.src = ph;
+    const body = el('div'); body.style.minWidth = '0';
+    const top = el('div', 'top');
+    const left = el('div'); left.style.minWidth = '0'; left.style.display='flex'; left.style.gap='8px'; left.style.alignItems='baseline';
+    if (idx >= 0) left.append(el('span','badge', String(idx+1)));
+    left.append(el('span','rank','#' + o.rank), el('span','nm', o.name));
+    const pr = el('div','price', money(o.per_person)); pr.append(el('small', null, ' /person'));
+    top.append(left, pr);
+    const meta = el('div','meta', optLine(o) + ' · ' + money(o.total) + ' total · ' + o.dates + (o.alt ? ' (also ' + o.alt.dates + ': ' + money(o.alt.total) + ')' : ''));
+    const chips = el('div','facts'); chips.style.marginTop = '6px';
+    const pc = el('span','chip' + (o.pool && o.pool!=='none' ? ' pool':''), o.pool && o.pool!=='none' ? (o.pool==='shared'?'Shared pool':'Pool') : 'No pool'); chips.append(pc);
+    chips.append(el('span','chip', (o.source==='vrbo'?'VRBO':'Airbnb') + (o.kind==='pair'?' · 2 places':'')));
+    if (o.rating) chips.append(el('span','chip', o.rating + '★ (' + o.reviews + ')')); else chips.append(el('span','chip new','New, no reviews'));
+    if (o.km != null) chips.append(el('span','chip', o.km + ' km to Condado nightlife'));
+    if (o.shared_in_chat) chips.append(el('span','chip', 'Posted in chat'));
+    const why = el('div','why', o.why || '');
+    const links = el('div','meta');
+    const urls = o.kind === 'pair' ? (o.units||[]).map(u => u.url) : [o.url];
+    urls.forEach((u,i) => { const s = safeUrl(u); if (!s) return; const a = el('a', null, o.kind==='pair' ? 'Listing ' + (i+1) + ' ↗' : 'Open listing ↗'); a.href = s; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', e => e.stopPropagation()); links.append(a, document.createTextNode('  ')); });
+    body.append(top, meta, chips, why, links);
+    b.append(img, body);
+    const toggle = () => { const i = picks.indexOf(o.key); if (i >= 0) picks.splice(i,1); else { if (picks.length >= 3) picks.shift(); picks.push(o.key); } renderList(); renderBallot(); };
+    b.addEventListener('click', toggle);
+    b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+    list.append(b);
+  }
+}
+function renderBallot(){
+  const box = $('#picks'); box.replaceChildren();
+  if (!picks.length) box.append(el('span','status','Tap up to 3 options'));
+  picks.forEach((k,i) => { const o = byKey[k]; if (o) box.append(el('span','pick', (i+1) + '. #' + o.rank + ' ' + o.name.slice(0,28))); });
+  $('#save').disabled = !(db && uid && canWrite && $('#me').value && picks.length);
+}
+function renderTally(){
+  const pts = {}, names = [];
+  for (const v of Object.values(votes)){
+    if (!v || !Array.isArray(v.picks)) continue;
+    const p = PEOPLE.find(p => p.slug === v.name); names.push(p ? p.name : 'Someone');
+    v.picks.slice(0,3).forEach((k,i) => { if (byKey[k]) pts[k] = (pts[k]||0) + (3-i); });
+  }
+  const rows = Object.entries(pts).sort((a,b) => b[1]-a[1]).slice(0,8);
+  const t = $('#tally'); t.replaceChildren();
+  if (!rows.length){ t.append(el('p','status','No votes yet. Be the first: pick your name below.')); }
+  const max = rows.length ? rows[0][1] : 1;
+  rows.forEach(([k,p],i) => {
+    const o = byKey[k]; const r = el('div','trow');
+    r.append(el('span','rank', String(i+1)));
+    const mid = el('div'); mid.style.minWidth='0'; mid.append(el('div','tname','#' + o.rank + ' ' + o.name));
+    const bar = el('div','bar'); const fill = el('i'); fill.style.width = (100*p/max) + '%'; bar.append(fill); mid.append(bar);
+    r.append(mid, el('span','pts', p + ' pts')); t.append(r);
+  });
+  $('#voters').textContent = names.length ? 'Voted (' + names.length + '/13): ' + names.join(', ') : '';
+}
+$('#f-pool').addEventListener('change', renderList);
+$('#f-single').addEventListener('change', renderList);
+$('#clear').addEventListener('click', () => { picks = []; renderList(); renderBallot(); });
+$('#save').addEventListener('click', async () => {
+  if (!db || !uid) return;
+  $('#save').disabled = true; $('#dbstatus').textContent = 'Saving…';
+  try { await db.doc('votes/' + uid).set({ name: $('#me').value, picks: picks.slice(0,3), at: Date.now() }); $('#dbstatus').textContent = 'Saved. You can change it anytime.'; }
+  catch(e){ canWrite = false; $('#dbstatus').textContent = e && e.code === 'invalid_argument' ? 'You can view but not vote. Ask Griffin to invite you as an editor.' : 'Could not save. Try again in a moment.'; }
+  renderBallot();
+});
+renderList(); renderBallot();
+
+(async () => {
+  const timer = setTimeout(() => { if (!db) $('#dbstatus').textContent = 'Voting needs you signed in to Claude. You can still browse.'; }, 10000);
+  const [d, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+  if (!d || !user){ clearTimeout(timer); $('#dbstatus').textContent = 'Voting needs you signed in to Claude with access to this page. You can still browse.'; return; }
+  db = d; uid = await user.id();
+  const cw = await user.can('data.write'); if (cw === false) canWrite = false;
+  db.collection('votes').onSnapshot(snap => {
+    clearTimeout(timer);
+    votes = {}; snap.docs.forEach(doc => { votes[doc.id] = doc.data(); });
+    const mine = votes[uid]; if (mine && !picks.length && Array.isArray(mine.picks)) { picks = mine.picks.filter(k => byKey[k]); if (mine.name) $('#me').value = mine.name; renderList(); }
+    $('#dbstatus').textContent = canWrite ? (mine ? 'Your vote is saved.' : 'Connected. Pick, then save.') : 'View only. Ask Griffin to invite you as an editor to vote.';
+    renderTally(); renderBallot();
+  }, err => { clearTimeout(timer); $('#dbstatus').textContent = 'Live tally unavailable right now.'; });
+})();
+</script>
