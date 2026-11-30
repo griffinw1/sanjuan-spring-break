@@ -318,9 +318,11 @@ const BRANCH = "main";
   }
 
   // ---------- Voting ----------
+  // people with "can_vote": false in data/people.json keep a profile but can't vote and aren't counted
+  const voters = () => state.people.filter((p) => p.can_vote !== false);
   function votersFor(key) {
     const out = [];
-    state.people.forEach((p) => {
+    voters().forEach((p) => {
       const i = (state.votes[p.slug] || []).indexOf(key);
       if (i >= 0) out.push({ name: firstName(p), i });
     });
@@ -345,18 +347,18 @@ const BRANCH = "main";
   }
   async function loadVotes() {
     // a few at a time; the store doesn't like bursts
-    const res = new Array(state.people.length);
+    const res = new Array(voters().length);
     let next = 0;
     await Promise.all([0, 1, 2].map(async () => {
-      while (next < state.people.length) {
+      while (next < voters().length) {
         const i = next++;
-        try { res[i] = { status: "fulfilled", value: await kvGet(state.people[i].slug) }; }
+        try { res[i] = { status: "fulfilled", value: await kvGet(voters()[i].slug) }; }
         catch (e) { res[i] = { status: "rejected" }; }
       }
     }));
     let ok = 0;
-    res.forEach((r, i) => { if (r.status === "fulfilled") { ok++; state.votes[state.people[i].slug] = r.value; } });
-    if (!ok && state.people.length) throw new Error("vote store unreachable");
+    res.forEach((r, i) => { if (r.status === "fulfilled") { ok++; state.votes[voters()[i].slug] = r.value; } });
+    if (!ok && voters().length) throw new Error("vote store unreachable");
     state.loaded = true;
     const me = $("#me").value;
     if (me && !state.picks.length && !state.dirty) state.picks = (state.votes[me] || []).slice();
@@ -412,23 +414,23 @@ const BRANCH = "main";
           return `<div class="trow"><span class="n">${i + 1}</span><div style="min-width:0"><a href="${esc(optHref(o))}">#${esc(o.rank)} ${esc(o.name)}</a><div class="bar"><i style="width:${(100 * p) / max}%"></i></div><div class="vby">${esc(vs)}</div></div><span class="pts">${p} pts</span></div>`;
         }).join("")
       : `<p class="muted">No votes yet. Be the first.</p>`;
-    const voted = state.people.filter((p) => (state.votes[p.slug] || []).length);
+    const voted = voters().filter((p) => (state.votes[p.slug] || []).length);
     $("#ballots").innerHTML = !state.loaded ? `<p class="muted">Loading votes…</p>` : voted.length
       ? voted.map((p) => `<div class="ballot-row"><strong>${esc(firstName(p))}</strong><ol>${state.votes[p.slug].map((k) => {
           const o = state.byKey[k];
           return `<li>${o ? `<a href="${esc(optHref(o))}">${esc(optLabel(k))}</a>` : esc(optLabel(k))}</li>`;
         }).join("")}</ol></div>`).join("")
       : `<p class="muted">Nobody has voted yet.</p>`;
-    const missing = state.people.filter((p) => !(state.votes[p.slug] || []).length).map(firstName);
-    $("#notyet").textContent = !state.loaded ? "" : missing.length ? `Voted ${voted.length}/${state.people.length}. Still to vote: ${missing.join(", ")}` : "Everyone has voted.";
+    const missing = voters().filter((p) => !(state.votes[p.slug] || []).length).map(firstName);
+    $("#notyet").textContent = !state.loaded ? "" : missing.length ? `Voted ${voted.length}/${voters().length}. Still to vote: ${missing.join(", ")}` : "Everyone has voted.";
     renderBallotBar();
     if (state.listings.length) { renderList(); try { renderMap(); } catch (e) {} }
     if (state.people.length) renderPeople();
   }
   function setupVoting() {
-    state.people.forEach((p) => { const o = document.createElement("option"); o.value = p.slug; o.textContent = firstName(p); $("#me").append(o); });
+    voters().forEach((p) => { const o = document.createElement("option"); o.value = p.slug; o.textContent = firstName(p); $("#me").append(o); });
     let saved = null; try { saved = localStorage.getItem("me"); } catch (e) {}
-    if (saved && state.people.some((p) => p.slug === saved)) $("#me").value = saved;
+    if (saved && voters().some((p) => p.slug === saved)) $("#me").value = saved;
     $("#me").addEventListener("change", () => {
       try { localStorage.setItem("me", $("#me").value); } catch (e) {}
       state.picks = (state.votes[$("#me").value] || []).slice(); state.dirty = false;

@@ -61,7 +61,8 @@
   "notes": "Maybe: counted out of the price split for now. Not 100% confirmed yet (group is 12 if she can't make it).",
   "room_pref": "",
   "budget": "",
-  "votes": []
+  "votes": [],
+  "can_vote": false
  },
  {
   "slug": "patty",
